@@ -1,0 +1,1416 @@
+{
+  "A": {
+    "added": {
+      "counts": {
+        "ambiguous": 5,
+        "below_motion": 7,
+        "control": 16,
+        "garmin_only": 1,
+        "missing_endpoint": 1,
+        "no_reference": 78
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 15,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 16
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": {
+              "cut": 6.8782,
+              "expected": 1.0,
+              "weight": 0.15
+            }
+          },
+          "paired": 1,
+          "step": {
+            "hits": 0,
+            "matched": {
+              "cut": 6.4356,
+              "expected": 0.0,
+              "weight": 0.15
+            }
+          },
+          "total": 1
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-03-17": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-03-25": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-03-31": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-04-29": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-05-11": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-05-26": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-06-15": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-08-04": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-08-20": null
+      }
+    },
+    "added_errors_m": {
+      "maximum": 2.07115,
+      "median": 0.78845,
+      "n": 30,
+      "p95": 1.73404
+    },
+    "added_moving_errors_m": {
+      "maximum": 2.07115,
+      "median": 0.8332,
+      "n": 23,
+      "p95": 1.94932
+    },
+    "clock": {
+      "blocks": 28199,
+      "intervals": 2820378,
+      "off_cadence": 15027,
+      "residual_us": {
+        "maximum": 103.0,
+        "median": 3.0,
+        "n": 14515,
+        "p95": 12.0
+      }
+    },
+    "counts": {
+      "accepted": 38,
+      "added": 30,
+      "geometry": 26,
+      "old": 10,
+      "unavailable": 6,
+      "union": 40,
+      "unstable": 38
+    },
+    "daily": {
+      "2012-03-17": {
+        "accepted": 2,
+        "added": 1,
+        "geometry": 4,
+        "old": 1,
+        "union": 2,
+        "unstable": 6
+      },
+      "2012-03-25": {
+        "accepted": 5,
+        "added": 2,
+        "geometry": 3,
+        "old": 3,
+        "unavailable": 1,
+        "union": 5,
+        "unstable": 3
+      },
+      "2012-03-31": {
+        "accepted": 8,
+        "added": 7,
+        "old": 2,
+        "union": 9,
+        "unstable": 4
+      },
+      "2012-04-29": {
+        "accepted": 4,
+        "added": 2,
+        "geometry": 2,
+        "old": 2,
+        "unavailable": 1,
+        "union": 4,
+        "unstable": 5
+      },
+      "2012-05-11": {
+        "accepted": 3,
+        "added": 2,
+        "geometry": 1,
+        "old": 1,
+        "union": 3,
+        "unstable": 8
+      },
+      "2012-05-26": {
+        "accepted": 4,
+        "added": 4,
+        "geometry": 3,
+        "old": 0,
+        "unavailable": 2,
+        "union": 4,
+        "unstable": 3
+      },
+      "2012-06-15": {
+        "accepted": 2,
+        "added": 2,
+        "geometry": 8,
+        "old": 1,
+        "union": 3,
+        "unstable": 2
+      },
+      "2012-08-04": {
+        "accepted": 5,
+        "added": 5,
+        "geometry": 2,
+        "old": 0,
+        "unavailable": 1,
+        "union": 5,
+        "unstable": 4
+      },
+      "2012-08-20": {
+        "accepted": 5,
+        "added": 5,
+        "geometry": 3,
+        "old": 0,
+        "unavailable": 1,
+        "union": 5,
+        "unstable": 3
+      }
+    },
+    "notes": {
+      "fit": 102,
+      "short sweep": 6
+    },
+    "planar": {
+      "counts": {
+        "below_motion": 5,
+        "control": 5,
+        "no_reference": 98
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 5,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 5
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-03-17": null,
+        "2012-03-25": null,
+        "2012-03-31": null,
+        "2012-04-29": null,
+        "2012-05-11": null,
+        "2012-05-26": null,
+        "2012-06-15": null,
+        "2012-08-04": null,
+        "2012-08-20": null
+      }
+    },
+    "quarter": {
+      "counts": {
+        "ambiguous": 8,
+        "below_motion": 13,
+        "control": 17,
+        "garmin_only": 1,
+        "missing_endpoint": 1,
+        "no_reference": 68
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 16,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 17
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": {
+              "cut": 6.8782,
+              "expected": 1.0,
+              "weight": 0.16
+            }
+          },
+          "paired": 1,
+          "step": {
+            "hits": 0,
+            "matched": {
+              "cut": 4.2512,
+              "expected": 0.0,
+              "weight": 0.16
+            }
+          },
+          "total": 1
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-03-17": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-03-25": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-03-31": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-04-29": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-05-11": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-05-26": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-06-15": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-08-04": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-08-20": null
+      }
+    },
+    "second": {
+      "counts": {
+        "ambiguous": 24,
+        "below_motion": 13,
+        "control": 2,
+        "missing_endpoint": 1,
+        "no_reference": 68
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 2,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 2
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-03-17": null,
+        "2012-03-25": null,
+        "2012-03-31": null,
+        "2012-04-29": null,
+        "2012-05-11": null,
+        "2012-05-26": null,
+        "2012-06-15": null,
+        "2012-08-04": null,
+        "2012-08-20": null
+      }
+    },
+    "union": {
+      "counts": {
+        "ambiguous": 5,
+        "below_motion": 12,
+        "control": 21,
+        "garmin_only": 1,
+        "missing_endpoint": 1,
+        "no_reference": 68
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 20,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 21
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": {
+              "cut": 6.8782,
+              "expected": 1.0,
+              "weight": 0.2
+            }
+          },
+          "paired": 1,
+          "step": {
+            "hits": 0,
+            "matched": {
+              "cut": 6.4356,
+              "expected": 0.0,
+              "weight": 0.2
+            }
+          },
+          "total": 1
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-03-17": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-03-25": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-03-31": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-04-29": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-05-11": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-05-26": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-06-15": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-08-04": {
+          "pair": 1.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-08-20": null
+      }
+    }
+  },
+  "B": {
+    "added": {
+      "counts": {
+        "ambiguous": 1,
+        "below_motion": 24,
+        "control": 14,
+        "no_reference": 69
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 14,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 14
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-09-28": null,
+        "2012-10-28": null,
+        "2012-11-04": null,
+        "2012-11-16": null,
+        "2012-11-17": null,
+        "2012-12-01": null,
+        "2013-01-10": null,
+        "2013-02-23": null,
+        "2013-04-05": null
+      }
+    },
+    "added_errors_m": {
+      "maximum": 4.67315,
+      "median": 0.4088,
+      "n": 39,
+      "p95": 1.80415
+    },
+    "added_moving_errors_m": {
+      "maximum": 2.7113,
+      "median": 1.0668,
+      "n": 15,
+      "p95": 2.00574
+    },
+    "clock": {
+      "blocks": 28051,
+      "intervals": 2805545,
+      "off_cadence": 18897,
+      "residual_us": {
+        "maximum": 102.0,
+        "median": 3.0,
+        "n": 13555,
+        "p95": 14.0
+      }
+    },
+    "counts": {
+      "accepted": 52,
+      "added": 39,
+      "geometry": 9,
+      "old": 22,
+      "unavailable": 28,
+      "union": 61,
+      "unstable": 19
+    },
+    "daily": {
+      "2012-09-28": {
+        "accepted": 6,
+        "added": 6,
+        "geometry": 2,
+        "old": 0,
+        "unavailable": 2,
+        "union": 6,
+        "unstable": 2
+      },
+      "2012-10-28": {
+        "accepted": 6,
+        "added": 5,
+        "old": 3,
+        "unavailable": 2,
+        "union": 8,
+        "unstable": 4
+      },
+      "2012-11-04": {
+        "accepted": 5,
+        "added": 1,
+        "geometry": 2,
+        "old": 7,
+        "unavailable": 4,
+        "union": 8,
+        "unstable": 1
+      },
+      "2012-11-16": {
+        "accepted": 7,
+        "added": 6,
+        "old": 1,
+        "unavailable": 4,
+        "union": 7,
+        "unstable": 1
+      },
+      "2012-11-17": {
+        "accepted": 1,
+        "added": 1,
+        "geometry": 3,
+        "old": 0,
+        "unavailable": 8,
+        "union": 1
+      },
+      "2012-12-01": {
+        "accepted": 7,
+        "added": 3,
+        "old": 6,
+        "unavailable": 3,
+        "union": 9,
+        "unstable": 2
+      },
+      "2013-01-10": {
+        "accepted": 4,
+        "added": 4,
+        "geometry": 1,
+        "old": 1,
+        "unavailable": 2,
+        "union": 5,
+        "unstable": 5
+      },
+      "2013-02-23": {
+        "accepted": 6,
+        "added": 3,
+        "old": 4,
+        "unavailable": 2,
+        "union": 7,
+        "unstable": 4
+      },
+      "2013-04-05": {
+        "accepted": 10,
+        "added": 10,
+        "geometry": 1,
+        "old": 0,
+        "unavailable": 1,
+        "union": 10
+      }
+    },
+    "notes": {
+      "fit": 80,
+      "short sweep": 28
+    },
+    "planar": {
+      "counts": {
+        "below_motion": 17,
+        "control": 3,
+        "missing_endpoint": 2,
+        "no_reference": 86
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 3,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 3
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-09-28": null,
+        "2012-10-28": null,
+        "2012-11-04": null,
+        "2012-11-16": null,
+        "2012-11-17": null,
+        "2012-12-01": null,
+        "2013-01-10": null,
+        "2013-02-23": null,
+        "2013-04-05": null
+      }
+    },
+    "quarter": {
+      "counts": {
+        "ambiguous": 3,
+        "below_motion": 41,
+        "control": 15,
+        "missing_endpoint": 2,
+        "no_reference": 47
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 15,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 15
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-09-28": null,
+        "2012-10-28": null,
+        "2012-11-04": null,
+        "2012-11-16": null,
+        "2012-11-17": null,
+        "2012-12-01": null,
+        "2013-01-10": null,
+        "2013-02-23": null,
+        "2013-04-05": null
+      }
+    },
+    "second": {
+      "counts": {
+        "ambiguous": 12,
+        "below_motion": 41,
+        "control": 6,
+        "missing_endpoint": 2,
+        "no_reference": 47
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 6,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 6
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-09-28": null,
+        "2012-10-28": null,
+        "2012-11-04": null,
+        "2012-11-16": null,
+        "2012-11-17": null,
+        "2012-12-01": null,
+        "2013-01-10": null,
+        "2013-02-23": null,
+        "2013-04-05": null
+      }
+    },
+    "union": {
+      "counts": {
+        "ambiguous": 1,
+        "below_motion": 41,
+        "control": 17,
+        "missing_endpoint": 2,
+        "no_reference": 47
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 17,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 17
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-09-28": null,
+        "2012-10-28": null,
+        "2012-11-04": null,
+        "2012-11-16": null,
+        "2012-11-17": null,
+        "2012-12-01": null,
+        "2013-01-10": null,
+        "2013-02-23": null,
+        "2013-04-05": null
+      }
+    }
+  },
+  "development": {
+    "added": {
+      "counts": {
+        "ambiguous": 2,
+        "below_motion": 1,
+        "control": 9,
+        "no_reference": 12
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 9,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 9
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-01-08": null,
+        "2012-01-15": null
+      }
+    },
+    "added_errors_m": {
+      "maximum": 1.1349,
+      "median": 0.16233,
+      "n": 12,
+      "p95": 0.79827
+    },
+    "added_moving_errors_m": {
+      "maximum": 1.1349,
+      "median": 0.1784,
+      "n": 11,
+      "p95": 0.82887
+    },
+    "clock": {
+      "blocks": 6511,
+      "intervals": 651188,
+      "off_cadence": 3564,
+      "residual_us": {
+        "maximum": 102.0,
+        "median": 3.0,
+        "n": 3564,
+        "p95": 12.0
+      }
+    },
+    "counts": {
+      "accepted": 13,
+      "added": 12,
+      "geometry": 3,
+      "old": 2,
+      "unavailable": 1,
+      "union": 14,
+      "unstable": 7
+    },
+    "daily": {
+      "2012-01-08": {
+        "accepted": 8,
+        "added": 7,
+        "old": 2,
+        "unavailable": 1,
+        "union": 9,
+        "unstable": 3
+      },
+      "2012-01-15": {
+        "accepted": 5,
+        "added": 5,
+        "geometry": 3,
+        "old": 0,
+        "union": 5,
+        "unstable": 4
+      }
+    },
+    "notes": {
+      "fit": 23,
+      "short sweep": 1
+    },
+    "planar": {
+      "counts": {
+        "below_motion": 1,
+        "control": 1,
+        "no_reference": 22
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 1,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 1
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-01-08": null,
+        "2012-01-15": null
+      }
+    },
+    "quarter": {
+      "counts": {
+        "ambiguous": 3,
+        "below_motion": 2,
+        "control": 9,
+        "no_reference": 10
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 9,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 9
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-01-08": null,
+        "2012-01-15": null
+      }
+    },
+    "second": {
+      "counts": {
+        "ambiguous": 12,
+        "below_motion": 2,
+        "no_reference": 10
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": null,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": null,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-01-08": null,
+        "2012-01-15": null
+      }
+    },
+    "union": {
+      "counts": {
+        "ambiguous": 2,
+        "below_motion": 2,
+        "control": 10,
+        "no_reference": 10
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "control": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 10,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 10
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        }
+      },
+      "omit_one": {
+        "2012-01-08": null,
+        "2012-01-15": null
+      }
+    }
+  }
+}
