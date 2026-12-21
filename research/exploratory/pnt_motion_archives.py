@@ -15,10 +15,11 @@ DAYS = """2012-01-08 2012-01-15 2012-01-22 2012-02-02 2012-02-04 2012-02-05 2012
 BASE = 'https://s3.us-east-2.amazonaws.com/nclt.perl.engin.umich.edu/sensor_data/'
 
 
-def fetch(root, day):
-    name = day + '_sen.tar.gz'
+def fetch(root, day, *, hokuyo=False):
+    name = day + ('_hokuyo.tar.gz' if hokuyo else '_sen.tar.gz')
+    base = BASE.replace('/sensor_data/', '/hokuyo_data/') if hokuyo else BASE
     path = root / name
-    record = dict(day=day, url=BASE + name, errors=[])
+    record = dict(day=day, url=base + name, errors=[])
     if not path.is_file():
         for delay in (0, 3, 10):
             time.sleep(delay)
@@ -35,19 +36,21 @@ def fetch(root, day):
     if path.is_file():
         data = path.read_bytes()
         record.update(size=len(data), sha256=sha256(data).hexdigest())
-    (root / (day + '.json')).write_text(json.dumps(record, indent=2), encoding='utf8')
+    receipt = day + ('.hokuyo.json' if hokuyo else '.json')
+    (root / receipt).write_text(json.dumps(record, indent=2), encoding='utf8')
     return record
 
 
-def download(root):
+def download(root, *, hokuyo=False):
     root.mkdir(exist_ok=True, parents=True)
     with ThreadPoolExecutor(max_workers=3) as pool:
-        return list(pool.map(lambda day: fetch(root, day), DAYS))
+        return list(pool.map(lambda day: fetch(root, day, hokuyo=hokuyo), DAYS))
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('cache', type=Path)
+    parser.add_argument('--hokuyo', action='store_true')
     args = parser.parse_args()
-    files = download(args.cache)
+    files = download(args.cache, hokuyo=args.hokuyo)
     print(len(files), sum(f.get('size', 0) for f in files), [f for f in files if f['errors']])

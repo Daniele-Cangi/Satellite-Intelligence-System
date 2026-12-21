@@ -11,6 +11,15 @@ storici conservano il loro significato originale.
 
 ## P2 e persistenza delle anomalie locali
 
+La [verifica con traiettorie LiDAR](../research/exploratory/PNT_LIDAR.md)
+riduce il 95° percentile dello scarto tra gli orari dei fix da 439 a
+81 ms e da 340 a 89 ms nei due gruppi. Perde 361 finestre su 4.563.
+Solo 1.138 finestre su 5.380 superano il controllo LiDAR rigoroso.
+All'1% di allarmi attesi sui movimenti coerenti, la divergenza rileva
+0 casi su 3 contro 1 nel primo gruppo e 6 su 13 contro 2 nel secondo.
+Il vantaggio rimane instabile. Restano aperti la latenza effettiva dei
+ricevitori e il riscontro indipendente delle cause delle anomalie.
+
 La [verifica in movimento con il dataset NCLT](../research/exploratory/PNT_MOTION.md)
 usa odometria, ruote e giroscopio come riferimenti per lo spostamento
 e il tempo relativo del computer di bordo. Con Garmin come ricevitore
