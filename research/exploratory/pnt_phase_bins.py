@@ -22,7 +22,7 @@ SITES = ('KIR000SWE_R', 'SOD300FIN_R', 'KEV200FIN_R')
 STARTS = (date(2024, 4, 16), date(2024, 9, 16))
 TRAIN, TEST = 15, 20
 BINS = 288
-OUTPUT = Path(__file__).parent / 'results' / 'pnt_phase_bins_v1.json.gz'
+OUTPUT = Path(__file__).parent / 'results' / 'pnt_phase_bins_v2.json.gz'
 
 
 def sources():

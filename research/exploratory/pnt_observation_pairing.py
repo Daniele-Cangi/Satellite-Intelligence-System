@@ -12,6 +12,7 @@ import hashlib
 import io
 import json
 import math
+import re
 from pathlib import Path
 import tarfile
 
@@ -121,6 +122,33 @@ def reference_s1c(content, day, marker):
     return {(int(t), sv): value for (t, sv), (value,) in rows.items()}, counts
 
 
+def _non_gps_phase_update(lines, count):
+    """Only explicit BeiDou shifts (including continuations) and GLONASS metadata."""
+    remaining = 0
+    for _ in range(count):
+        record = next(lines, '')
+        label = record[60:].strip()
+        if not remaining and label in ('GLONASS SLOT / FRQ #', 'GLONASS COD/PHS/BIS'):
+            continue
+        if label != 'SYS / PHASE SHIFT':
+            raise ValueError('unexpected phase header update')
+        if remaining:
+            if record[:18].strip():
+                raise ValueError('invalid phase shift continuation')
+        else:
+            if not re.fullmatch(r'C L[0-9][A-Z]', record[:5]):
+                raise ValueError('unexpected phase shift system')
+            remaining = int(record[16:18].strip() or 0)
+        satellites = record[18:60].split()
+        if any(not re.fullmatch(r'C[0-9]{2}', sv) for sv in satellites):
+            raise ValueError('unexpected phase shift satellite')
+        remaining -= len(satellites)
+        if remaining < 0:
+            raise ValueError('phase shift count mismatch')
+    if remaining:
+        raise ValueError('incomplete phase shift update')
+
+
 def _reference_fields(content, day, signals, code_kind, native_epochs, *, allow_glo_update=False):
     lines = iter(content.splitlines())
     types, system, headers = [], None, {}
@@ -182,6 +210,10 @@ def _reference_fields(content, day, signals, code_kind, native_epochs, *, allow_
         flag, record_count = int(fields[6]), int(fields[7])
         if record_count < 0:
             raise ValueError('negative RINEX epoch record count')
+        if code_kind == 'phase' and flag == 4 and record_count > 0:
+            _non_gps_phase_update(lines, record_count)
+            counts['non_gps_updates'] += 1
+            continue
         # A GLONASS-only event can share a timestamp with ordinary GPS observations.
         if allow_glo_update and flag == 4 and record_count == 1:
             change = next(lines, '')
