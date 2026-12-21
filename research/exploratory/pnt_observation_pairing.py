@@ -95,12 +95,26 @@ def reference_codes(content, day, *, signals=('C1C', 'C2W'), native_epochs=False
     return _reference_fields(content, day, signals, code_kind, native_epochs)
 
 
-def reference_s1c(content, day, marker):
-    """Read GPS L1 C/A strength on exact grid tags, never as pseudorange."""
+def _check_marker(content, marker):
     header = content.split('END OF HEADER', 1)[0].splitlines()
     names = [s[:60].strip() for s in header if s[60:].strip() == 'MARKER NAME']
     if len(marker) != 9 or len(names) != 1 or names[0] not in (marker, marker[:4]):
         raise ValueError('unexpected RINEX marker')
+
+
+def reference_phase(content, day, marker):
+    """Signed GPS L1C/L2W cycles for differencing, excluding flagged rows."""
+    _check_marker(content, marker)
+    rows, counts = _reference_fields(content, day, ('L1C', 'L2W'), 'phase', True,
+                                     allow_glo_update=True)
+    if any(t % 30 for t, _ in rows):
+        raise ValueError('non-grid phase observations')
+    return rows, counts
+
+
+def reference_s1c(content, day, marker):
+    """Read GPS L1 C/A strength on exact grid tags, never as pseudorange."""
+    _check_marker(content, marker)
     rows, counts = _reference_fields(content, day, ('S1C',), 's1c', True, allow_glo_update=True)
     if any(t % 30 for t, _ in rows):
         raise ValueError('non-grid S1C observations')
@@ -203,7 +217,12 @@ def _reference_fields(content, day, signals, code_kind, native_epochs, *, allow_
                 counts['missing_' + code_kind] += 1
                 continue
             values = tuple(map(float, code))
-            if not all(math.isfinite(v) and v > 0 for v in values):
+            if code_kind == 'phase' and any(record[17 + 16*i:18 + 16*i] not in ('', ' ', '0')
+                                            for i in indices):
+                counts['flagged_phase'] += 1
+                continue
+            if not all(math.isfinite(v) and (v != 0 if code_kind == 'phase' else v > 0)
+                       for v in values):
                 counts['invalid_' + code_kind] += 1
                 continue
             key = (seconds if native_epochs else round(seconds)), satellite
