@@ -36,9 +36,9 @@ FILES = {**{f'log{i}.csv': f'{CAMPAIGN}{i}.csv' for i in range(1, 4)},
          **{name: SIMULA + name for name in ('gps.csv', 'constellation.csv')}}
 
 
-def acquire(root, download):
+def acquire(root, download, files=FILES):
     receipts = {}
-    for name, url in FILES.items():
+    for name, url in files.items():
         path = root / name
         errors = []
         if download and not path.exists():
