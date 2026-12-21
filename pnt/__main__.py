@@ -111,6 +111,8 @@ def main():
     receiver.add_argument('--output-directory', required=True, type=Path, help='new private directory; contains credentials and data')
     android_analysis = commands.add_parser('android-analyze', help='GPS L1 Android/remote fixed-site geometry diagnostics')
     analysis = commands.add_parser('analyze', help='report code geometry, relative clock and data gaps')
+    analysis.add_argument('--step-screen', nargs=2, type=float, metavar=('THRESHOLD_M', 'TOLERANCE_M'),
+                          help='exploratory 30 s local and cross-site changes, unqualified limits')
     comparison = commands.add_parser('compare', help='compare original observations and software code ramps')
     transfer = commands.add_parser('transfer', help='test training-only external residual prediction on later epochs')
     nav_check = commands.add_parser('navigation', help='compare local decoded navigation issues with external files')
@@ -429,6 +431,7 @@ def main():
         else:
             if args.command == 'analyze':
                 from .fixed_site import analyze as function
+                options['step_screen'] = args.step_screen
             elif args.command == 'android-analyze':
                 from .android_network import analyze_android as function
             elif args.command == 'compare':

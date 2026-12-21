@@ -430,6 +430,16 @@ la prova non documenta riferimenti adeguati, controllo/challenge e beneficio
 aggiuntivo rispetto al locale; il solo chiarimento del PPS non basta.
 Nessuna nuova prova scientifica e avviata da questo aggiornamento.
 
+## PNT P2: estensione spaziale dei salti di codice
+
+Lo [studio SVN63 e il confronto con JammerTest](../research/exploratory/PNT_SVN63.md)
+documentano due anomalie G01 del 2023 con accordo fra stazioni distinte.
+Il controllo locale le vede entrambe. Il nuovo confronto conserva i singoli
+residui e i casi senza supporto, inclusi due grandi salti G14 nelle finestre
+di un'ora. Il replay FGI mostra superamenti locali senza riscontro nei due
+riferimenti. Diagnosi esplorativa, senza stima dei falsi allarmi o beneficio
+di rilevamento qualificato. P2 fisica e P3 restano aperte.
+
 ## Incremento attuale: limite causale alla ricezione Android
 
 La [diagnostica alla ricezione](../research/exploratory/PNT_ANDROID_CAUSAL_RECEIPT.md)
