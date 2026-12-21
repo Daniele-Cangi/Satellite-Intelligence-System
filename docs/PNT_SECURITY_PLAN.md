@@ -9,6 +9,18 @@ Il ciclo software mobile e completo in forma sperimentale; il beneficio fisico
 di sicurezza resta da dimostrare. Esperimenti conclusi, risultati e criteri
 storici conservano il loro significato originale.
 
+## P2 e stabilità del tasso di allarme
+
+Il [confronto temporale](../research/exploratory/PNT_ALARM_STABILITY.md)
+misura sei regole sui dati 2025 di Hel e di tre stazioni europee. La
+calibrazione a 28 giorni dà lo 0,994% sui campioni comuni di quiete della
+rete e lo 0,491% a Hel. Una soglia aggiornata rapidamente può assorbire
+un'anomalia persistente. I risultati distinguono misure, perturbazioni
+numeriche e confronto sui cinque episodi solari già esaminati.
+Il [vaglio dei riferimenti temporali](../research/exploratory/PNT_TIMING_SOURCES.md)
+identifica candidati per confronti relativi. Resta aperta la verifica
+dell'istante di acquisizione del ricevitore durante un attacco locale.
+
 ## P2 e falsi allarmi su un fenomeno naturale
 
 Lo [studio delle emissioni radio solari](../research/exploratory/PNT_SOLAR_RADIO.md)

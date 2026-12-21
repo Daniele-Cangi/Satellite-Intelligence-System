@@ -92,6 +92,22 @@ def reference_codes(content, day, *, signals=('C1C', 'C2W'), native_epochs=False
                    or code[1] not in '125' or not code[2].isalpha() for code in signals)):
         raise ValueError('expected distinct explicit GPS code signals')
     code_kind = 'dual_code' if signals == ('C1C', 'C2W') else 'requested_code'
+    return _reference_fields(content, day, signals, code_kind, native_epochs)
+
+
+def reference_s1c(content, day, marker):
+    """Read GPS L1 C/A strength on exact grid tags, never as pseudorange."""
+    header = content.split('END OF HEADER', 1)[0].splitlines()
+    names = [s[:60].strip() for s in header if s[60:].strip() == 'MARKER NAME']
+    if len(marker) != 9 or len(names) != 1 or names[0] not in (marker, marker[:4]):
+        raise ValueError('unexpected RINEX marker')
+    rows, counts = _reference_fields(content, day, ('S1C',), 's1c', True, allow_glo_update=True)
+    if any(t % 30 for t, _ in rows):
+        raise ValueError('non-grid S1C observations')
+    return {(int(t), sv): value for (t, sv), (value,) in rows.items()}, counts
+
+
+def _reference_fields(content, day, signals, code_kind, native_epochs, *, allow_glo_update=False):
     lines = iter(content.splitlines())
     types, system, headers = [], None, {}
     declared_gps_types = None
@@ -152,6 +168,13 @@ def reference_codes(content, day, *, signals=('C1C', 'C2W'), native_epochs=False
         flag, record_count = int(fields[6]), int(fields[7])
         if record_count < 0:
             raise ValueError('negative RINEX epoch record count')
+        # A GLONASS-only event can share a timestamp with ordinary GPS observations.
+        if allow_glo_update and flag == 4 and record_count == 1:
+            change = next(lines, '')
+            if change[60:].strip() not in ('GLONASS SLOT / FRQ #', 'GLONASS COD/PHS/BIS'):
+                raise ValueError('unexpected header update')
+            counts['glonass_only_updates'] += 1
+            continue
         epoch_key = seconds if native_epochs else round(seconds / 30) * 30
         if epoch_key in seen_epochs:
             raise ValueError('duplicate external RINEX epoch')

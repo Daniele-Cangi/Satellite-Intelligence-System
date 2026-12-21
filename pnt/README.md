@@ -15,6 +15,9 @@ The [solar radio benchmark](../research/exploratory/PNT_SOLAR_RADIO.md)
 compares local, peer-only and combined GPS strength changes against
 independently observed solar flux. It includes a matched false-positive
 comparison and a separate prior-day threshold transfer check.
+The [alarm stability study](../research/exploratory/PNT_ALARM_STABILITY.md)
+compares six threshold rules, including a numerical persistence check
+and a separate replay on the five exposed radio episodes.
 
 ### Optional spatial check for abrupt satellite changes
 
