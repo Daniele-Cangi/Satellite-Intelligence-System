@@ -6,7 +6,6 @@ import csv
 from datetime import datetime, timedelta, timezone
 import gzip
 from hashlib import sha256
-import io
 import json
 import math
 from pathlib import Path
@@ -80,8 +79,8 @@ def schedule(root):
                     continue
                 long = end - start >= timedelta(hours=2)
                 daytime = (start.date().isoformat() in ('2025-09-17', '2025-09-18')
-                           and start.hour >= 9 and end <= start.replace(hour=16, minute=0,
-                                                                    second=0, microsecond=0)
+                           and start.hour >= 9
+                           and end <= start.replace(hour=16, minute=0, second=0, microsecond=0)
                            and end - start >= timedelta(minutes=15))
                 if long or daytime:
                     events.append(dict(id=row['testname'], start=row['started'], end=row['ended'],

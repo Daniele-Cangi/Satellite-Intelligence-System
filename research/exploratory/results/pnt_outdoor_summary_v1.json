@@ -1,0 +1,155 @@
+{
+  "outdoors_19_june_2017_node1F.txt#1": {
+    "admitted": [
+      1762,
+      590,
+      3465
+    ],
+    "bounded": {
+      "calibration_alerts": 5,
+      "test_alerts": 66,
+      "test_mae": 6.231742196432971,
+      "threshold": 61.37795
+    },
+    "coefficients": [
+      8878.813543959235,
+      -685.0701807520754,
+      13.175566852938914
+    ],
+    "constant": {
+      "calibration_alerts": 5,
+      "test_alerts": 66,
+      "test_mae": 5.697975871861472,
+      "threshold": 61.37795
+    },
+    "median": -0.21084999999999998,
+    "quadratic": {
+      "calibration_alerts": 5,
+      "test_alerts": 3117,
+      "test_mae": 2719.56344219156,
+      "threshold": 155.57854976941047
+    },
+    "requested": 6165,
+    "status": "FIT",
+    "test_c": [
+      22.59,
+      50.16
+    ],
+    "test_inside": 180,
+    "train_c": [
+      24.28,
+      28.19
+    ]
+  },
+  "outdoors_19_june_2017_node1F.txt#2": {
+    "admitted": [
+      1771,
+      342,
+      0
+    ],
+    "requested": 2149,
+    "status": "INSUFFICIENT"
+  },
+  "outdoors_19_june_2017_node2F.txt#1": {
+    "admitted": [
+      1760,
+      590,
+      3638
+    ],
+    "bounded": {
+      "calibration_alerts": 5,
+      "test_alerts": 12,
+      "test_mae": 4.105012642481602,
+      "threshold": 74.656339
+    },
+    "coefficients": [
+      -340.01467812309176,
+      25.79662620536165,
+      -0.4875415402979648
+    ],
+    "constant": {
+      "calibration_alerts": 5,
+      "test_alerts": 12,
+      "test_mae": 4.077381064046179,
+      "threshold": 74.656339
+    },
+    "median": -0.019624,
+    "quadratic": {
+      "calibration_alerts": 5,
+      "test_alerts": 1773,
+      "test_mae": 102.6529207724336,
+      "threshold": 70.14141207301984
+    },
+    "requested": 6168,
+    "status": "FIT",
+    "test_c": [
+      22.46,
+      51.66
+    ],
+    "test_inside": 172,
+    "train_c": [
+      24.16,
+      27.91
+    ]
+  },
+  "outdoors_19_june_2017_node2F.txt#2": {
+    "admitted": [
+      1771,
+      340,
+      0
+    ],
+    "requested": 2147,
+    "status": "INSUFFICIENT"
+  },
+  "outdoors_19_june_2017_node3F.txt#1": {
+    "admitted": [
+      1760,
+      590,
+      3649
+    ],
+    "bounded": {
+      "calibration_alerts": 5,
+      "test_alerts": 10,
+      "test_mae": 4.221125069836988,
+      "threshold": 69.54402999999999
+    },
+    "coefficients": [
+      214.77054585197462,
+      -16.477371533741312,
+      0.31491676253376255
+    ],
+    "constant": {
+      "calibration_alerts": 5,
+      "test_alerts": 10,
+      "test_mae": 4.212181861879967,
+      "threshold": 69.54402999999999
+    },
+    "median": 0.051753,
+    "quadratic": {
+      "calibration_alerts": 5,
+      "test_alerts": 1484,
+      "test_mae": 67.94840101779843,
+      "threshold": 68.91720011030706
+    },
+    "requested": 6156,
+    "status": "FIT",
+    "test_c": [
+      22.34,
+      52.35
+    ],
+    "test_inside": 169,
+    "train_c": [
+      24.14,
+      27.79
+    ]
+  },
+  "outdoors_19_june_2017_node3F.txt#2": {
+    "admitted": [
+      1769,
+      352,
+      0
+    ],
+    "requested": 2159,
+    "status": "INSUFFICIENT"
+  }
+}

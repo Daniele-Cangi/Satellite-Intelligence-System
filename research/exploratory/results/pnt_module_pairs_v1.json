@@ -8,7 +8,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -16,7 +21,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "before": {
@@ -26,7 +36,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 4.0,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -34,7 +49,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 4.0,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "during": {
@@ -44,7 +64,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 6.745,
-          "requested": 179
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -52,7 +77,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 6.74,
-          "requested": 179
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "id": "1.16.5",
@@ -63,7 +93,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 6.745,
-          "requested": 169
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -71,7 +106,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 6.74,
-          "requested": 169
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "start": "2025-09-16T17:00:11.334Z"
@@ -84,7 +124,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 18.83,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -92,7 +137,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 22.47,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "before": {
@@ -102,7 +152,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 3.95,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -110,7 +165,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 3.95,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "during": {
@@ -120,7 +180,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 7.75,
-          "requested": 19
+          "requested": 19,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -128,7 +193,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 10.09,
-          "requested": 19
+          "requested": 19,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "id": "2.1.9",
@@ -139,7 +209,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 7.75,
-          "requested": 9
+          "requested": 9,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -147,7 +222,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 10.09,
-          "requested": 9
+          "requested": 9,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "start": "2025-09-17T09:25:01.207Z"
@@ -160,7 +240,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -168,7 +253,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "before": {
@@ -178,7 +268,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 10.3,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -186,7 +281,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 10.285,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "during": {
@@ -196,7 +296,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 18.83,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -204,7 +309,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 22.47,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "id": "2.1.10",
@@ -215,7 +325,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 0.81,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -223,7 +338,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 0.81,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "start": "2025-09-17T09:50:02.943Z"
@@ -236,7 +356,12 @@
           "over100": 13,
           "over1000": 0,
           "peak_m": 239.215,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 5,
+            "200": 3,
+            "50": 9
+          }
         },
         "same": {
           "longest": 9,
@@ -244,7 +369,12 @@
           "over100": 13,
           "over1000": 0,
           "peak_m": 239.47,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 5,
+            "200": 3,
+            "50": 9
+          }
         }
       },
       "before": {
@@ -254,7 +384,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 5.34,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -262,7 +397,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 5.34,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "during": {
@@ -272,7 +412,12 @@
           "over100": 14,
           "over1000": 0,
           "peak_m": 124.78,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
         },
         "same": {
           "longest": 14,
@@ -280,7 +425,12 @@
           "over100": 14,
           "over1000": 0,
           "peak_m": 124.78,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
         }
       },
       "id": "2.8.2",
@@ -291,7 +441,12 @@
           "over100": 4,
           "over1000": 0,
           "peak_m": 123.51,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 4
+          }
         },
         "same": {
           "longest": 4,
@@ -299,7 +454,12 @@
           "over100": 4,
           "over1000": 0,
           "peak_m": 123.51,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 4
+          }
         }
       },
       "start": "2025-09-17T10:45:01.147Z"
@@ -312,7 +472,12 @@
           "over100": 27,
           "over1000": 0,
           "peak_m": 217.495,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 25,
+            "200": 2,
+            "50": 30
+          }
         },
         "same": {
           "longest": 27,
@@ -320,7 +485,12 @@
           "over100": 27,
           "over1000": 0,
           "peak_m": 218.2,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 25,
+            "200": 2,
+            "50": 30
+          }
         }
       },
       "before": {
@@ -330,7 +500,12 @@
           "over100": 8,
           "over1000": 0,
           "peak_m": 208.5,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 16
+          }
         },
         "same": {
           "longest": 3,
@@ -338,7 +513,12 @@
           "over100": 7,
           "over1000": 0,
           "peak_m": 208.5,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 16
+          }
         }
       },
       "during": {
@@ -348,7 +528,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 61.375,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 5
+          }
         },
         "same": {
           "longest": 0,
@@ -356,7 +541,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 61.38,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 5
+          }
         }
       },
       "id": "2.2.2",
@@ -367,7 +557,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 44.21,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -375,7 +570,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 44.22,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "start": "2025-09-17T12:40:00.616Z"
@@ -388,7 +588,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 75.45,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 10
+          }
         },
         "same": {
           "longest": 0,
@@ -396,7 +601,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 75.585,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 10
+          }
         }
       },
       "before": {
@@ -406,7 +616,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 128.085,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 3
+          }
         },
         "same": {
           "longest": 1,
@@ -414,7 +629,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 128.15,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 3
+          }
         }
       },
       "during": {
@@ -424,7 +644,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 7.5649999999999995,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -432,7 +657,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 7.57,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "id": "2.3.11",
@@ -443,7 +673,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 7.5649999999999995,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -451,7 +686,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 7.57,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "start": "2025-09-17T14:10:02.981Z"
@@ -464,7 +704,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -472,7 +717,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "before": {
@@ -482,7 +732,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 6.835,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -490,7 +745,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 6.845,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "during": {
@@ -500,7 +760,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 99.755,
-          "requested": 179
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
         },
         "same": {
           "longest": 0,
@@ -508,7 +773,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 99.89,
-          "requested": 179
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
         }
       },
       "id": "2.3.17",
@@ -519,7 +789,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 99.755,
-          "requested": 169
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
         },
         "same": {
           "longest": 0,
@@ -527,7 +802,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 99.89,
-          "requested": 169
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
         }
       },
       "start": "2025-09-17T17:00:01.541Z"
@@ -540,7 +820,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 3.51,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -548,7 +833,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 3.51,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "before": {
@@ -558,7 +848,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 4.46,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -566,7 +861,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 4.46,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "during": {
@@ -576,7 +876,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 225.05,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
         },
         "same": {
           "longest": 1,
@@ -584,7 +889,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 212.38,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
         }
       },
       "id": "2.5.22",
@@ -595,7 +905,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 225.05,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
         },
         "same": {
           "longest": 1,
@@ -603,7 +918,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 212.38,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
         }
       },
       "start": "2025-09-18T09:35:01.904Z"
@@ -616,7 +936,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 28.064999999999998,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -624,7 +949,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 28.07,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "before": {
@@ -634,7 +964,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 3.51,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -642,7 +977,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 3.51,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "during": {
@@ -652,7 +992,12 @@
           "over100": 8,
           "over1000": 0,
           "peak_m": 646.52,
-          "requested": 34
+          "requested": 34,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 6
+          }
         },
         "same": {
           "longest": 10,
@@ -660,7 +1005,12 @@
           "over100": 10,
           "over1000": 0,
           "peak_m": 646.42,
-          "requested": 34
+          "requested": 34,
+          "sensitivity": {
+            "125": 10,
+            "200": 10,
+            "50": 10
+          }
         }
       },
       "id": "2.5.25",
@@ -671,7 +1021,12 @@
           "over100": 3,
           "over1000": 0,
           "peak_m": 646.52,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 2,
+            "200": 2,
+            "50": 2
+          }
         },
         "same": {
           "longest": 5,
@@ -679,7 +1034,12 @@
           "over100": 5,
           "over1000": 0,
           "peak_m": 646.42,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 5,
+            "200": 5,
+            "50": 5
+          }
         }
       },
       "start": "2025-09-18T10:25:01.665Z"
@@ -692,7 +1052,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -700,7 +1065,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "before": {
@@ -710,7 +1080,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 459.1,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
         },
         "same": {
           "longest": 1,
@@ -718,7 +1093,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 477.51,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
         }
       },
       "during": {
@@ -728,7 +1108,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -736,7 +1121,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "id": "2.5.6",
@@ -747,7 +1137,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         },
         "same": {
           "longest": 0,
@@ -755,7 +1150,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": null,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
         }
       },
       "start": "2025-09-18T12:40:01.097Z"
@@ -768,7 +1168,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 106.04,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 5
+          }
         },
         "same": {
           "longest": 3,
@@ -776,7 +1181,12 @@
           "over100": 3,
           "over1000": 0,
           "peak_m": 107.58500000000001,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 9
+          }
         }
       },
       "before": {
@@ -786,7 +1196,12 @@
           "over100": 6,
           "over1000": 0,
           "peak_m": 251.10500000000002,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 8
+          }
         },
         "same": {
           "longest": 6,
@@ -794,7 +1209,12 @@
           "over100": 6,
           "over1000": 0,
           "peak_m": 251.11,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 8
+          }
         }
       },
       "during": {
@@ -804,7 +1224,12 @@
           "over100": 8,
           "over1000": 0,
           "peak_m": 287.265,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 8,
+            "200": 7,
+            "50": 9
+          }
         },
         "same": {
           "longest": 8,
@@ -812,7 +1237,12 @@
           "over100": 8,
           "over1000": 0,
           "peak_m": 287.365,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 8,
+            "200": 7,
+            "50": 9
+          }
         }
       },
       "id": "2.5.15",
@@ -823,7 +1253,12 @@
           "over100": 3,
           "over1000": 0,
           "peak_m": 247.725,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 3,
+            "200": 2,
+            "50": 4
+          }
         },
         "same": {
           "longest": 3,
@@ -831,7 +1266,12 @@
           "over100": 3,
           "over1000": 0,
           "peak_m": 247.82999999999998,
-          "requested": 4
+          "requested": 4,
+          "sensitivity": {
+            "125": 3,
+            "200": 2,
+            "50": 4
+          }
         }
       },
       "start": "2025-09-18T13:45:00.697Z"
@@ -844,7 +1284,12 @@
           "over100": 15,
           "over1000": 0,
           "peak_m": 126.59,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 30
+          }
         },
         "same": {
           "longest": 15,
@@ -852,7 +1297,12 @@
           "over100": 15,
           "over1000": 0,
           "peak_m": 126.575,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 30
+          }
         }
       },
       "before": {
@@ -862,7 +1312,12 @@
           "over100": 9,
           "over1000": 0,
           "peak_m": 294.685,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 9,
+            "200": 8,
+            "50": 10
+          }
         },
         "same": {
           "longest": 9,
@@ -870,7 +1325,12 @@
           "over100": 9,
           "over1000": 0,
           "peak_m": 294.83500000000004,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 9,
+            "200": 8,
+            "50": 10
+          }
         }
       },
       "during": {
@@ -880,7 +1340,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 106.04,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
         },
         "same": {
           "longest": 3,
@@ -888,7 +1353,12 @@
           "over100": 3,
           "over1000": 0,
           "peak_m": 107.58500000000001,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 18
+          }
         }
       },
       "id": "2.5.16",
@@ -899,7 +1369,12 @@
           "over100": 1,
           "over1000": 0,
           "peak_m": 106.04,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 9
+          }
         },
         "same": {
           "longest": 3,
@@ -907,7 +1382,12 @@
           "over100": 3,
           "over1000": 0,
           "peak_m": 107.58500000000001,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 13
+          }
         }
       },
       "start": "2025-09-18T14:15:01.165Z"
@@ -920,7 +1400,12 @@
           "over100": 10,
           "over1000": 0,
           "peak_m": 372.79,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 9
+          }
         },
         "same": {
           "longest": 7,
@@ -928,7 +1413,12 @@
           "over100": 15,
           "over1000": 0,
           "peak_m": 369.31,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 7,
+            "200": 7,
+            "50": 9
+          }
         }
       },
       "before": {
@@ -938,7 +1428,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 96.03,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 29
+          }
         },
         "same": {
           "longest": 0,
@@ -946,7 +1441,12 @@
           "over100": 0,
           "over1000": 0,
           "peak_m": 98.265,
-          "requested": 30
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 30
+          }
         }
       },
       "during": {
@@ -956,7 +1456,12 @@
           "over100": 22,
           "over1000": 0,
           "peak_m": 315.355,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 2,
+            "200": 2,
+            "50": 24
+          }
         },
         "same": {
           "longest": 18,
@@ -964,7 +1469,12 @@
           "over100": 22,
           "over1000": 0,
           "peak_m": 315.36,
-          "requested": 24
+          "requested": 24,
+          "sensitivity": {
+            "125": 2,
+            "200": 2,
+            "50": 24
+          }
         }
       },
       "id": "2.5.26",
@@ -975,7 +1485,12 @@
           "over100": 13,
           "over1000": 0,
           "peak_m": 124.97,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
         },
         "same": {
           "longest": 13,
@@ -983,7 +1498,12 @@
           "over100": 13,
           "over1000": 0,
           "peak_m": 124.975,
-          "requested": 14
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
         }
       },
       "start": "2025-09-18T14:55:01.353Z"

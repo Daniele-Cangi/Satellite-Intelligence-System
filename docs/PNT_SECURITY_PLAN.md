@@ -9,6 +9,17 @@ Il ciclo software mobile e completo in forma sperimentale; il beneficio fisico
 di sicurezza resta da dimostrare. Esperimenti conclusi, risultati e criteri
 storici conservano il loro significato originale.
 
+## P2 e persistenza delle anomalie locali
+
+Il [confronto fra due moduli sullo stesso nodo](../research/exploratory/PNT_LOCAL_TIMING.md)
+trova 18 minuti consecutivi di separazione superiore a 100 m nella prova
+2.5.26 di JammerTest 2025. A 125 m ne restano due. Il registro degli
+organizzatori è esterno alle soluzioni GNSS. Mancano un limite verificato
+sull'errore del tempo di acquisizione e la posizione vera del nodo.
+Le prove termiche separate documentano derive relative fra sensori e
+coordinatore. La correzione in temperatura peggiora su alcuni dispositivi.
+Non si ricava un tasso di falsi allarmi GNSS da queste misure.
+
 ## P2 e stabilità del tasso di allarme
 
 Lo [studio della persistenza](../research/exploratory/PNT_PERSISTENCE.md)

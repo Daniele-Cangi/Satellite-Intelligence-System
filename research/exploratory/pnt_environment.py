@@ -7,24 +7,47 @@ from pathlib import Path
 
 import numpy as np
 
-from .pnt_local_inputs import LAB, OUTPUT, acquire, chamber
+from .pnt_local_inputs import ASN, LAB, OUTPUT, acquire, chamber
 
 
 SESSIONS = ('indoors_08_may_2017', 'outdoors_19_june_2017')
 FILES = {f'{name}_node{i}F.txt': LAB.replace('temperature_chamber_2017', name) + f'node{i}F.txt'
          for name in SESSIONS for i in (1, 2, 3)}
 INPUT = OUTPUT.parent / 'pnt_environment_v1.json.gz'
+SEGMENTS = OUTPUT.parent / 'pnt_outdoor_segments_v1.json.gz'
 
 
-def collect(root, download):
+def segments(lines):
+    """Keep both sides of each ASN reversal as separate exploratory fits."""
+    previous, block = None, []
+    for line in lines:
+        if match := ASN.search(line):
+            slot = (int(match[1], 16) << 32) + int(match[2], 16)
+            if previous is not None and slot < previous:
+                yield chamber(block)
+                block = []
+            previous = slot
+        block.append(line)
+    if block:
+        yield chamber(block)
+
+
+def collect(root, download, split=False):
     root.mkdir(exist_ok=True, parents=True)
     receipts = acquire(root, download, FILES)
+    if split:
+        old = json.loads(gzip.decompress(INPUT.read_bytes()))['receipts']
+        if any(receipts[k]['sha256'] != old[k]['sha256'] for k in FILES):
+            raise ValueError('environmental inputs changed')
     result = {}
     for name in FILES:
+        if split and not name.startswith('outdoors_'):
+            continue
         with (root / name).open(encoding='utf-8', errors='replace') as stream:
-            session = chamber(stream)
-        session.pop('estimates', None)
-        result[name] = session
+            sessions = segments(stream) if split else [chamber(stream)]
+            for i, session in enumerate(sessions, 1):
+                session.pop('estimates', None)
+                result[f'{name}#{i}' if split else name] = session
     return dict(receipts=receipts, sessions=result)
 
 
@@ -61,21 +84,23 @@ def evaluate(session):
 
 
 def study(source):
-    return {name: evaluate(source['sessions'][name]) for name in FILES}
+    return {name: evaluate(session) for name, session in source['sessions'].items()}
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--cache', type=Path)
     parser.add_argument('--download', action='store_true')
+    parser.add_argument('--split', action='store_true', help='Exploratory outdoor segments')
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
     if args.cache and args.output:
-        obj = collect(args.cache, args.download)
+        obj = collect(args.cache, args.download, args.split)
         raw = json.dumps(obj, sort_keys=True, allow_nan=False, separators=(',', ':')).encode()
         args.output.write_bytes(gzip.compress(raw, mtime=0))
     elif args.cache or args.output or args.download:
         parser.error('rebuild requires --cache and --output')
     else:
-        obj = json.loads(gzip.decompress(INPUT.read_bytes()))
+        path = SEGMENTS if args.split else INPUT
+        obj = json.loads(gzip.decompress(path.read_bytes()))
     print(json.dumps(study(obj), indent=2, sort_keys=True, allow_nan=False))

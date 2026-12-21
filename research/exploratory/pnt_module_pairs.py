@@ -60,8 +60,20 @@ def summary(values):
         flags = [x is not None and x > 100 for x in medians]
         result[mode] = dict(n=len(valid), requested=len(values), over100=sum(flags),
                             over1000=sum(x > 1000 for x in valid), longest=longest(flags),
-                            peak_m=max(valid, default=None))
+                            peak_m=max(valid, default=None),
+                            sensitivity={str(t): longest(x is not None and x > t for x in medians)
+                                         for t in (50, 125, 200)})
     return result
+
+
+def summarize(events, by_minute):
+    results = []
+    for e in events:
+        periods = windows_for(e)
+        periods['interior'] = periods['during'][5:-5]
+        results.append(dict(id=e['id'], start=e['start'],
+                            **{k: summary([by_minute[m] for m in v]) for k, v in periods.items()}))
+    return results
 
 
 def study(path):
@@ -69,13 +81,7 @@ def study(path):
     minutes = {m for e in events for part in windows_for(e).values() for m in part}
     quality, xy = positions(path, minutes)
     by_minute = {m: separations(xy, m) for m in minutes}
-    results = []
-    for e in events:
-        periods = windows_for(e)
-        periods['interior'] = periods['during'][5:-5]
-        results.append(dict(id=e['id'], start=e['start'],
-                            **{k: summary([by_minute[m] for m in v]) for k, v in periods.items()}))
-    return dict(events=results, fix_field=quality, minutes=by_minute)
+    return dict(events=summarize(events, by_minute), fix_field=quality, minutes=by_minute)
 
 
 if __name__ == '__main__':
