@@ -50,3 +50,18 @@ missing support, all unmatched candidates and all forecasts. One-to-one
 match within ±30 s (about 1.25% of a cycle). Measure signed timing
 errors. No refit. This tests recurrence at one installation only. It
 does not identify the mechanism or authorize suppressing an alarm.
+
+## Longer horizon after the forward test
+
+The nine fixed forecasts in hours two and three all matched with
+absolute errors up to 13 s. Test whether this persists from 03:00
+through 23:59:59 GPS time on the same dates. Measurements beyond
+the first three hours have not been parsed. Use complete triples
+within that interval (centers 10801 to 86398). Keep the original
+fixed schedule without updating it. Compare a rolling forecast
+made after each confirmed step from the last two observed times.
+Start the rolling forecast with the final two steps from the
+forward check. No updates between events. Match to the very next
+observed step within ±30 s. Include losses, extra events and
+unsupported intervals. A forecast outside the test span is not
+scored. No changes to the first two studies or case attribution.
