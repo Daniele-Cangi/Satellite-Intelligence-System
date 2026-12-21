@@ -10,6 +10,7 @@ import pytest
 
 from research.exploratory import pnt_motion as motion
 from research.exploratory import pnt_motion_inputs as inputs
+from research.exploratory import pnt_motion_joint as joint
 
 
 def streams():
@@ -87,6 +88,8 @@ def test_exclude_fused_products_before_parsing():
             archive.addfile(item, io.BytesIO(text))
     data, _ = inputs.decode(raw.getvalue(), 'session')
     assert set(data) == set(inputs.CHANNELS)
+    grid, _ = inputs.decode(raw.getvalue(), 'session', grid_only=True)
+    assert set(grid).isdisjoint(inputs.RECEIVERS)
 
 
 def test_matched_ties_and_training_independence():
@@ -99,3 +102,42 @@ def test_matched_ties_and_training_independence():
     assert motion.compare(files, 'gps', True)['cuts'] == cuts
     with pytest.raises(ValueError, match='roster'):
         motion.study(files[::-1])
+
+
+def test_grid_excludes_both_receivers_and_checks_provenance():
+    data = streams()
+    expected = inputs.extract(data, grid_only=True)
+    del data['gps'], data['gps_rtk']
+    assert inputs.extract(data, grid_only=True) == expected
+    assert expected['bounds'][1] == [10, 10, 10, 10, 8, 12]
+    assert joint.outcome(10, 25, 8, 12) == 'novatel_only'
+    assert joint.outcome(25, 10, 8, 12) == 'garmin_only'
+    assert joint.outcome(25, 25, 8, 12) == 'both'
+    assert joint.outcome(12, 12, 8, 12) == 'ambiguous'
+    with pytest.raises(ValueError, match='provenance'):
+        joint.rows_for(dict(day='a'), dict(day='b'), 0)
+
+
+def test_offline_motion_receipts_and_denominators():
+    files = json.loads(gzip.decompress(inputs.OUTPUT.read_bytes()))
+    grids = json.loads(gzip.decompress(joint.REFERENCE.read_bytes()))
+    assert sum(f['windows'] for f in files) == 8692
+    for f, g in zip(files, grids, strict=True):
+        assert f['status'] == g['status'] == 'READ'
+        assert set(g['counts']) == {'kvh', 'wheels', 'odometry_mu_100hz'}
+        assert all(g['counts'][key] == f['counts'][key] for key in g['counts'])
+        assert len(f['sha256']) == 64
+    report = motion.study(files)
+    assert report == json.loads((inputs.ROOT / 'pnt_motion_summary_v1.json').read_bytes())
+    both = joint.study(files, grids)
+    assert both == json.loads((inputs.ROOT / 'pnt_motion_joint_v1.json').read_bytes())
+    for name in ('A', 'B'):
+        for target in inputs.RECEIVERS:
+            out = report[target]['stress'][name]
+            assert out['status'] == 'NOT_MET'
+            for key, stats in out['counts'].items():
+                assert stats.get('paired', 0) <= stats.get('local_available', 0) <= stats['total']
+                for field, n in stats.items():
+                    assert sum(row.get(key, {}).get(field, 0) for row in out['daily'].values()) == n
+            assert sum(x['total'] for x in out['counts'].values()) == sum(
+                both['common'][name]['counts'].values())

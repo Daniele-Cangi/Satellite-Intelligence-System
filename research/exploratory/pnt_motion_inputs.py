@@ -22,9 +22,10 @@ RECEIVERS = ('gps', 'gps_rtk')
 SECOND = 1_000_000
 
 
-def decode(raw, day):
+def decode(raw, day, grid_only=False):
     """Allowlist the five members before CSV parsing. Do not extract to disk."""
-    names = {f'{day}/{key}.csv': key for key in CHANNELS}
+    names = {f'{day}/{key}.csv': key for key in CHANNELS
+             if not grid_only or key not in RECEIVERS}
     data, audit = {}, {}
     with tarfile.open(fileobj=io.BytesIO(raw), mode='r|gz') as archive:
         for member in archive:
@@ -49,7 +50,7 @@ def decode(raw, day):
             data[key] = table[~duplicate]
             if not len(data[key]):
                 raise ValueError(f'no distinct timestamps {key}')
-    missing = sorted(set(CHANNELS) - set(data))
+    missing = sorted(set(names.values()) - set(data))
     if missing:
         raise ValueError('missing ' + ','.join(missing))
     return data, audit
@@ -144,7 +145,7 @@ def features(target, peer, paths):
     return np.column_stack((measured, *results, local, pair))
 
 
-def extract(data):
+def extract(data, grid_only=False):
     odom = trajectory(data['odometry_mu_100hz'])
     paths = (odom, dead_reckoning(data['wheels'], data['kvh']))
     first = (int(odom[0][0]) + 15 * SECOND - 1) // (15 * SECOND) * 15
@@ -152,6 +153,9 @@ def extract(data):
     if not first <= stop <= first + 86400:
         raise ValueError('unexpected odometry span')
     starts = np.arange(first, stop + 1, 15, dtype=np.int64)
+    if grid_only:
+        from .pnt_motion_joint import bounds
+        return dict(first=first, bounds=bounds(paths, starts))
     grid = (starts[:, None] + np.arange(11)) * SECOND
     both = [sample(data[key], grid) for key in RECEIVERS]
     result = dict(first=first, windows=len(starts))
@@ -162,7 +166,7 @@ def extract(data):
 
 
 def read(task):
-    root, day = task
+    root, day, grid_only = task
     record = json.loads((root / (day + '.json')).read_bytes())
     name = day + '_sen.tar.gz'
     if record['day'] != day or record['url'] != BASE + name:
@@ -173,8 +177,8 @@ def read(task):
     if sha256(raw).hexdigest() != record['sha256']:
         raise ValueError('archive digest changed')
     try:
-        data, audit = decode(raw, day)
-        return dict(record, status='READ', counts=audit, **extract(data))
+        data, audit = decode(raw, day, grid_only)
+        return dict(record, status='READ', counts=audit, **extract(data, grid_only))
     except (ValueError, OSError, tarfile.TarError, EOFError) as exc:
         return dict(record, status='REJECTED', reason=str(exc))
 
@@ -184,8 +188,9 @@ if __name__ == '__main__':
     parser.add_argument('cache', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--workers', type=int, default=2)
+    parser.add_argument('--grid-only', action='store_true', help='Emit independent reference grid')
     args = parser.parse_args()
     with ProcessPoolExecutor(max_workers=args.workers) as pool:
-        items = list(pool.map(read, [(args.cache, day) for day in DAYS]))
+        items = list(pool.map(read, [(args.cache, day, args.grid_only) for day in DAYS]))
     raw = json.dumps(items, sort_keys=True, allow_nan=False, separators=(',', ':')).encode()
     args.output.write_bytes(gzip.compress(raw, mtime=0))

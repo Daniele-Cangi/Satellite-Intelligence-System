@@ -10,7 +10,9 @@ The original database is available under the [Open Database License
 contents under the [Database Contents License 1.0](https://opendatacommons.org/licenses/dbcl/1-0/).
 
 The adapted database in `results/pnt_motion_windows_v1.json.gz` and
-`results/pnt_motion_summary_v1.json` is offered under the same ODbL 1.0,
+`results/pnt_motion_summary_v1.json`, including the supplementary
+`results/pnt_motion_grid_v1.json.gz` and `results/pnt_motion_joint_v1.json`,
+is offered under the same ODbL 1.0,
 with individual database contents under DbCL 1.0. This data notice applies
 only to the NCLT-derived records. The project code license is unchanged.
 Source archives remain at the provider. The derived records contain no
@@ -39,3 +41,9 @@ samples without a KVH tag within 100 ms are excluded. GPS tags use a
 are removed. Backward samples are counted and sorted by stored time,
 so a true clock reset could invalidate a session. No trajectory fitting
 uses GPS data.
+
+The supplementary reference grid stores six values per window. Each
+pair gives minimum and maximum horizontal distance in metres, first
+at the nominal integer host times, then for a common shift of ±1 s or
+zero, finally for all nine endpoint combinations. No GPS fix times enter
+these bounds.

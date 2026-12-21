@@ -50,4 +50,4 @@ if __name__ == '__main__':
     parser.add_argument('cache', type=Path)
     args = parser.parse_args()
     files = download(args.cache)
-    print(len(files), sum(f.get('size', 0) for f in files), [f for f in files if 'errors' in f])
+    print(len(files), sum(f.get('size', 0) for f in files), [f for f in files if f['errors']])

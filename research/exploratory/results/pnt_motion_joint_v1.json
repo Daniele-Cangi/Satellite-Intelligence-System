@@ -1,0 +1,1075 @@
+{
+  "common": {
+    "A": {
+      "counts": {
+        "ambiguous": 514,
+        "both": 26,
+        "control": 1649,
+        "garmin_only": 5,
+        "intermediate": 222,
+        "missing_endpoint": 213,
+        "no_reference": 2,
+        "novatel_only": 32,
+        "short": 83
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 5,
+            "matched": {
+              "cut": 16.8841,
+              "expected": 5.0,
+              "weight": 0.3000000000000007
+            }
+          },
+          "paired": 6,
+          "step": {
+            "hits": 4,
+            "matched": {
+              "cut": 12.9064,
+              "expected": 4.0,
+              "weight": 0.3000000000000007
+            }
+          },
+          "total": 26
+        },
+        "control": {
+          "pair": {
+            "hits": 6,
+            "matched": null
+          },
+          "paired": 1630,
+          "step": {
+            "hits": 22,
+            "matched": null
+          },
+          "total": 1649
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 2,
+            "matched": {
+              "cut": 16.8841,
+              "expected": 3.0,
+              "weight": 0.3000000000000007
+            }
+          },
+          "paired": 5,
+          "step": {
+            "hits": 1,
+            "matched": {
+              "cut": 12.9064,
+              "expected": 1.0,
+              "weight": 0.3000000000000007
+            }
+          },
+          "total": 5
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 1,
+            "matched": {
+              "cut": 16.8841,
+              "expected": 4.0,
+              "weight": 0.3000000000000007
+            }
+          },
+          "paired": 12,
+          "step": {
+            "hits": 6,
+            "matched": {
+              "cut": 12.9064,
+              "expected": 5.0,
+              "weight": 0.3000000000000007
+            }
+          },
+          "total": 32
+        }
+      },
+      "omit_one": {
+        "2012-03-17": {
+          "pair": 6.0,
+          "paired": 14,
+          "step": 5.0
+        },
+        "2012-03-25": {
+          "pair": 6.0,
+          "paired": 16,
+          "step": 5.0
+        },
+        "2012-03-31": {
+          "pair": 6.0,
+          "paired": 14,
+          "step": 4.0
+        },
+        "2012-04-29": {
+          "pair": 7.0,
+          "paired": 16,
+          "step": 6.0
+        },
+        "2012-05-11": {
+          "pair": 5.0,
+          "paired": 13,
+          "step": 3.0
+        },
+        "2012-05-26": {
+          "pair": 7.0,
+          "paired": 16,
+          "step": 6.0
+        },
+        "2012-06-15": {
+          "pair": 6.0,
+          "paired": 17,
+          "step": 6.0
+        },
+        "2012-08-04": {
+          "pair": 5.0,
+          "paired": 16,
+          "step": 5.0
+        },
+        "2012-08-20": {
+          "pair": 5.0,
+          "paired": 14,
+          "step": 5.0
+        }
+      }
+    },
+    "B": {
+      "counts": {
+        "ambiguous": 544,
+        "both": 42,
+        "control": 1265,
+        "garmin_only": 21,
+        "intermediate": 319,
+        "missing_endpoint": 251,
+        "no_reference": 1,
+        "novatel_only": 35,
+        "short": 156
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 33,
+            "matched": {
+              "cut": 21.7257,
+              "expected": 33.0,
+              "weight": 0.5500000000000007
+            }
+          },
+          "paired": 37,
+          "step": {
+            "hits": 14,
+            "matched": {
+              "cut": 15.7208,
+              "expected": 9.0,
+              "weight": 0.5500000000000007
+            }
+          },
+          "total": 42
+        },
+        "control": {
+          "pair": {
+            "hits": 15,
+            "matched": null
+          },
+          "paired": 1255,
+          "step": {
+            "hits": 23,
+            "matched": null
+          },
+          "total": 1265
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 15,
+            "matched": {
+              "cut": 21.7257,
+              "expected": 14.0,
+              "weight": 0.5500000000000007
+            }
+          },
+          "paired": 21,
+          "step": {
+            "hits": 1,
+            "matched": {
+              "cut": 15.7208,
+              "expected": 1.0,
+              "weight": 0.5500000000000007
+            }
+          },
+          "total": 21
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 16,
+            "matched": {
+              "cut": 21.7257,
+              "expected": 16.0,
+              "weight": 0.5500000000000007
+            }
+          },
+          "paired": 28,
+          "step": {
+            "hits": 12,
+            "matched": {
+              "cut": 15.7208,
+              "expected": 11.0,
+              "weight": 0.5500000000000007
+            }
+          },
+          "total": 35
+        }
+      },
+      "omit_one": {
+        "2012-09-28": {
+          "pair": 27.0,
+          "paired": 45,
+          "step": 12.0
+        },
+        "2012-10-28": {
+          "pair": 28.0,
+          "paired": 44,
+          "step": 10.0
+        },
+        "2012-11-04": {
+          "pair": 16.0,
+          "paired": 33,
+          "step": 10.0
+        },
+        "2012-11-16": {
+          "pair": 26.0,
+          "paired": 43,
+          "step": 11.0
+        },
+        "2012-11-17": {
+          "pair": 28.0,
+          "paired": 46,
+          "step": 9.0
+        },
+        "2012-12-01": {
+          "pair": 29.0,
+          "paired": 42,
+          "step": 10.0
+        },
+        "2013-01-10": {
+          "pair": 30.0,
+          "paired": 49,
+          "step": 12.0
+        },
+        "2013-02-23": {
+          "pair": 29.0,
+          "paired": 44,
+          "step": 10.0
+        },
+        "2013-04-05": {
+          "pair": 29.0,
+          "paired": 46,
+          "step": 12.0
+        }
+      }
+    },
+    "cuts": {
+      "pair": 20.4262,
+      "step": 10.319
+    },
+    "training": {
+      "counts": {
+        "ambiguous": 733,
+        "both": 38,
+        "control": 1754,
+        "garmin_only": 16,
+        "intermediate": 331,
+        "missing_endpoint": 235,
+        "no_reference": 2,
+        "novatel_only": 52,
+        "short": 151
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 10,
+            "matched": {
+              "cut": 20.4262,
+              "expected": 10.0,
+              "weight": 0.35999999999999943
+            }
+          },
+          "paired": 12,
+          "step": {
+            "hits": 10,
+            "matched": {
+              "cut": 10.319,
+              "expected": 10.0,
+              "weight": 0.35999999999999943
+            }
+          },
+          "total": 38
+        },
+        "control": {
+          "pair": {
+            "hits": 17,
+            "matched": null
+          },
+          "paired": 1736,
+          "step": {
+            "hits": 17,
+            "matched": null
+          },
+          "total": 1754
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 7,
+            "matched": {
+              "cut": 20.4262,
+              "expected": 7.0,
+              "weight": 0.35999999999999943
+            }
+          },
+          "paired": 16,
+          "step": {
+            "hits": 5,
+            "matched": {
+              "cut": 10.319,
+              "expected": 5.0,
+              "weight": 0.35999999999999943
+            }
+          },
+          "total": 16
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 22,
+            "matched": {
+              "cut": 20.4262,
+              "expected": 22.0,
+              "weight": 0.35999999999999943
+            }
+          },
+          "paired": 35,
+          "step": {
+            "hits": 19,
+            "matched": {
+              "cut": 10.319,
+              "expected": 19.0,
+              "weight": 0.35999999999999943
+            }
+          },
+          "total": 52
+        }
+      }
+    }
+  },
+  "independent": {
+    "A": {
+      "counts": {
+        "ambiguous": 2051,
+        "both": 19,
+        "control": 128,
+        "garmin_only": 1,
+        "intermediate": 255,
+        "missing_endpoint": 207,
+        "no_reference": 2,
+        "novatel_only": 3,
+        "short": 80
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 4,
+            "matched": {
+              "cut": 12.5214,
+              "expected": 4.0,
+              "weight": 0.26
+            }
+          },
+          "paired": 4,
+          "step": {
+            "hits": 1,
+            "matched": {
+              "cut": 10.9492,
+              "expected": 3.0,
+              "weight": 0.26
+            }
+          },
+          "total": 19
+        },
+        "control": {
+          "pair": {
+            "hits": 1,
+            "matched": null
+          },
+          "paired": 126,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 128
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 1,
+            "matched": {
+              "cut": 12.5214,
+              "expected": 1.0,
+              "weight": 0.26
+            }
+          },
+          "paired": 1,
+          "step": {
+            "hits": 0,
+            "matched": {
+              "cut": 10.9492,
+              "expected": 1.0,
+              "weight": 0.26
+            }
+          },
+          "total": 1
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 0,
+            "matched": {
+              "cut": 12.5214,
+              "expected": 0.0,
+              "weight": 0.26
+            }
+          },
+          "paired": 2,
+          "step": {
+            "hits": 0,
+            "matched": {
+              "cut": 10.9492,
+              "expected": 0.0,
+              "weight": 0.26
+            }
+          },
+          "total": 3
+        }
+      },
+      "omit_one": {
+        "2012-03-17": {
+          "pair": 1.0,
+          "paired": 3,
+          "step": 1.0
+        },
+        "2012-03-25": {
+          "pair": 1.0,
+          "paired": 3,
+          "step": 1.0
+        },
+        "2012-03-31": {
+          "pair": 0.0,
+          "paired": 1,
+          "step": 0.0
+        },
+        "2012-04-29": {
+          "pair": 1.0,
+          "paired": 3,
+          "step": 1.0
+        },
+        "2012-05-11": {
+          "pair": 1.0,
+          "paired": 3,
+          "step": 1.0
+        },
+        "2012-05-26": {
+          "pair": 1.0,
+          "paired": 3,
+          "step": 1.0
+        },
+        "2012-06-15": {
+          "pair": 1.0,
+          "paired": 3,
+          "step": 1.0
+        },
+        "2012-08-04": {
+          "pair": 1.0,
+          "paired": 3,
+          "step": 0.0
+        },
+        "2012-08-20": {
+          "pair": 1.0,
+          "paired": 2,
+          "step": 1.0
+        }
+      }
+    },
+    "B": {
+      "counts": {
+        "ambiguous": 1761,
+        "both": 23,
+        "control": 93,
+        "intermediate": 361,
+        "missing_endpoint": 233,
+        "no_reference": 1,
+        "novatel_only": 6,
+        "short": 156
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 20,
+            "matched": {
+              "cut": 16.8968,
+              "expected": 20.0,
+              "weight": 0.93
+            }
+          },
+          "paired": 20,
+          "step": {
+            "hits": 5,
+            "matched": {
+              "cut": 9.2754,
+              "expected": 12.0,
+              "weight": 0.93
+            }
+          },
+          "total": 23
+        },
+        "control": {
+          "pair": {
+            "hits": 1,
+            "matched": null
+          },
+          "paired": 93,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 93
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 0,
+            "matched": null
+          },
+          "paired": 0,
+          "step": {
+            "hits": 0,
+            "matched": null
+          },
+          "total": 0
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 4,
+            "matched": {
+              "cut": 16.8968,
+              "expected": 4.0,
+              "weight": 0.93
+            }
+          },
+          "paired": 5,
+          "step": {
+            "hits": 4,
+            "matched": {
+              "cut": 9.2754,
+              "expected": 4.0,
+              "weight": 0.93
+            }
+          },
+          "total": 6
+        }
+      },
+      "omit_one": {
+        "2012-09-28": {
+          "pair": 4.0,
+          "paired": 5,
+          "step": 4.0
+        },
+        "2012-10-28": {
+          "pair": 3.0,
+          "paired": 4,
+          "step": 3.0
+        },
+        "2012-11-04": {
+          "pair": 2.0,
+          "paired": 3,
+          "step": 2.0
+        },
+        "2012-11-16": {
+          "pair": 4.0,
+          "paired": 5,
+          "step": 4.0
+        },
+        "2012-11-17": {
+          "pair": 4.0,
+          "paired": 5,
+          "step": 4.0
+        },
+        "2012-12-01": {
+          "pair": 3.0,
+          "paired": 4,
+          "step": 3.0
+        },
+        "2013-01-10": {
+          "pair": 4.0,
+          "paired": 5,
+          "step": 4.0
+        },
+        "2013-02-23": {
+          "pair": 4.0,
+          "paired": 4,
+          "step": 4.0
+        },
+        "2013-04-05": {
+          "pair": 4.0,
+          "paired": 5,
+          "step": 4.0
+        }
+      }
+    },
+    "cuts": {
+      "pair": 15.9987,
+      "step": 24.3754
+    },
+    "training": {
+      "counts": {
+        "ambiguous": 2413,
+        "both": 29,
+        "control": 118,
+        "garmin_only": 4,
+        "intermediate": 360,
+        "missing_endpoint": 230,
+        "no_reference": 2,
+        "novatel_only": 5,
+        "short": 151
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 9,
+            "matched": {
+              "cut": 15.9987,
+              "expected": 9.0,
+              "weight": 0.15999999999999992
+            }
+          },
+          "paired": 10,
+          "step": {
+            "hits": 4,
+            "matched": {
+              "cut": 24.3754,
+              "expected": 4.0,
+              "weight": 0.15999999999999992
+            }
+          },
+          "total": 29
+        },
+        "control": {
+          "pair": {
+            "hits": 1,
+            "matched": null
+          },
+          "paired": 116,
+          "step": {
+            "hits": 1,
+            "matched": null
+          },
+          "total": 118
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 4,
+            "matched": {
+              "cut": 15.9987,
+              "expected": 4.0,
+              "weight": 0.15999999999999992
+            }
+          },
+          "paired": 4,
+          "step": {
+            "hits": 1,
+            "matched": {
+              "cut": 24.3754,
+              "expected": 1.0,
+              "weight": 0.15999999999999992
+            }
+          },
+          "total": 4
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 3,
+            "matched": {
+              "cut": 15.9987,
+              "expected": 3.0,
+              "weight": 0.15999999999999992
+            }
+          },
+          "paired": 4,
+          "step": {
+            "hits": 1,
+            "matched": {
+              "cut": 24.3754,
+              "expected": 1.0,
+              "weight": 0.15999999999999992
+            }
+          },
+          "total": 5
+        }
+      }
+    }
+  },
+  "nominal": {
+    "A": {
+      "counts": {
+        "ambiguous": 409,
+        "both": 26,
+        "control": 1777,
+        "garmin_only": 7,
+        "intermediate": 174,
+        "missing_endpoint": 218,
+        "no_reference": 1,
+        "novatel_only": 38,
+        "short": 96
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 5,
+            "matched": {
+              "cut": 17.3424,
+              "expected": 5.0,
+              "weight": 0.5599999999999987
+            }
+          },
+          "paired": 6,
+          "step": {
+            "hits": 4,
+            "matched": {
+              "cut": 13.3686,
+              "expected": 4.0,
+              "weight": 0.5599999999999987
+            }
+          },
+          "total": 26
+        },
+        "control": {
+          "pair": {
+            "hits": 7,
+            "matched": null
+          },
+          "paired": 1756,
+          "step": {
+            "hits": 23,
+            "matched": null
+          },
+          "total": 1777
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 2,
+            "matched": {
+              "cut": 17.3424,
+              "expected": 3.0,
+              "weight": 0.5599999999999987
+            }
+          },
+          "paired": 7,
+          "step": {
+            "hits": 1,
+            "matched": {
+              "cut": 13.3686,
+              "expected": 1.0,
+              "weight": 0.5599999999999987
+            }
+          },
+          "total": 7
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 1,
+            "matched": {
+              "cut": 17.3424,
+              "expected": 4.0,
+              "weight": 0.5599999999999987
+            }
+          },
+          "paired": 14,
+          "step": {
+            "hits": 8,
+            "matched": {
+              "cut": 13.3686,
+              "expected": 6.0,
+              "weight": 0.5599999999999987
+            }
+          },
+          "total": 38
+        }
+      },
+      "omit_one": {
+        "2012-03-17": {
+          "pair": 7.0,
+          "paired": 18,
+          "step": 6.0
+        },
+        "2012-03-25": {
+          "pair": 7.0,
+          "paired": 19,
+          "step": 6.0
+        },
+        "2012-03-31": {
+          "pair": 7.0,
+          "paired": 18,
+          "step": 5.0
+        },
+        "2012-04-29": {
+          "pair": 7.0,
+          "paired": 20,
+          "step": 7.0
+        },
+        "2012-05-11": {
+          "pair": 5.0,
+          "paired": 16,
+          "step": 4.0
+        },
+        "2012-05-26": {
+          "pair": 9.0,
+          "paired": 19,
+          "step": 7.0
+        },
+        "2012-06-15": {
+          "pair": 7.0,
+          "paired": 21,
+          "step": 7.0
+        },
+        "2012-08-04": {
+          "pair": 6.0,
+          "paired": 20,
+          "step": 6.0
+        },
+        "2012-08-20": {
+          "pair": 6.0,
+          "paired": 17,
+          "step": 6.0
+        }
+      }
+    },
+    "B": {
+      "counts": {
+        "ambiguous": 453,
+        "both": 49,
+        "control": 1375,
+        "garmin_only": 27,
+        "intermediate": 259,
+        "missing_endpoint": 255,
+        "novatel_only": 44,
+        "short": 172
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 37,
+            "matched": {
+              "cut": 21.3739,
+              "expected": 37.0,
+              "weight": 0.6300000000000008
+            }
+          },
+          "paired": 42,
+          "step": {
+            "hits": 16,
+            "matched": {
+              "cut": 14.7478,
+              "expected": 11.0,
+              "weight": 0.6300000000000008
+            }
+          },
+          "total": 49
+        },
+        "control": {
+          "pair": {
+            "hits": 16,
+            "matched": null
+          },
+          "paired": 1363,
+          "step": {
+            "hits": 19,
+            "matched": null
+          },
+          "total": 1375
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 19,
+            "matched": {
+              "cut": 21.3739,
+              "expected": 18.0,
+              "weight": 0.6300000000000008
+            }
+          },
+          "paired": 27,
+          "step": {
+            "hits": 1,
+            "matched": {
+              "cut": 14.7478,
+              "expected": 1.0,
+              "weight": 0.6300000000000008
+            }
+          },
+          "total": 27
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 22,
+            "matched": {
+              "cut": 21.3739,
+              "expected": 22.0,
+              "weight": 0.6300000000000008
+            }
+          },
+          "paired": 37,
+          "step": {
+            "hits": 17,
+            "matched": {
+              "cut": 14.7478,
+              "expected": 16.0,
+              "weight": 0.6300000000000008
+            }
+          },
+          "total": 44
+        }
+      },
+      "omit_one": {
+        "2012-09-28": {
+          "pair": 35.0,
+          "paired": 59,
+          "step": 17.0
+        },
+        "2012-10-28": {
+          "pair": 36.0,
+          "paired": 56,
+          "step": 14.0
+        },
+        "2012-11-04": {
+          "pair": 24.0,
+          "paired": 45,
+          "step": 15.0
+        },
+        "2012-11-16": {
+          "pair": 34.0,
+          "paired": 57,
+          "step": 16.0
+        },
+        "2012-11-17": {
+          "pair": 38.0,
+          "paired": 61,
+          "step": 14.0
+        },
+        "2012-12-01": {
+          "pair": 39.0,
+          "paired": 55,
+          "step": 14.0
+        },
+        "2013-01-10": {
+          "pair": 39.0,
+          "paired": 63,
+          "step": 16.0
+        },
+        "2013-02-23": {
+          "pair": 38.0,
+          "paired": 56,
+          "step": 14.0
+        },
+        "2013-04-05": {
+          "pair": 38.0,
+          "paired": 60,
+          "step": 17.0
+        }
+      }
+    },
+    "cuts": {
+      "pair": 20.4262,
+      "step": 11.16
+    },
+    "training": {
+      "counts": {
+        "ambiguous": 607,
+        "both": 43,
+        "control": 1895,
+        "garmin_only": 21,
+        "intermediate": 276,
+        "missing_endpoint": 241,
+        "no_reference": 1,
+        "novatel_only": 60,
+        "short": 168
+      },
+      "groups": {
+        "both": {
+          "pair": {
+            "hits": 10,
+            "matched": {
+              "cut": 20.4262,
+              "expected": 10.0,
+              "weight": 0.740000000000002
+            }
+          },
+          "paired": 12,
+          "step": {
+            "hits": 8,
+            "matched": {
+              "cut": 11.16,
+              "expected": 8.0,
+              "weight": 0.740000000000002
+            }
+          },
+          "total": 43
+        },
+        "control": {
+          "pair": {
+            "hits": 18,
+            "matched": null
+          },
+          "paired": 1874,
+          "step": {
+            "hits": 18,
+            "matched": null
+          },
+          "total": 1895
+        },
+        "garmin_only": {
+          "pair": {
+            "hits": 10,
+            "matched": {
+              "cut": 20.4262,
+              "expected": 10.0,
+              "weight": 0.740000000000002
+            }
+          },
+          "paired": 21,
+          "step": {
+            "hits": 7,
+            "matched": {
+              "cut": 11.16,
+              "expected": 7.0,
+              "weight": 0.740000000000002
+            }
+          },
+          "total": 21
+        },
+        "novatel_only": {
+          "pair": {
+            "hits": 26,
+            "matched": {
+              "cut": 20.4262,
+              "expected": 26.0,
+              "weight": 0.740000000000002
+            }
+          },
+          "paired": 40,
+          "step": {
+            "hits": 21,
+            "matched": {
+              "cut": 11.16,
+              "expected": 21.0,
+              "weight": 0.740000000000002
+            }
+          },
+          "total": 60
+        }
+      }
+    }
+  }
+}
