@@ -11,6 +11,11 @@ It does not implement a qualified spoofing detector. A separate read-only NTS
 command provides conditional Internet UTC intervals; no detector threshold,
 benign label or attack verdict is inferred from the GNSS diagnostics.
 
+The [solar radio benchmark](../research/exploratory/PNT_SOLAR_RADIO.md)
+compares local, peer-only and combined GPS strength changes against
+independently observed solar flux. It includes a matched false-positive
+comparison and a separate prior-day threshold transfer check.
+
 ### Optional spatial check for abrupt satellite changes
 
 Append `--step-screen THRESHOLD_M TOLERANCE_M` to an existing `analyze` command.

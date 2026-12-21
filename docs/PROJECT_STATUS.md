@@ -430,6 +430,15 @@ la prova non documenta riferimenti adeguati, controllo/challenge e beneficio
 aggiuntivo rispetto al locale; il solo chiarimento del PPS non basta.
 Nessuna nuova prova scientifica e avviata da questo aggiornamento.
 
+## PNT P2 e riferimento fisico esterno
+
+Il [confronto radio solare](../research/exploratory/PNT_SOLAR_RADIO.md)
+aggiunge cinque eventi con etichette da radiotelescopi e confronti a pari
+falsi positivi attesi su campioni di quiete. Il guadagno medio dipende da
+banda, rete e geometria. Sono conservati i casi peggiorati e senza copertura.
+Il risultato riguarda l'emissione solare, senza validazione di un attacco
+locale. P2 fisica per lo spoofing e P3 restano aperte.
+
 ## PNT P2: estensione spaziale dei salti di codice
 
 Lo [studio SVN63 e il confronto con JammerTest](../research/exploratory/PNT_SVN63.md)
