@@ -20,13 +20,15 @@ from .pnt_solar_radio import BEV
 
 SITES = ('KIR000SWE_R', 'SOD300FIN_R', 'KEV200FIN_R')
 STARTS = (date(2024, 4, 16), date(2024, 9, 16))
+ONSET_STARTS = (date(2023, 4, 1), date(2025, 10, 17))
 TRAIN, TEST = 15, 20
 BINS = 288
 OUTPUT = Path(__file__).parent / 'results' / 'pnt_phase_bins_v2.json.gz'
+ONSET_OUTPUT = OUTPUT.parent / 'pnt_onset_bins_v1.json.gz'
 
 
-def sources():
-    for start in STARTS:
+def sources(starts=STARTS):
+    for start in starts:
         end = start + timedelta(days=TRAIN + TEST - 1)
         url = f'https://kp.gfz.de/app/json/?start={start}T00:00:00Z&end={end}T21:00:00Z&index=Kp'
         yield dict(site='GFZ', day=str(start), name=f'{start}.json', url=url)
@@ -107,10 +109,11 @@ if __name__ == '__main__':
     parser.add_argument('cache', type=Path)
     parser.add_argument('output', type=Path)
     parser.add_argument('--download', action='store_true')
+    parser.add_argument('--onset', action='store_true', help='Use the 2023 and 2025 follow-up')
     parser.add_argument('--workers', type=int, default=3)
     args = parser.parse_args()
     args.cache.mkdir(exist_ok=True, parents=True)
-    files = list(sources())
+    files = list(sources(ONSET_STARTS if args.onset else STARTS))
     if args.download:
         with ThreadPoolExecutor(max_workers=3) as pool:
             files = list(pool.map(acquire, [(args.cache, f) for f in files]))

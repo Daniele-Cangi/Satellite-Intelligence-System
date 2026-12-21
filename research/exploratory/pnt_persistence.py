@@ -1,22 +1,29 @@
 """Retrospective P2 comparison on independent Nordic GPS data. No attack verdict."""
 
+import argparse
 from datetime import timedelta
 import gzip
 import json
+from statistics import median
 
 import numpy as np
 
-from .pnt_phase_bins import BINS, OUTPUT, SITES, STARTS, TEST, TRAIN, sources
+from .pnt_phase_bins import (BINS, ONSET_OUTPUT, ONSET_STARTS, OUTPUT, SITES, STARTS,
+                             TEST, TRAIN, sources)
 
 
-def detectors(values):
+def detectors(values, follow_up=False):
     """Causal, row-wise daily reset. Missing bins break all histories."""
     result = {k: np.full_like(values, np.nan, dtype=float) for k in ('fixed', 'moving', 'gated')}
+    if follow_up:
+        result['onset'] = np.full_like(values, np.nan, dtype=float)
     for d, row in enumerate(values):
         base, frozen, history = 0., False, []
+        slow, expiry = 0., 0
         for i, x in enumerate(row):
             if not np.isfinite(x):
                 base, frozen, history = 0., False, []
+                slow, expiry = 0., 0
                 continue
             history.append(float(x))
             if len(history) < 4:
@@ -32,6 +39,16 @@ def detectors(values):
                 frozen = False
             if not frozen:
                 base += .16 * max(-1., min(1., residual))
+            if follow_up:
+                delta = level - slow
+                result['onset'][d, i] = delta
+                if delta <= .75:
+                    expiry = 0
+                elif (delta >= 1.75 and len(history) >= 9
+                      and level - median(history[-9:-3]) >= 2.5):
+                    expiry = i + 36
+                if i >= expiry:
+                    slow += .16 * max(-1., min(1., delta))
     return result
 
 
@@ -70,15 +87,17 @@ def matched(score, quiet, late):
                 late_n=len(y), quiet_n=len(q))
 
 
-def evaluate(series, kp, stress=False):
+def evaluate(series, kp, stress=False, follow_up=False):
     quiet, high = kp <= 2, kp >= 7
     tail = np.arange(BINS) % 36 >= 24
-    runs = detectors(series)
+    runs = detectors(series, follow_up)
     t = np.arange(BINS)
     trial = (t >= 144) & (t < 180)
     if stress:
-        step = detectors(series + 5. * trial)
-        ramp = detectors(series + np.where(t < 180, 5. * np.minimum(t / 144., 1.), 0.))
+        step = detectors(series + 5. * trial, follow_up)
+        ramp = detectors(series + np.where(t < 180, 5. * np.minimum(t / 144., 1.), 0.), follow_up)
+        if follow_up:
+            longer = detectors(series + 5. * ((t >= 144) & (t < 216)), True)
     out = {}
     for key, scores in runs.items():
         ref = scores[:TRAIN][quiet[:TRAIN] & np.isfinite(scores[:TRAIN])]
@@ -107,17 +126,23 @@ def evaluate(series, kp, stress=False):
                     [('onset', (t >= 144) & (t < 150)), ('late', trial & tail),
                      ('recovery', (t >= 180) & (t < 192)), ('rise', t < 144)]}
             stats['stress']['unmodified_late'] = counts(alarm, valid, low & trial & tail)
+            if follow_up:
+                last = low & (t >= 204) & (t < 216)
+                stats['stress']['sixth_hour'] = counts(longer[key][TRAIN:] > threshold, valid, last)
+                stats['stress']['unmodified_sixth'] = counts(alarm, valid, last)
         out[key] = stats
     return out
 
 
-def study(files):
-    if len(files) != len(list(sources())) or any(
-            any(f[k] != v for k, v in expected.items()) for f, expected in zip(files, sources())):
+def study(files, follow_up=False):
+    starts = ONSET_STARTS if follow_up else STARTS
+    inventory = list(sources(starts))
+    if len(files) != len(inventory) or any(
+            any(f[k] != v for k, v in expected.items()) for f, expected in zip(files, inventory)):
         raise ValueError('source inventory differs')
     lookup = {(f['site'], f['day']): f for f in files}
     result = {}
-    for start in STARTS:
+    for start in starts:
         ref = lookup['GFZ', str(start)]
         if ref['status'] != 'READ':
             result[str(start)] = dict(unsupported='GFZ label file unavailable or invalid')
@@ -132,13 +157,17 @@ def study(files):
         try:
             z, fit = normalized(raw, kp <= 2)
             result[str(start)] = dict(
-                fit=fit, network=evaluate(np.median(z, axis=0), kp, stress=True),
-                local={s: evaluate(x, kp) for s, x in zip(SITES, z)})
+                fit=fit, network=evaluate(np.median(z, axis=0), kp, stress=True, follow_up=follow_up),
+                local={s: evaluate(x, kp, follow_up=follow_up) for s, x in zip(SITES, z)})
         except ValueError as exc:
             result[str(start)] = dict(unsupported=str(exc))
     return result
 
 
 if __name__ == '__main__':
-    data = json.loads(gzip.decompress(OUTPUT.read_bytes()))
-    print(json.dumps(study(data), sort_keys=True, indent=2, allow_nan=False))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--onset', action='store_true', help='Use the 2023 and 2025 follow-up')
+    args = parser.parse_args()
+    path = ONSET_OUTPUT if args.onset else OUTPUT
+    data = json.loads(gzip.decompress(path.read_bytes()))
+    print(json.dumps(study(data, follow_up=args.onset), sort_keys=True, indent=2, allow_nan=False))
