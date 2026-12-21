@@ -8,6 +8,7 @@ import pytest
 
 from research.exploratory import pnt_persistence as study
 from research.exploratory import pnt_phase_bins as bins
+from research.exploratory.pnt_observation_pairing import reference_codes
 from research.exploratory.tests.test_pnt_observation_pairing import DAY, rinex
 
 
@@ -104,7 +105,6 @@ def test_non_gps_exception_is_phase_only_and_cannot_hide_a_gps_update():
     code = hdr.replace('> 2024', event + '> 2024')
     phase = code.replace('C1C C2W', 'L1C L2W')
     assert bins.reference_phase(phase, DAY, 'KIR000SWE')[1]['non_gps_updates'] == 1
-    from research.exploratory.pnt_observation_pairing import reference_codes
     with pytest.raises(ValueError, match='nonstandard'):
         reference_codes(code, DAY)
     for before, after in [('C L2I', 'G L1C'), ('C01', 'G01'), ('C08', 'G08'),
@@ -124,13 +124,37 @@ def test_failed_original_and_identical_archive_inputs():
             assert old == current
 
 
-def test_retained_study_and_original_decisions():
-    files = json.loads(gzip.decompress(bins.OUTPUT.read_bytes()))
-    result = study.study(files)
-    saved = json.loads((bins.OUTPUT.parent / 'pnt_persistence_v2.json').read_bytes())
+def test_onset_needs_a_jump_expires_and_stays_causal():
+    x = np.zeros((2, 220))
+    x[0, 12:] = 5
+    x[1] = np.minimum(np.arange(220) / 144., 1.) * 5
+    scores = study.detectors(x, True)
+    assert scores['onset'][0, 47] == 5
+    assert scores['onset'][0, 110] < .01
+    assert scores['gated'][0, 110] == 5
+    assert np.nanmax(scores['onset'][1, 120:180]) < .3
+    x[:, 100:] = 20
+    x[:, 130] = np.nan
+    after = study.detectors(x, True)['onset']
+    np.testing.assert_equal(after[:, :100], scores['onset'][:, :100])
+    assert np.isnan(after[:, 130:134]).all()
+    assert np.all(after[:, 135] < 20)
+
+
+@pytest.mark.parametrize('path, report, follow_up', [
+    (bins.OUTPUT, 'pnt_persistence_v2.json', False),
+    (bins.ONSET_OUTPUT, 'pnt_onset_v1.json', True),
+])
+def test_retained_study_and_original_decisions(path, report, follow_up):
+    files = json.loads(gzip.decompress(path.read_bytes()))
+    result = study.study(files, follow_up=follow_up)
+    saved = json.loads((path.parent / report).read_bytes())
     for name, window in result.items():
         # libm log1p and robust statistics may differ in the last bits.
         expected = saved[name]
+        if 'unsupported' in expected:
+            assert window == expected
+            continue
         for field in ('center', 'scale'):
             np.testing.assert_allclose(window['fit'].pop(field), expected['fit'].pop(field),
                                        rtol=1e-12)
