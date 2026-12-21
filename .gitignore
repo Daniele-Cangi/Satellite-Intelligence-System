@@ -291,6 +291,12 @@ research/exploratory/results/*
 !research/exploratory/results/pnt_lidar_paths_v1.json.gz
 !research/exploratory/results/pnt_lidar_summary_v1.json
 !research/exploratory/results/pnt_lidar_prefix_v1.json.gz
+!research/exploratory/results/pnt_velodyne_v1.json.gz
+!research/exploratory/results/pnt_velodyne_summary_v1.json
+!research/exploratory/results/pnt_rubidium_v1.json.gz
+!research/exploratory/results/pnt_rubidium_forward_v1.json.gz
+!research/exploratory/results/pnt_rubidium_late_v1.json.gz
+!research/exploratory/results/pnt_counter_v1.json
 !research/exploratory/results/pnt_module_pairs_v1.json
 !research/exploratory/results/pnt_solar_transfer_v1.json
 !research/exploratory/results/pnt_alarm_strict_v1.json
