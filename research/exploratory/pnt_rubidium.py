@@ -5,6 +5,7 @@ from datetime import date, timedelta
 import gzip
 from hashlib import sha256
 from http.client import HTTPException
+import io
 import json
 from pathlib import Path
 import struct
@@ -60,7 +61,7 @@ def download(root):
     (root / 'receipts.json').write_text(json.dumps(records, indent=2), encoding='utf8')
 
 
-def parse(stream, name):
+def parse(stream, name, codes=None):
     """First GPS hour only. Retain L1C phase on GPS/Galileo, no gap filling."""
     expected = date(2026, 1, 1) + timedelta(days=int(name[4:7])-1)
     systems, xyz, station = set(), None, None
@@ -95,6 +96,7 @@ def parse(stream, name):
         if flag not in (0, 1):
             raise ValueError('unexpected event')
         phase = {}
+        code = {}
         for _ in range(int(tokens[8])):
             sat = next(stream)
             if sat[:1] not in systems:
@@ -105,12 +107,18 @@ def parse(stream, name):
             cycles = float(sat[19:33])
             if np.isfinite(cycles) and cycles != 0:
                 phase[sat[:3]] = cycles
+                if codes is not None and sat[3:17].strip():
+                    meters = float(sat[3:17])
+                    if np.isfinite(meters) and meters > 0:
+                        code[sat[:3]] = meters
         epochs[int(t)] = phase
+        if codes is not None:
+            codes[int(t)] = code
     return dict(xyz=xyz, clock_flag=clock_flag, epochs=len(epochs),
                 offsets=offsets, excluded=skipped), epochs
 
 
-def decode(raw, name):
+def decode(raw, name, codes=None):
     import hatanaka
     import shutil
     import sys
@@ -118,13 +126,12 @@ def decode(raw, name):
     program = 'crx2rnx.exe' if sys.platform == 'win32' else 'crx2rnx'
     binary = Path(hatanaka.__file__).parent / 'bin' / program
     with tempfile.TemporaryFile(dir='.') as source:
-        import io
         with gzip.GzipFile(fileobj=io.BytesIO(raw)) as zipped:
             shutil.copyfileobj(zipped, source)
         source.seek(0)
         with subprocess.Popen([str(binary)], stdin=source, stdout=subprocess.PIPE) as proc:
             try:
-                result = parse(proc.stdout, name)
+                result = parse(proc.stdout, name, codes)
                 while proc.stdout.read(1024**2):
                     pass
             finally:
@@ -155,14 +162,35 @@ def compare(first, second):
     return rows
 
 
+def individual(phase, code, t, system):
+    """Post hoc attribution check. One-second station increments in ns equivalent."""
+    series = [r.get(epoch, {}) for r in (phase, code) for epoch in (t-1, t)]
+    sats = sorted(k for k in set.intersection(*(set(e) for e in series)) if k.startswith(system))
+    if len(sats) < 4:
+        return [len(sats), None, None]
+    a, b, c, d = np.array([[e[k] for k in sats] for e in series])
+    return [len(sats), round(float(np.median(b-a)/1.57542), 3),
+            round(float(np.median(d-c)/.299792458), 3)]
+
+
+def events(rows, series, codes):
+    result = []
+    for t, pair in enumerate(rows, 1):
+        if any(value is not None and abs(value) > 500000 for _, value, _ in pair):
+            result.append(dict(second=t, estimates=[
+                [individual(phase, code, t, system) for system in (b'G', b'E')]
+                for phase, code in zip(series, codes, strict=True)]))
+    return result
+
+
 def build(root):
     records = json.loads((root / 'receipts.json').read_bytes())
     if [r['name'] for r in records] != [m[0] for m in MEMBERS]:
         raise ValueError('unexpected day roster')
     output = []
     for first, second in zip(records[:3], records[3:], strict=True):
-        series = []
-        for receipt in (first, second):
+        series, codes = [], [{}, {}]
+        for receipt, code in zip((first, second), codes, strict=True):
             if 'sha256' not in receipt:
                 receipt['status'] = 'unavailable'
                 series.append({})
@@ -172,14 +200,15 @@ def build(root):
             if sha256(raw).hexdigest() != receipt['sha256']:
                 raise ValueError('member changed')
             try:
-                meta, data = decode(raw, name)
+                meta, data = decode(raw, name, code)
                 receipt.update(meta, status='read')
             except (ValueError, EOFError, gzip.BadGzipFile, StopIteration) as exc:
                 receipt.update(status='rejected', reason=str(exc))
                 data = {}
             print(receipt, flush=True)
             series.append(data)
-        output.append(dict(sites=[first, second], rows=compare(*series)))
+        rows = compare(*series)
+        output.append(dict(sites=[first, second], rows=rows, events=events(rows, series, codes)))
     return output
 
 

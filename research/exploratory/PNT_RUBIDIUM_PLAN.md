@@ -25,3 +25,28 @@ steering, ionosphere, local motion, multipath, cycle slips and geometry
 can all remain. GPS labels cannot prove acquisition simultaneity.
 This is a relative phase comparison, not a time interval counter,
 a direct oscillator readout, a hardware event log or a UTC bound.
+
+## Extension after the first hour
+
+The six apparent negative steps near one millisecond prompted a
+post hoc station check. We selected absolute increments over 500,000 ns
+in either constellation and compared individual code and phase
+increments in both stations. All six appear on UPT2 in both observables.
+On each date the gap between the first two is close to the time needed
+to accumulate 1 ms at that day's median relative phase rate. This
+motivates a separate forward test. The complete compact files were
+downloaded and passed through the converter. Until this extension,
+only the first hour was parsed for measurements. Remaining output was
+discarded without inspection.
+
+Predict a fixed schedule from the first two step times on each date,
+spacing equal to their difference, without updates. Check seconds
+3601 through 10798 of the same three dates, using only complete triples
+within hours two and three. Same common-view increments. A measured
+step must be below −500,000 ns in both systems. Require code and phase
+below −500,000 ns in both systems at UPT2 and absolute increments below
+500,000 ns at UPT1, at least four satellites in each estimate. Report
+missing support, all unmatched candidates and all forecasts. One-to-one
+match within ±30 s (about 1.25% of a cycle). Measure signed timing
+errors. No refit. This tests recurrence at one installation only. It
+does not identify the mechanism or authorize suppressing an alarm.
