@@ -1,0 +1,12939 @@
+{
+  "events": [
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 30,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 4.0,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 30,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 4.0,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 0,
+          "n": 179,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 6.745,
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 179,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 6.74,
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "id": "1.16.5",
+      "interior": {
+        "guarded": {
+          "longest": 0,
+          "n": 169,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 6.745,
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 169,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 6.74,
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "start": "2025-09-16T17:00:11.334Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 12,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 18.83,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 12,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 22.47,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 28,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 3.95,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 28,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 3.95,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 0,
+          "n": 14,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 7.75,
+          "requested": 19,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 14,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 10.09,
+          "requested": 19,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "id": "2.1.9",
+      "interior": {
+        "guarded": {
+          "longest": 0,
+          "n": 9,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 7.75,
+          "requested": 9,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 9,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 10.09,
+          "requested": 9,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "start": "2025-09-17T09:25:01.207Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 22,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 10.3,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 22,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 10.285,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 0,
+          "n": 9,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 18.83,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 9,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 22.47,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "id": "2.1.10",
+      "interior": {
+        "guarded": {
+          "longest": 0,
+          "n": 4,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 0.81,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 4,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 0.81,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "start": "2025-09-17T09:50:02.943Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 9,
+          "n": 15,
+          "over100": 13,
+          "over1000": 0,
+          "peak_m": 239.215,
+          "requested": 30,
+          "sensitivity": {
+            "125": 5,
+            "200": 3,
+            "50": 9
+          }
+        },
+        "same": {
+          "longest": 9,
+          "n": 15,
+          "over100": 13,
+          "over1000": 0,
+          "peak_m": 239.47,
+          "requested": 30,
+          "sensitivity": {
+            "125": 5,
+            "200": 3,
+            "50": 9
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 4,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 5.34,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 4,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 5.34,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 14,
+          "n": 14,
+          "over100": 14,
+          "over1000": 0,
+          "peak_m": 124.78,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
+        },
+        "same": {
+          "longest": 14,
+          "n": 14,
+          "over100": 14,
+          "over1000": 0,
+          "peak_m": 124.78,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
+        }
+      },
+      "id": "2.8.2",
+      "interior": {
+        "guarded": {
+          "longest": 4,
+          "n": 4,
+          "over100": 4,
+          "over1000": 0,
+          "peak_m": 123.51,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 4
+          }
+        },
+        "same": {
+          "longest": 4,
+          "n": 4,
+          "over100": 4,
+          "over1000": 0,
+          "peak_m": 123.51,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 4
+          }
+        }
+      },
+      "start": "2025-09-17T10:45:01.147Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 27,
+          "n": 30,
+          "over100": 27,
+          "over1000": 0,
+          "peak_m": 217.495,
+          "requested": 30,
+          "sensitivity": {
+            "125": 25,
+            "200": 2,
+            "50": 30
+          }
+        },
+        "same": {
+          "longest": 27,
+          "n": 30,
+          "over100": 27,
+          "over1000": 0,
+          "peak_m": 218.2,
+          "requested": 30,
+          "sensitivity": {
+            "125": 25,
+            "200": 2,
+            "50": 30
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 3,
+          "n": 30,
+          "over100": 8,
+          "over1000": 0,
+          "peak_m": 208.5,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 16
+          }
+        },
+        "same": {
+          "longest": 3,
+          "n": 30,
+          "over100": 7,
+          "over1000": 0,
+          "peak_m": 208.5,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 16
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 0,
+          "n": 8,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 61.375,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 5
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 8,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 61.38,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 5
+          }
+        }
+      },
+      "id": "2.2.2",
+      "interior": {
+        "guarded": {
+          "longest": 0,
+          "n": 3,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 44.21,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 3,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 44.22,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "start": "2025-09-17T12:40:00.616Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 30,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 75.45,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 10
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 30,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 75.585,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 10
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 1,
+          "n": 15,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 128.085,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 3
+          }
+        },
+        "same": {
+          "longest": 1,
+          "n": 16,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 128.15,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 3
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 0,
+          "n": 9,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 7.5649999999999995,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 10,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 7.57,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "id": "2.3.11",
+      "interior": {
+        "guarded": {
+          "longest": 0,
+          "n": 4,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 7.5649999999999995,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 4,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 7.57,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "start": "2025-09-17T14:10:02.981Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 29,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 6.835,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 29,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 6.845,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 0,
+          "n": 117,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 99.755,
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 117,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 99.89,
+          "requested": 179,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
+        }
+      },
+      "id": "2.3.17",
+      "interior": {
+        "guarded": {
+          "longest": 0,
+          "n": 112,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 99.755,
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 112,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 99.89,
+          "requested": 169,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 7
+          }
+        }
+      },
+      "start": "2025-09-17T17:00:01.541Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 19,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 3.51,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 19,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 3.51,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 29,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 4.46,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 29,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 4.46,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 1,
+          "n": 2,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 225.05,
+          "requested": 24,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
+        },
+        "same": {
+          "longest": 1,
+          "n": 2,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 212.38,
+          "requested": 24,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
+        }
+      },
+      "id": "2.5.22",
+      "interior": {
+        "guarded": {
+          "longest": 1,
+          "n": 1,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 225.05,
+          "requested": 14,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
+        },
+        "same": {
+          "longest": 1,
+          "n": 1,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 212.38,
+          "requested": 14,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
+        }
+      },
+      "start": "2025-09-18T09:35:01.904Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 18,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 28.064999999999998,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 18,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 28.07,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 20,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 3.51,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 20,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 3.51,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 6,
+          "n": 8,
+          "over100": 8,
+          "over1000": 0,
+          "peak_m": 646.52,
+          "requested": 34,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 6
+          }
+        },
+        "same": {
+          "longest": 10,
+          "n": 10,
+          "over100": 10,
+          "over1000": 0,
+          "peak_m": 646.42,
+          "requested": 34,
+          "sensitivity": {
+            "125": 10,
+            "200": 10,
+            "50": 10
+          }
+        }
+      },
+      "id": "2.5.25",
+      "interior": {
+        "guarded": {
+          "longest": 2,
+          "n": 3,
+          "over100": 3,
+          "over1000": 0,
+          "peak_m": 646.52,
+          "requested": 24,
+          "sensitivity": {
+            "125": 2,
+            "200": 2,
+            "50": 2
+          }
+        },
+        "same": {
+          "longest": 5,
+          "n": 5,
+          "over100": 5,
+          "over1000": 0,
+          "peak_m": 646.42,
+          "requested": 24,
+          "sensitivity": {
+            "125": 5,
+            "200": 5,
+            "50": 5
+          }
+        }
+      },
+      "start": "2025-09-18T10:25:01.665Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 1,
+          "n": 20,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 459.1,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
+        },
+        "same": {
+          "longest": 1,
+          "n": 20,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 477.51,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 1,
+            "50": 1
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "id": "2.5.6",
+      "interior": {
+        "guarded": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 0,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": null,
+          "requested": 4,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 0
+          }
+        }
+      },
+      "start": "2025-09-18T12:40:01.097Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 1,
+          "n": 20,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 106.04,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 5
+          }
+        },
+        "same": {
+          "longest": 3,
+          "n": 23,
+          "over100": 3,
+          "over1000": 0,
+          "peak_m": 107.58500000000001,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 9
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 6,
+          "n": 11,
+          "over100": 6,
+          "over1000": 0,
+          "peak_m": 251.10500000000002,
+          "requested": 30,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 8
+          }
+        },
+        "same": {
+          "longest": 6,
+          "n": 11,
+          "over100": 6,
+          "over1000": 0,
+          "peak_m": 251.11,
+          "requested": 30,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 8
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 8,
+          "n": 14,
+          "over100": 8,
+          "over1000": 0,
+          "peak_m": 287.265,
+          "requested": 14,
+          "sensitivity": {
+            "125": 8,
+            "200": 7,
+            "50": 9
+          }
+        },
+        "same": {
+          "longest": 8,
+          "n": 14,
+          "over100": 8,
+          "over1000": 0,
+          "peak_m": 287.365,
+          "requested": 14,
+          "sensitivity": {
+            "125": 8,
+            "200": 7,
+            "50": 9
+          }
+        }
+      },
+      "id": "2.5.15",
+      "interior": {
+        "guarded": {
+          "longest": 3,
+          "n": 4,
+          "over100": 3,
+          "over1000": 0,
+          "peak_m": 247.725,
+          "requested": 4,
+          "sensitivity": {
+            "125": 3,
+            "200": 2,
+            "50": 4
+          }
+        },
+        "same": {
+          "longest": 3,
+          "n": 4,
+          "over100": 3,
+          "over1000": 0,
+          "peak_m": 247.82999999999998,
+          "requested": 4,
+          "sensitivity": {
+            "125": 3,
+            "200": 2,
+            "50": 4
+          }
+        }
+      },
+      "start": "2025-09-18T13:45:00.697Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 15,
+          "n": 30,
+          "over100": 15,
+          "over1000": 0,
+          "peak_m": 126.59,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 30
+          }
+        },
+        "same": {
+          "longest": 15,
+          "n": 30,
+          "over100": 15,
+          "over1000": 0,
+          "peak_m": 126.575,
+          "requested": 30,
+          "sensitivity": {
+            "125": 1,
+            "200": 0,
+            "50": 30
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 9,
+          "n": 30,
+          "over100": 9,
+          "over1000": 0,
+          "peak_m": 294.685,
+          "requested": 30,
+          "sensitivity": {
+            "125": 9,
+            "200": 8,
+            "50": 10
+          }
+        },
+        "same": {
+          "longest": 9,
+          "n": 30,
+          "over100": 9,
+          "over1000": 0,
+          "peak_m": 294.83500000000004,
+          "requested": 30,
+          "sensitivity": {
+            "125": 9,
+            "200": 8,
+            "50": 10
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 1,
+          "n": 15,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 106.04,
+          "requested": 24,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
+        },
+        "same": {
+          "longest": 3,
+          "n": 18,
+          "over100": 3,
+          "over1000": 0,
+          "peak_m": 107.58500000000001,
+          "requested": 24,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 18
+          }
+        }
+      },
+      "id": "2.5.16",
+      "interior": {
+        "guarded": {
+          "longest": 1,
+          "n": 10,
+          "over100": 1,
+          "over1000": 0,
+          "peak_m": 106.04,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 9
+          }
+        },
+        "same": {
+          "longest": 3,
+          "n": 13,
+          "over100": 3,
+          "over1000": 0,
+          "peak_m": 107.58500000000001,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 13
+          }
+        }
+      },
+      "start": "2025-09-18T14:15:01.165Z"
+    },
+    {
+      "after": {
+        "guarded": {
+          "longest": 6,
+          "n": 16,
+          "over100": 10,
+          "over1000": 0,
+          "peak_m": 372.79,
+          "requested": 30,
+          "sensitivity": {
+            "125": 6,
+            "200": 6,
+            "50": 9
+          }
+        },
+        "same": {
+          "longest": 7,
+          "n": 21,
+          "over100": 15,
+          "over1000": 0,
+          "peak_m": 369.31,
+          "requested": 30,
+          "sensitivity": {
+            "125": 7,
+            "200": 7,
+            "50": 9
+          }
+        }
+      },
+      "before": {
+        "guarded": {
+          "longest": 0,
+          "n": 29,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 96.03,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 29
+          }
+        },
+        "same": {
+          "longest": 0,
+          "n": 30,
+          "over100": 0,
+          "over1000": 0,
+          "peak_m": 98.265,
+          "requested": 30,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 30
+          }
+        }
+      },
+      "during": {
+        "guarded": {
+          "longest": 18,
+          "n": 24,
+          "over100": 22,
+          "over1000": 0,
+          "peak_m": 315.355,
+          "requested": 24,
+          "sensitivity": {
+            "125": 2,
+            "200": 2,
+            "50": 24
+          }
+        },
+        "same": {
+          "longest": 18,
+          "n": 24,
+          "over100": 22,
+          "over1000": 0,
+          "peak_m": 315.36,
+          "requested": 24,
+          "sensitivity": {
+            "125": 2,
+            "200": 2,
+            "50": 24
+          }
+        }
+      },
+      "id": "2.5.26",
+      "interior": {
+        "guarded": {
+          "longest": 13,
+          "n": 14,
+          "over100": 13,
+          "over1000": 0,
+          "peak_m": 124.97,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
+        },
+        "same": {
+          "longest": 13,
+          "n": 14,
+          "over100": 13,
+          "over1000": 0,
+          "peak_m": 124.975,
+          "requested": 14,
+          "sensitivity": {
+            "125": 0,
+            "200": 0,
+            "50": 14
+          }
+        }
+      },
+      "start": "2025-09-18T14:55:01.353Z"
+    }
+  ],
+  "fix_field": {
+    "1": 137318,
+    "2": 1187303,
+    "3": 4107
+  },
+  "minutes": {
+    "29300670": {
+      "guarded": [
+        58,
+        1.7
+      ],
+      "same": [
+        60,
+        1.7
+      ]
+    },
+    "29300671": {
+      "guarded": [
+        58,
+        1.69
+      ],
+      "same": [
+        60,
+        1.69
+      ]
+    },
+    "29300672": {
+      "guarded": [
+        58,
+        1.71
+      ],
+      "same": [
+        60,
+        1.71
+      ]
+    },
+    "29300673": {
+      "guarded": [
+        58,
+        1.77
+      ],
+      "same": [
+        60,
+        1.77
+      ]
+    },
+    "29300674": {
+      "guarded": [
+        58,
+        1.85
+      ],
+      "same": [
+        60,
+        1.8450000000000002
+      ]
+    },
+    "29300675": {
+      "guarded": [
+        58,
+        1.7149999999999999
+      ],
+      "same": [
+        60,
+        1.72
+      ]
+    },
+    "29300676": {
+      "guarded": [
+        58,
+        1.79
+      ],
+      "same": [
+        60,
+        1.79
+      ]
+    },
+    "29300677": {
+      "guarded": [
+        58,
+        1.9
+      ],
+      "same": [
+        60,
+        1.9
+      ]
+    },
+    "29300678": {
+      "guarded": [
+        58,
+        1.95
+      ],
+      "same": [
+        60,
+        1.95
+      ]
+    },
+    "29300679": {
+      "guarded": [
+        58,
+        2.0
+      ],
+      "same": [
+        60,
+        2.0
+      ]
+    },
+    "29300680": {
+      "guarded": [
+        58,
+        1.38
+      ],
+      "same": [
+        60,
+        1.3849999999999998
+      ]
+    },
+    "29300681": {
+      "guarded": [
+        58,
+        1.44
+      ],
+      "same": [
+        60,
+        1.44
+      ]
+    },
+    "29300682": {
+      "guarded": [
+        58,
+        1.53
+      ],
+      "same": [
+        60,
+        1.53
+      ]
+    },
+    "29300683": {
+      "guarded": [
+        58,
+        1.58
+      ],
+      "same": [
+        60,
+        1.58
+      ]
+    },
+    "29300684": {
+      "guarded": [
+        58,
+        1.15
+      ],
+      "same": [
+        60,
+        1.1549999999999998
+      ]
+    },
+    "29300685": {
+      "guarded": [
+        58,
+        1.31
+      ],
+      "same": [
+        60,
+        1.31
+      ]
+    },
+    "29300686": {
+      "guarded": [
+        58,
+        1.38
+      ],
+      "same": [
+        60,
+        1.38
+      ]
+    },
+    "29300687": {
+      "guarded": [
+        58,
+        1.4249999999999998
+      ],
+      "same": [
+        60,
+        1.43
+      ]
+    },
+    "29300688": {
+      "guarded": [
+        58,
+        1.49
+      ],
+      "same": [
+        60,
+        1.49
+      ]
+    },
+    "29300689": {
+      "guarded": [
+        58,
+        1.68
+      ],
+      "same": [
+        60,
+        1.68
+      ]
+    },
+    "29300690": {
+      "guarded": [
+        58,
+        1.72
+      ],
+      "same": [
+        60,
+        1.72
+      ]
+    },
+    "29300691": {
+      "guarded": [
+        58,
+        1.78
+      ],
+      "same": [
+        60,
+        1.78
+      ]
+    },
+    "29300692": {
+      "guarded": [
+        58,
+        1.85
+      ],
+      "same": [
+        60,
+        1.85
+      ]
+    },
+    "29300693": {
+      "guarded": [
+        58,
+        4.0
+      ],
+      "same": [
+        60,
+        4.0
+      ]
+    },
+    "29300694": {
+      "guarded": [
+        58,
+        4.0
+      ],
+      "same": [
+        60,
+        4.0
+      ]
+    },
+    "29300695": {
+      "guarded": [
+        58,
+        3.87
+      ],
+      "same": [
+        60,
+        3.87
+      ]
+    },
+    "29300696": {
+      "guarded": [
+        58,
+        3.51
+      ],
+      "same": [
+        60,
+        3.51
+      ]
+    },
+    "29300697": {
+      "guarded": [
+        58,
+        3.52
+      ],
+      "same": [
+        60,
+        3.52
+      ]
+    },
+    "29300698": {
+      "guarded": [
+        58,
+        3.54
+      ],
+      "same": [
+        60,
+        3.54
+      ]
+    },
+    "29300699": {
+      "guarded": [
+        58,
+        1.605
+      ],
+      "same": [
+        60,
+        1.605
+      ]
+    },
+    "29300701": {
+      "guarded": [
+        58,
+        0.67
+      ],
+      "same": [
+        60,
+        0.67
+      ]
+    },
+    "29300702": {
+      "guarded": [
+        58,
+        0.52
+      ],
+      "same": [
+        60,
+        0.52
+      ]
+    },
+    "29300703": {
+      "guarded": [
+        58,
+        0.45
+      ],
+      "same": [
+        60,
+        0.45
+      ]
+    },
+    "29300704": {
+      "guarded": [
+        58,
+        0.46
+      ],
+      "same": [
+        60,
+        0.46
+      ]
+    },
+    "29300705": {
+      "guarded": [
+        58,
+        0.45
+      ],
+      "same": [
+        60,
+        0.45
+      ]
+    },
+    "29300706": {
+      "guarded": [
+        58,
+        0.45
+      ],
+      "same": [
+        60,
+        0.45
+      ]
+    },
+    "29300707": {
+      "guarded": [
+        58,
+        0.48
+      ],
+      "same": [
+        60,
+        0.48
+      ]
+    },
+    "29300708": {
+      "guarded": [
+        58,
+        0.505
+      ],
+      "same": [
+        60,
+        0.505
+      ]
+    },
+    "29300709": {
+      "guarded": [
+        58,
+        0.55
+      ],
+      "same": [
+        60,
+        0.55
+      ]
+    },
+    "29300710": {
+      "guarded": [
+        58,
+        0.58
+      ],
+      "same": [
+        60,
+        0.58
+      ]
+    },
+    "29300711": {
+      "guarded": [
+        58,
+        0.61
+      ],
+      "same": [
+        60,
+        0.61
+      ]
+    },
+    "29300712": {
+      "guarded": [
+        58,
+        0.69
+      ],
+      "same": [
+        60,
+        0.69
+      ]
+    },
+    "29300713": {
+      "guarded": [
+        58,
+        0.78
+      ],
+      "same": [
+        60,
+        0.78
+      ]
+    },
+    "29300714": {
+      "guarded": [
+        58,
+        0.9
+      ],
+      "same": [
+        60,
+        0.9
+      ]
+    },
+    "29300715": {
+      "guarded": [
+        58,
+        0.98
+      ],
+      "same": [
+        60,
+        0.98
+      ]
+    },
+    "29300716": {
+      "guarded": [
+        58,
+        1.07
+      ],
+      "same": [
+        60,
+        1.07
+      ]
+    },
+    "29300717": {
+      "guarded": [
+        58,
+        1.24
+      ],
+      "same": [
+        60,
+        1.24
+      ]
+    },
+    "29300718": {
+      "guarded": [
+        58,
+        1.32
+      ],
+      "same": [
+        60,
+        1.32
+      ]
+    },
+    "29300719": {
+      "guarded": [
+        58,
+        1.42
+      ],
+      "same": [
+        60,
+        1.42
+      ]
+    },
+    "29300720": {
+      "guarded": [
+        58,
+        1.625
+      ],
+      "same": [
+        60,
+        1.625
+      ]
+    },
+    "29300721": {
+      "guarded": [
+        58,
+        1.75
+      ],
+      "same": [
+        60,
+        1.75
+      ]
+    },
+    "29300722": {
+      "guarded": [
+        58,
+        1.86
+      ],
+      "same": [
+        60,
+        1.86
+      ]
+    },
+    "29300723": {
+      "guarded": [
+        58,
+        2.125
+      ],
+      "same": [
+        60,
+        2.125
+      ]
+    },
+    "29300724": {
+      "guarded": [
+        58,
+        2.25
+      ],
+      "same": [
+        60,
+        2.245
+      ]
+    },
+    "29300725": {
+      "guarded": [
+        58,
+        2.27
+      ],
+      "same": [
+        60,
+        2.27
+      ]
+    },
+    "29300726": {
+      "guarded": [
+        58,
+        2.35
+      ],
+      "same": [
+        60,
+        2.35
+      ]
+    },
+    "29300727": {
+      "guarded": [
+        58,
+        2.37
+      ],
+      "same": [
+        60,
+        2.37
+      ]
+    },
+    "29300728": {
+      "guarded": [
+        58,
+        2.435
+      ],
+      "same": [
+        60,
+        2.44
+      ]
+    },
+    "29300729": {
+      "guarded": [
+        58,
+        2.54
+      ],
+      "same": [
+        60,
+        2.54
+      ]
+    },
+    "29300730": {
+      "guarded": [
+        55,
+        2.71
+      ],
+      "same": [
+        59,
+        2.71
+      ]
+    },
+    "29300731": {
+      "guarded": [
+        58,
+        2.82
+      ],
+      "same": [
+        60,
+        2.82
+      ]
+    },
+    "29300732": {
+      "guarded": [
+        58,
+        2.915
+      ],
+      "same": [
+        60,
+        2.915
+      ]
+    },
+    "29300733": {
+      "guarded": [
+        58,
+        2.97
+      ],
+      "same": [
+        60,
+        2.97
+      ]
+    },
+    "29300734": {
+      "guarded": [
+        58,
+        2.95
+      ],
+      "same": [
+        60,
+        2.95
+      ]
+    },
+    "29300735": {
+      "guarded": [
+        58,
+        2.955
+      ],
+      "same": [
+        60,
+        2.955
+      ]
+    },
+    "29300736": {
+      "guarded": [
+        58,
+        2.93
+      ],
+      "same": [
+        60,
+        2.93
+      ]
+    },
+    "29300737": {
+      "guarded": [
+        58,
+        2.93
+      ],
+      "same": [
+        60,
+        2.93
+      ]
+    },
+    "29300738": {
+      "guarded": [
+        58,
+        2.96
+      ],
+      "same": [
+        60,
+        2.96
+      ]
+    },
+    "29300739": {
+      "guarded": [
+        58,
+        3.0
+      ],
+      "same": [
+        60,
+        3.0
+      ]
+    },
+    "29300740": {
+      "guarded": [
+        58,
+        3.03
+      ],
+      "same": [
+        60,
+        3.03
+      ]
+    },
+    "29300741": {
+      "guarded": [
+        58,
+        3.07
+      ],
+      "same": [
+        60,
+        3.07
+      ]
+    },
+    "29300742": {
+      "guarded": [
+        58,
+        3.2
+      ],
+      "same": [
+        60,
+        3.2
+      ]
+    },
+    "29300743": {
+      "guarded": [
+        58,
+        3.26
+      ],
+      "same": [
+        60,
+        3.26
+      ]
+    },
+    "29300744": {
+      "guarded": [
+        58,
+        3.32
+      ],
+      "same": [
+        60,
+        3.32
+      ]
+    },
+    "29300745": {
+      "guarded": [
+        58,
+        3.35
+      ],
+      "same": [
+        60,
+        3.35
+      ]
+    },
+    "29300746": {
+      "guarded": [
+        58,
+        3.4
+      ],
+      "same": [
+        60,
+        3.4
+      ]
+    },
+    "29300747": {
+      "guarded": [
+        58,
+        3.47
+      ],
+      "same": [
+        60,
+        3.47
+      ]
+    },
+    "29300748": {
+      "guarded": [
+        58,
+        3.495
+      ],
+      "same": [
+        60,
+        3.495
+      ]
+    },
+    "29300749": {
+      "guarded": [
+        58,
+        3.51
+      ],
+      "same": [
+        60,
+        3.51
+      ]
+    },
+    "29300750": {
+      "guarded": [
+        58,
+        3.55
+      ],
+      "same": [
+        60,
+        3.55
+      ]
+    },
+    "29300751": {
+      "guarded": [
+        58,
+        3.55
+      ],
+      "same": [
+        60,
+        3.55
+      ]
+    },
+    "29300752": {
+      "guarded": [
+        58,
+        3.56
+      ],
+      "same": [
+        60,
+        3.56
+      ]
+    },
+    "29300753": {
+      "guarded": [
+        58,
+        3.55
+      ],
+      "same": [
+        60,
+        3.55
+      ]
+    },
+    "29300754": {
+      "guarded": [
+        58,
+        3.54
+      ],
+      "same": [
+        60,
+        3.54
+      ]
+    },
+    "29300755": {
+      "guarded": [
+        58,
+        3.53
+      ],
+      "same": [
+        60,
+        3.53
+      ]
+    },
+    "29300756": {
+      "guarded": [
+        58,
+        3.55
+      ],
+      "same": [
+        60,
+        3.55
+      ]
+    },
+    "29300757": {
+      "guarded": [
+        58,
+        3.8449999999999998
+      ],
+      "same": [
+        60,
+        3.8449999999999998
+      ]
+    },
+    "29300758": {
+      "guarded": [
+        58,
+        4.91
+      ],
+      "same": [
+        60,
+        4.91
+      ]
+    },
+    "29300759": {
+      "guarded": [
+        58,
+        5.385
+      ],
+      "same": [
+        60,
+        5.385
+      ]
+    },
+    "29300760": {
+      "guarded": [
+        58,
+        5.43
+      ],
+      "same": [
+        60,
+        5.43
+      ]
+    },
+    "29300761": {
+      "guarded": [
+        58,
+        5.46
+      ],
+      "same": [
+        60,
+        5.46
+      ]
+    },
+    "29300762": {
+      "guarded": [
+        58,
+        5.49
+      ],
+      "same": [
+        60,
+        5.49
+      ]
+    },
+    "29300763": {
+      "guarded": [
+        58,
+        5.42
+      ],
+      "same": [
+        60,
+        5.42
+      ]
+    },
+    "29300764": {
+      "guarded": [
+        58,
+        5.37
+      ],
+      "same": [
+        60,
+        5.37
+      ]
+    },
+    "29300765": {
+      "guarded": [
+        58,
+        3.66
+      ],
+      "same": [
+        60,
+        3.66
+      ]
+    },
+    "29300766": {
+      "guarded": [
+        58,
+        3.67
+      ],
+      "same": [
+        60,
+        3.67
+      ]
+    },
+    "29300767": {
+      "guarded": [
+        58,
+        3.68
+      ],
+      "same": [
+        60,
+        3.68
+      ]
+    },
+    "29300768": {
+      "guarded": [
+        58,
+        6.745
+      ],
+      "same": [
+        60,
+        6.74
+      ]
+    },
+    "29300769": {
+      "guarded": [
+        58,
+        6.73
+      ],
+      "same": [
+        60,
+        6.73
+      ]
+    },
+    "29300770": {
+      "guarded": [
+        58,
+        6.67
+      ],
+      "same": [
+        60,
+        6.67
+      ]
+    },
+    "29300771": {
+      "guarded": [
+        58,
+        6.58
+      ],
+      "same": [
+        60,
+        6.58
+      ]
+    },
+    "29300772": {
+      "guarded": [
+        58,
+        6.45
+      ],
+      "same": [
+        60,
+        6.45
+      ]
+    },
+    "29300773": {
+      "guarded": [
+        58,
+        6.32
+      ],
+      "same": [
+        60,
+        6.32
+      ]
+    },
+    "29300774": {
+      "guarded": [
+        58,
+        6.27
+      ],
+      "same": [
+        60,
+        6.27
+      ]
+    },
+    "29300775": {
+      "guarded": [
+        58,
+        5.89
+      ],
+      "same": [
+        60,
+        5.89
+      ]
+    },
+    "29300776": {
+      "guarded": [
+        58,
+        2.335
+      ],
+      "same": [
+        60,
+        2.835
+      ]
+    },
+    "29300777": {
+      "guarded": [
+        58,
+        2.7649999999999997
+      ],
+      "same": [
+        60,
+        3.24
+      ]
+    },
+    "29300778": {
+      "guarded": [
+        58,
+        2.25
+      ],
+      "same": [
+        60,
+        2.26
+      ]
+    },
+    "29300779": {
+      "guarded": [
+        58,
+        3.8600000000000003
+      ],
+      "same": [
+        60,
+        4.03
+      ]
+    },
+    "29300780": {
+      "guarded": [
+        58,
+        6.32
+      ],
+      "same": [
+        60,
+        6.415
+      ]
+    },
+    "29300781": {
+      "guarded": [
+        58,
+        3.15
+      ],
+      "same": [
+        60,
+        3.19
+      ]
+    },
+    "29300782": {
+      "guarded": [
+        58,
+        4.625
+      ],
+      "same": [
+        60,
+        4.725
+      ]
+    },
+    "29300783": {
+      "guarded": [
+        58,
+        3.995
+      ],
+      "same": [
+        60,
+        4.59
+      ]
+    },
+    "29300784": {
+      "guarded": [
+        58,
+        6.025
+      ],
+      "same": [
+        60,
+        6.6
+      ]
+    },
+    "29300785": {
+      "guarded": [
+        58,
+        3.995
+      ],
+      "same": [
+        60,
+        5.220000000000001
+      ]
+    },
+    "29300786": {
+      "guarded": [
+        58,
+        2.91
+      ],
+      "same": [
+        60,
+        2.975
+      ]
+    },
+    "29300787": {
+      "guarded": [
+        58,
+        4.145
+      ],
+      "same": [
+        60,
+        4.16
+      ]
+    },
+    "29300788": {
+      "guarded": [
+        58,
+        2.4850000000000003
+      ],
+      "same": [
+        60,
+        2.575
+      ]
+    },
+    "29300789": {
+      "guarded": [
+        58,
+        3.45
+      ],
+      "same": [
+        60,
+        3.45
+      ]
+    },
+    "29300790": {
+      "guarded": [
+        58,
+        2.4299999999999997
+      ],
+      "same": [
+        60,
+        3.83
+      ]
+    },
+    "29300791": {
+      "guarded": [
+        58,
+        2.27
+      ],
+      "same": [
+        60,
+        2.59
+      ]
+    },
+    "29300792": {
+      "guarded": [
+        58,
+        0.91
+      ],
+      "same": [
+        60,
+        0.92
+      ]
+    },
+    "29300793": {
+      "guarded": [
+        58,
+        0.49
+      ],
+      "same": [
+        60,
+        0.49
+      ]
+    },
+    "29300794": {
+      "guarded": [
+        58,
+        0.66
+      ],
+      "same": [
+        60,
+        0.665
+      ]
+    },
+    "29300795": {
+      "guarded": [
+        58,
+        0.66
+      ],
+      "same": [
+        60,
+        0.66
+      ]
+    },
+    "29300796": {
+      "guarded": [
+        58,
+        0.64
+      ],
+      "same": [
+        60,
+        0.64
+      ]
+    },
+    "29300797": {
+      "guarded": [
+        58,
+        0.64
+      ],
+      "same": [
+        60,
+        0.64
+      ]
+    },
+    "29300798": {
+      "guarded": [
+        58,
+        0.67
+      ],
+      "same": [
+        60,
+        0.675
+      ]
+    },
+    "29300799": {
+      "guarded": [
+        58,
+        0.7
+      ],
+      "same": [
+        60,
+        0.71
+      ]
+    },
+    "29300800": {
+      "guarded": [
+        58,
+        0.74
+      ],
+      "same": [
+        60,
+        0.74
+      ]
+    },
+    "29300801": {
+      "guarded": [
+        58,
+        0.7
+      ],
+      "same": [
+        60,
+        0.7
+      ]
+    },
+    "29300802": {
+      "guarded": [
+        58,
+        0.76
+      ],
+      "same": [
+        60,
+        0.76
+      ]
+    },
+    "29300803": {
+      "guarded": [
+        58,
+        0.75
+      ],
+      "same": [
+        60,
+        0.75
+      ]
+    },
+    "29300804": {
+      "guarded": [
+        58,
+        0.75
+      ],
+      "same": [
+        60,
+        0.75
+      ]
+    },
+    "29300805": {
+      "guarded": [
+        58,
+        0.72
+      ],
+      "same": [
+        60,
+        0.72
+      ]
+    },
+    "29300806": {
+      "guarded": [
+        55,
+        0.68
+      ],
+      "same": [
+        59,
+        0.68
+      ]
+    },
+    "29300807": {
+      "guarded": [
+        58,
+        0.7
+      ],
+      "same": [
+        60,
+        0.7
+      ]
+    },
+    "29300808": {
+      "guarded": [
+        58,
+        1.205
+      ],
+      "same": [
+        60,
+        1.205
+      ]
+    },
+    "29300809": {
+      "guarded": [
+        58,
+        1.24
+      ],
+      "same": [
+        60,
+        1.24
+      ]
+    },
+    "29300810": {
+      "guarded": [
+        58,
+        1.26
+      ],
+      "same": [
+        60,
+        1.26
+      ]
+    },
+    "29300811": {
+      "guarded": [
+        58,
+        1.28
+      ],
+      "same": [
+        60,
+        1.28
+      ]
+    },
+    "29300812": {
+      "guarded": [
+        58,
+        1.45
+      ],
+      "same": [
+        60,
+        1.45
+      ]
+    },
+    "29300813": {
+      "guarded": [
+        58,
+        1.47
+      ],
+      "same": [
+        60,
+        1.47
+      ]
+    },
+    "29300814": {
+      "guarded": [
+        58,
+        1.58
+      ],
+      "same": [
+        60,
+        1.58
+      ]
+    },
+    "29300815": {
+      "guarded": [
+        58,
+        1.755
+      ],
+      "same": [
+        60,
+        1.755
+      ]
+    },
+    "29300816": {
+      "guarded": [
+        58,
+        0.92
+      ],
+      "same": [
+        60,
+        0.92
+      ]
+    },
+    "29300817": {
+      "guarded": [
+        58,
+        0.83
+      ],
+      "same": [
+        60,
+        0.835
+      ]
+    },
+    "29300818": {
+      "guarded": [
+        58,
+        0.83
+      ],
+      "same": [
+        60,
+        0.84
+      ]
+    },
+    "29300819": {
+      "guarded": [
+        58,
+        0.875
+      ],
+      "same": [
+        60,
+        0.875
+      ]
+    },
+    "29300820": {
+      "guarded": [
+        58,
+        0.71
+      ],
+      "same": [
+        60,
+        0.71
+      ]
+    },
+    "29300821": {
+      "guarded": [
+        58,
+        0.7
+      ],
+      "same": [
+        60,
+        0.71
+      ]
+    },
+    "29300822": {
+      "guarded": [
+        58,
+        0.765
+      ],
+      "same": [
+        60,
+        0.77
+      ]
+    },
+    "29300823": {
+      "guarded": [
+        58,
+        0.545
+      ],
+      "same": [
+        60,
+        0.55
+      ]
+    },
+    "29300824": {
+      "guarded": [
+        58,
+        0.48
+      ],
+      "same": [
+        60,
+        0.48
+      ]
+    },
+    "29300825": {
+      "guarded": [
+        58,
+        0.48
+      ],
+      "same": [
+        60,
+        0.48
+      ]
+    },
+    "29300826": {
+      "guarded": [
+        58,
+        0.51
+      ],
+      "same": [
+        60,
+        0.51
+      ]
+    },
+    "29300827": {
+      "guarded": [
+        58,
+        0.4
+      ],
+      "same": [
+        60,
+        0.4
+      ]
+    },
+    "29300828": {
+      "guarded": [
+        58,
+        0.365
+      ],
+      "same": [
+        60,
+        0.37
+      ]
+    },
+    "29300829": {
+      "guarded": [
+        58,
+        0.34
+      ],
+      "same": [
+        60,
+        0.34
+      ]
+    },
+    "29300830": {
+      "guarded": [
+        58,
+        0.37
+      ],
+      "same": [
+        60,
+        0.37
+      ]
+    },
+    "29300831": {
+      "guarded": [
+        58,
+        0.23
+      ],
+      "same": [
+        60,
+        0.235
+      ]
+    },
+    "29300832": {
+      "guarded": [
+        58,
+        0.21
+      ],
+      "same": [
+        60,
+        0.21
+      ]
+    },
+    "29300833": {
+      "guarded": [
+        58,
+        1.68
+      ],
+      "same": [
+        60,
+        1.68
+      ]
+    },
+    "29300834": {
+      "guarded": [
+        58,
+        2.09
+      ],
+      "same": [
+        60,
+        2.065
+      ]
+    },
+    "29300835": {
+      "guarded": [
+        58,
+        1.72
+      ],
+      "same": [
+        60,
+        1.72
+      ]
+    },
+    "29300836": {
+      "guarded": [
+        58,
+        1.31
+      ],
+      "same": [
+        60,
+        1.31
+      ]
+    },
+    "29300837": {
+      "guarded": [
+        58,
+        1.29
+      ],
+      "same": [
+        60,
+        1.29
+      ]
+    },
+    "29300838": {
+      "guarded": [
+        58,
+        1.27
+      ],
+      "same": [
+        60,
+        1.27
+      ]
+    },
+    "29300839": {
+      "guarded": [
+        58,
+        2.02
+      ],
+      "same": [
+        60,
+        2.0149999999999997
+      ]
+    },
+    "29300840": {
+      "guarded": [
+        58,
+        1.97
+      ],
+      "same": [
+        60,
+        1.97
+      ]
+    },
+    "29300841": {
+      "guarded": [
+        58,
+        1.94
+      ],
+      "same": [
+        60,
+        1.94
+      ]
+    },
+    "29300842": {
+      "guarded": [
+        58,
+        1.89
+      ],
+      "same": [
+        60,
+        1.89
+      ]
+    },
+    "29300843": {
+      "guarded": [
+        58,
+        1.83
+      ],
+      "same": [
+        60,
+        1.83
+      ]
+    },
+    "29300844": {
+      "guarded": [
+        58,
+        1.83
+      ],
+      "same": [
+        60,
+        1.83
+      ]
+    },
+    "29300845": {
+      "guarded": [
+        58,
+        1.79
+      ],
+      "same": [
+        60,
+        1.795
+      ]
+    },
+    "29300846": {
+      "guarded": [
+        58,
+        1.74
+      ],
+      "same": [
+        60,
+        1.74
+      ]
+    },
+    "29300847": {
+      "guarded": [
+        52,
+        1.7149999999999999
+      ],
+      "same": [
+        58,
+        1.72
+      ]
+    },
+    "29300848": {
+      "guarded": [
+        50,
+        1.72
+      ],
+      "same": [
+        57,
+        1.72
+      ]
+    },
+    "29300849": {
+      "guarded": [
+        58,
+        1.68
+      ],
+      "same": [
+        60,
+        1.68
+      ]
+    },
+    "29300850": {
+      "guarded": [
+        58,
+        1.65
+      ],
+      "same": [
+        60,
+        1.65
+      ]
+    },
+    "29300851": {
+      "guarded": [
+        58,
+        1.61
+      ],
+      "same": [
+        60,
+        1.61
+      ]
+    },
+    "29300852": {
+      "guarded": [
+        58,
+        1.6
+      ],
+      "same": [
+        60,
+        1.6
+      ]
+    },
+    "29300853": {
+      "guarded": [
+        58,
+        1.54
+      ],
+      "same": [
+        60,
+        1.55
+      ]
+    },
+    "29300854": {
+      "guarded": [
+        58,
+        3.87
+      ],
+      "same": [
+        60,
+        3.87
+      ]
+    },
+    "29300855": {
+      "guarded": [
+        58,
+        3.73
+      ],
+      "same": [
+        60,
+        3.73
+      ]
+    },
+    "29300856": {
+      "guarded": [
+        58,
+        3.59
+      ],
+      "same": [
+        60,
+        3.59
+      ]
+    },
+    "29300857": {
+      "guarded": [
+        58,
+        3.52
+      ],
+      "same": [
+        60,
+        3.52
+      ]
+    },
+    "29300858": {
+      "guarded": [
+        58,
+        3.46
+      ],
+      "same": [
+        60,
+        3.46
+      ]
+    },
+    "29300859": {
+      "guarded": [
+        58,
+        2.35
+      ],
+      "same": [
+        60,
+        2.35
+      ]
+    },
+    "29300860": {
+      "guarded": [
+        58,
+        2.34
+      ],
+      "same": [
+        60,
+        2.34
+      ]
+    },
+    "29300861": {
+      "guarded": [
+        58,
+        2.35
+      ],
+      "same": [
+        60,
+        2.35
+      ]
+    },
+    "29300862": {
+      "guarded": [
+        58,
+        1.7650000000000001
+      ],
+      "same": [
+        60,
+        1.77
+      ]
+    },
+    "29300863": {
+      "guarded": [
+        58,
+        1.61
+      ],
+      "same": [
+        60,
+        1.61
+      ]
+    },
+    "29300864": {
+      "guarded": [
+        58,
+        2.72
+      ],
+      "same": [
+        60,
+        2.72
+      ]
+    },
+    "29300865": {
+      "guarded": [
+        58,
+        2.48
+      ],
+      "same": [
+        60,
+        2.545
+      ]
+    },
+    "29300866": {
+      "guarded": [
+        58,
+        3.5
+      ],
+      "same": [
+        60,
+        3.5
+      ]
+    },
+    "29300867": {
+      "guarded": [
+        58,
+        4.03
+      ],
+      "same": [
+        60,
+        4.03
+      ]
+    },
+    "29300868": {
+      "guarded": [
+        58,
+        3.91
+      ],
+      "same": [
+        60,
+        3.91
+      ]
+    },
+    "29300869": {
+      "guarded": [
+        58,
+        3.75
+      ],
+      "same": [
+        60,
+        3.75
+      ]
+    },
+    "29300870": {
+      "guarded": [
+        58,
+        3.59
+      ],
+      "same": [
+        60,
+        3.59
+      ]
+    },
+    "29300871": {
+      "guarded": [
+        58,
+        3.665
+      ],
+      "same": [
+        60,
+        3.62
+      ]
+    },
+    "29300872": {
+      "guarded": [
+        58,
+        2.05
+      ],
+      "same": [
+        60,
+        2.06
+      ]
+    },
+    "29300873": {
+      "guarded": [
+        58,
+        2.79
+      ],
+      "same": [
+        60,
+        2.79
+      ]
+    },
+    "29300874": {
+      "guarded": [
+        58,
+        3.8049999999999997
+      ],
+      "same": [
+        60,
+        3.8049999999999997
+      ]
+    },
+    "29300875": {
+      "guarded": [
+        58,
+        3.36
+      ],
+      "same": [
+        60,
+        3.36
+      ]
+    },
+    "29300876": {
+      "guarded": [
+        58,
+        3.33
+      ],
+      "same": [
+        60,
+        3.33
+      ]
+    },
+    "29300877": {
+      "guarded": [
+        58,
+        3.18
+      ],
+      "same": [
+        60,
+        3.185
+      ]
+    },
+    "29300878": {
+      "guarded": [
+        58,
+        2.505
+      ],
+      "same": [
+        60,
+        2.5149999999999997
+      ]
+    },
+    "29300879": {
+      "guarded": [
+        58,
+        4.55
+      ],
+      "same": [
+        60,
+        4.55
+      ]
+    },
+    "29300881": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300882": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300883": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300884": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300885": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300886": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300887": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300888": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300889": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300890": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300891": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300892": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300893": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300894": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300895": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300896": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300897": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300898": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300899": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300900": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300901": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300902": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300903": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300904": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300905": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300906": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300907": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300908": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300909": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29300910": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301655": {
+      "guarded": [
+        5,
+        null
+      ],
+      "same": [
+        7,
+        null
+      ]
+    },
+    "29301656": {
+      "guarded": [
+        20,
+        null
+      ],
+      "same": [
+        21,
+        null
+      ]
+    },
+    "29301657": {
+      "guarded": [
+        58,
+        1.33
+      ],
+      "same": [
+        60,
+        1.34
+      ]
+    },
+    "29301658": {
+      "guarded": [
+        58,
+        1.51
+      ],
+      "same": [
+        60,
+        1.51
+      ]
+    },
+    "29301659": {
+      "guarded": [
+        58,
+        1.6349999999999998
+      ],
+      "same": [
+        60,
+        1.6349999999999998
+      ]
+    },
+    "29301660": {
+      "guarded": [
+        58,
+        1.81
+      ],
+      "same": [
+        60,
+        1.81
+      ]
+    },
+    "29301661": {
+      "guarded": [
+        58,
+        1.93
+      ],
+      "same": [
+        60,
+        1.93
+      ]
+    },
+    "29301662": {
+      "guarded": [
+        58,
+        2.005
+      ],
+      "same": [
+        60,
+        2.01
+      ]
+    },
+    "29301663": {
+      "guarded": [
+        58,
+        2.08
+      ],
+      "same": [
+        60,
+        2.08
+      ]
+    },
+    "29301664": {
+      "guarded": [
+        58,
+        2.14
+      ],
+      "same": [
+        60,
+        2.14
+      ]
+    },
+    "29301665": {
+      "guarded": [
+        58,
+        2.18
+      ],
+      "same": [
+        60,
+        2.19
+      ]
+    },
+    "29301666": {
+      "guarded": [
+        58,
+        2.18
+      ],
+      "same": [
+        60,
+        2.18
+      ]
+    },
+    "29301667": {
+      "guarded": [
+        58,
+        2.19
+      ],
+      "same": [
+        60,
+        2.1950000000000003
+      ]
+    },
+    "29301668": {
+      "guarded": [
+        58,
+        2.19
+      ],
+      "same": [
+        60,
+        2.19
+      ]
+    },
+    "29301669": {
+      "guarded": [
+        58,
+        3.95
+      ],
+      "same": [
+        60,
+        3.95
+      ]
+    },
+    "29301670": {
+      "guarded": [
+        58,
+        3.95
+      ],
+      "same": [
+        60,
+        3.95
+      ]
+    },
+    "29301671": {
+      "guarded": [
+        58,
+        3.94
+      ],
+      "same": [
+        60,
+        3.94
+      ]
+    },
+    "29301672": {
+      "guarded": [
+        58,
+        3.89
+      ],
+      "same": [
+        60,
+        3.89
+      ]
+    },
+    "29301673": {
+      "guarded": [
+        58,
+        3.89
+      ],
+      "same": [
+        60,
+        3.89
+      ]
+    },
+    "29301674": {
+      "guarded": [
+        58,
+        3.84
+      ],
+      "same": [
+        60,
+        3.84
+      ]
+    },
+    "29301675": {
+      "guarded": [
+        58,
+        3.82
+      ],
+      "same": [
+        60,
+        3.82
+      ]
+    },
+    "29301676": {
+      "guarded": [
+        58,
+        3.25
+      ],
+      "same": [
+        60,
+        3.25
+      ]
+    },
+    "29301677": {
+      "guarded": [
+        58,
+        3.24
+      ],
+      "same": [
+        60,
+        3.24
+      ]
+    },
+    "29301678": {
+      "guarded": [
+        58,
+        3.2
+      ],
+      "same": [
+        60,
+        3.2
+      ]
+    },
+    "29301679": {
+      "guarded": [
+        58,
+        3.21
+      ],
+      "same": [
+        60,
+        3.21
+      ]
+    },
+    "29301680": {
+      "guarded": [
+        58,
+        3.24
+      ],
+      "same": [
+        60,
+        3.24
+      ]
+    },
+    "29301681": {
+      "guarded": [
+        58,
+        3.21
+      ],
+      "same": [
+        60,
+        3.215
+      ]
+    },
+    "29301682": {
+      "guarded": [
+        58,
+        3.22
+      ],
+      "same": [
+        60,
+        3.22
+      ]
+    },
+    "29301683": {
+      "guarded": [
+        58,
+        3.18
+      ],
+      "same": [
+        60,
+        3.18
+      ]
+    },
+    "29301684": {
+      "guarded": [
+        58,
+        3.09
+      ],
+      "same": [
+        60,
+        3.09
+      ]
+    },
+    "29301685": {
+      "guarded": [
+        15,
+        null
+      ],
+      "same": [
+        17,
+        null
+      ]
+    },
+    "29301686": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301687": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301688": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301689": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301690": {
+      "guarded": [
+        10,
+        null
+      ],
+      "same": [
+        17,
+        null
+      ]
+    },
+    "29301691": {
+      "guarded": [
+        57,
+        1.66
+      ],
+      "same": [
+        59,
+        1.66
+      ]
+    },
+    "29301692": {
+      "guarded": [
+        58,
+        1.6
+      ],
+      "same": [
+        60,
+        1.6
+      ]
+    },
+    "29301693": {
+      "guarded": [
+        58,
+        1.56
+      ],
+      "same": [
+        60,
+        1.56
+      ]
+    },
+    "29301694": {
+      "guarded": [
+        58,
+        1.53
+      ],
+      "same": [
+        60,
+        1.53
+      ]
+    },
+    "29301695": {
+      "guarded": [
+        58,
+        1.335
+      ],
+      "same": [
+        60,
+        1.51
+      ]
+    },
+    "29301696": {
+      "guarded": [
+        58,
+        1.625
+      ],
+      "same": [
+        60,
+        2.425
+      ]
+    },
+    "29301697": {
+      "guarded": [
+        58,
+        0.455
+      ],
+      "same": [
+        60,
+        2.45
+      ]
+    },
+    "29301698": {
+      "guarded": [
+        58,
+        7.75
+      ],
+      "same": [
+        60,
+        10.09
+      ]
+    },
+    "29301699": {
+      "guarded": [
+        58,
+        1.425
+      ],
+      "same": [
+        60,
+        3.145
+      ]
+    },
+    "29301700": {
+      "guarded": [
+        58,
+        0.64
+      ],
+      "same": [
+        60,
+        0.64
+      ]
+    },
+    "29301701": {
+      "guarded": [
+        58,
+        0.61
+      ],
+      "same": [
+        60,
+        0.61
+      ]
+    },
+    "29301702": {
+      "guarded": [
+        58,
+        0.58
+      ],
+      "same": [
+        60,
+        0.58
+      ]
+    },
+    "29301703": {
+      "guarded": [
+        58,
+        0.53
+      ],
+      "same": [
+        60,
+        0.53
+      ]
+    },
+    "29301704": {
+      "guarded": [
+        55,
+        0.48
+      ],
+      "same": [
+        59,
+        0.48
+      ]
+    },
+    "29301705": {
+      "guarded": [
+        9,
+        null
+      ],
+      "same": [
+        11,
+        null
+      ]
+    },
+    "29301706": {
+      "guarded": [
+        19,
+        null
+      ],
+      "same": [
+        20,
+        null
+      ]
+    },
+    "29301707": {
+      "guarded": [
+        58,
+        10.3
+      ],
+      "same": [
+        60,
+        10.285
+      ]
+    },
+    "29301708": {
+      "guarded": [
+        58,
+        9.614999999999998
+      ],
+      "same": [
+        60,
+        9.62
+      ]
+    },
+    "29301709": {
+      "guarded": [
+        58,
+        8.185
+      ],
+      "same": [
+        60,
+        8.190000000000001
+      ]
+    },
+    "29301710": {
+      "guarded": [
+        14,
+        null
+      ],
+      "same": [
+        16,
+        null
+      ]
+    },
+    "29301711": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301712": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301713": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301714": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301715": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29301716": {
+      "guarded": [
+        58,
+        0.69
+      ],
+      "same": [
+        60,
+        0.69
+      ]
+    },
+    "29301717": {
+      "guarded": [
+        58,
+        0.77
+      ],
+      "same": [
+        60,
+        0.77
+      ]
+    },
+    "29301718": {
+      "guarded": [
+        58,
+        0.8
+      ],
+      "same": [
+        60,
+        0.8
+      ]
+    },
+    "29301719": {
+      "guarded": [
+        58,
+        0.81
+      ],
+      "same": [
+        60,
+        0.81
+      ]
+    },
+    "29301720": {
+      "guarded": [
+        58,
+        0.82
+      ],
+      "same": [
+        60,
+        1.81
+      ]
+    },
+    "29301721": {
+      "guarded": [
+        58,
+        2.3899999999999997
+      ],
+      "same": [
+        60,
+        2.49
+      ]
+    },
+    "29301722": {
+      "guarded": [
+        58,
+        2.73
+      ],
+      "same": [
+        60,
+        7.755
+      ]
+    },
+    "29301723": {
+      "guarded": [
+        57,
+        18.83
+      ],
+      "same": [
+        59,
+        22.47
+      ]
+    },
+    "29301724": {
+      "guarded": [
+        58,
+        11.51
+      ],
+      "same": [
+        60,
+        12.510000000000002
+      ]
+    },
+    "29301725": {
+      "guarded": [
+        26,
+        null
+      ],
+      "same": [
+        28,
+        null
+      ]
+    },
+    "29301726": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301727": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301728": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301729": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301730": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301731": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301732": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301733": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301734": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301735": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301736": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301737": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301738": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301739": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301740": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301741": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301742": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301743": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301744": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301745": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301746": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301747": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301748": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301749": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301750": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301751": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301752": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301753": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301754": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301755": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301756": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301757": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301758": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301759": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301760": {
+      "guarded": [
+        24,
+        null
+      ],
+      "same": [
+        27,
+        null
+      ]
+    },
+    "29301761": {
+      "guarded": [
+        58,
+        5.27
+      ],
+      "same": [
+        60,
+        5.27
+      ]
+    },
+    "29301762": {
+      "guarded": [
+        58,
+        5.27
+      ],
+      "same": [
+        60,
+        5.27
+      ]
+    },
+    "29301763": {
+      "guarded": [
+        58,
+        5.3
+      ],
+      "same": [
+        60,
+        5.3
+      ]
+    },
+    "29301764": {
+      "guarded": [
+        58,
+        5.34
+      ],
+      "same": [
+        60,
+        5.34
+      ]
+    },
+    "29301766": {
+      "guarded": [
+        58,
+        123.88
+      ],
+      "same": [
+        60,
+        123.89
+      ]
+    },
+    "29301767": {
+      "guarded": [
+        58,
+        123.12
+      ],
+      "same": [
+        60,
+        123.13
+      ]
+    },
+    "29301768": {
+      "guarded": [
+        58,
+        121.99000000000001
+      ],
+      "same": [
+        60,
+        122.005
+      ]
+    },
+    "29301769": {
+      "guarded": [
+        58,
+        121.065
+      ],
+      "same": [
+        60,
+        121.07499999999999
+      ]
+    },
+    "29301770": {
+      "guarded": [
+        58,
+        120.315
+      ],
+      "same": [
+        60,
+        120.32499999999999
+      ]
+    },
+    "29301771": {
+      "guarded": [
+        58,
+        119.64500000000001
+      ],
+      "same": [
+        60,
+        119.64500000000001
+      ]
+    },
+    "29301772": {
+      "guarded": [
+        58,
+        123.17500000000001
+      ],
+      "same": [
+        60,
+        123.185
+      ]
+    },
+    "29301773": {
+      "guarded": [
+        58,
+        123.42
+      ],
+      "same": [
+        60,
+        123.42
+      ]
+    },
+    "29301774": {
+      "guarded": [
+        58,
+        123.51
+      ],
+      "same": [
+        60,
+        123.51
+      ]
+    },
+    "29301775": {
+      "guarded": [
+        58,
+        124.73
+      ],
+      "same": [
+        60,
+        124.73
+      ]
+    },
+    "29301776": {
+      "guarded": [
+        58,
+        124.78
+      ],
+      "same": [
+        60,
+        124.78
+      ]
+    },
+    "29301777": {
+      "guarded": [
+        58,
+        124.72
+      ],
+      "same": [
+        60,
+        124.72
+      ]
+    },
+    "29301778": {
+      "guarded": [
+        58,
+        124.595
+      ],
+      "same": [
+        60,
+        124.6
+      ]
+    },
+    "29301779": {
+      "guarded": [
+        58,
+        124.38
+      ],
+      "same": [
+        60,
+        124.39
+      ]
+    },
+    "29301781": {
+      "guarded": [
+        58,
+        122.245
+      ],
+      "same": [
+        60,
+        122.265
+      ]
+    },
+    "29301782": {
+      "guarded": [
+        58,
+        121.755
+      ],
+      "same": [
+        60,
+        121.775
+      ]
+    },
+    "29301783": {
+      "guarded": [
+        58,
+        117.94
+      ],
+      "same": [
+        60,
+        118.00999999999999
+      ]
+    },
+    "29301784": {
+      "guarded": [
+        58,
+        121.185
+      ],
+      "same": [
+        60,
+        121.295
+      ]
+    },
+    "29301785": {
+      "guarded": [
+        58,
+        127.735
+      ],
+      "same": [
+        60,
+        127.795
+      ]
+    },
+    "29301786": {
+      "guarded": [
+        58,
+        132.54500000000002
+      ],
+      "same": [
+        60,
+        132.62
+      ]
+    },
+    "29301787": {
+      "guarded": [
+        58,
+        137.005
+      ],
+      "same": [
+        60,
+        137.065
+      ]
+    },
+    "29301788": {
+      "guarded": [
+        58,
+        137.41
+      ],
+      "same": [
+        60,
+        137.45
+      ]
+    },
+    "29301789": {
+      "guarded": [
+        43,
+        137.66
+      ],
+      "same": [
+        45,
+        137.66
+      ]
+    },
+    "29301790": {
+      "guarded": [
+        35,
+        10.15
+      ],
+      "same": [
+        37,
+        10.35
+      ]
+    },
+    "29301791": {
+      "guarded": [
+        45,
+        18.12
+      ],
+      "same": [
+        47,
+        18.12
+      ]
+    },
+    "29301792": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301793": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301794": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301795": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301796": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301797": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301798": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301799": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301800": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301801": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301802": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301803": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301804": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301805": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301806": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301807": {
+      "guarded": [
+        40,
+        239.215
+      ],
+      "same": [
+        42,
+        239.47
+      ]
+    },
+    "29301808": {
+      "guarded": [
+        58,
+        226.16
+      ],
+      "same": [
+        60,
+        226.265
+      ]
+    },
+    "29301809": {
+      "guarded": [
+        58,
+        209.275
+      ],
+      "same": [
+        60,
+        209.325
+      ]
+    },
+    "29301810": {
+      "guarded": [
+        58,
+        197.475
+      ],
+      "same": [
+        60,
+        197.515
+      ]
+    },
+    "29301850": {
+      "guarded": [
+        43,
+        78.88
+      ],
+      "same": [
+        44,
+        78.88
+      ]
+    },
+    "29301851": {
+      "guarded": [
+        48,
+        121.465
+      ],
+      "same": [
+        49,
+        121.42
+      ]
+    },
+    "29301852": {
+      "guarded": [
+        58,
+        116.41
+      ],
+      "same": [
+        60,
+        116.41
+      ]
+    },
+    "29301853": {
+      "guarded": [
+        58,
+        112.745
+      ],
+      "same": [
+        60,
+        112.745
+      ]
+    },
+    "29301854": {
+      "guarded": [
+        58,
+        34.480000000000004
+      ],
+      "same": [
+        60,
+        34.480000000000004
+      ]
+    },
+    "29301855": {
+      "guarded": [
+        45,
+        103.96
+      ],
+      "same": [
+        48,
+        82.16
+      ]
+    },
+    "29301856": {
+      "guarded": [
+        58,
+        22.884999999999998
+      ],
+      "same": [
+        60,
+        22.915
+      ]
+    },
+    "29301857": {
+      "guarded": [
+        58,
+        22.35
+      ],
+      "same": [
+        60,
+        22.365000000000002
+      ]
+    },
+    "29301858": {
+      "guarded": [
+        58,
+        22.08
+      ],
+      "same": [
+        60,
+        22.085
+      ]
+    },
+    "29301859": {
+      "guarded": [
+        58,
+        21.09
+      ],
+      "same": [
+        60,
+        21.1
+      ]
+    },
+    "29301860": {
+      "guarded": [
+        58,
+        18.59
+      ],
+      "same": [
+        60,
+        18.59
+      ]
+    },
+    "29301861": {
+      "guarded": [
+        58,
+        11.145
+      ],
+      "same": [
+        60,
+        11.195
+      ]
+    },
+    "29301862": {
+      "guarded": [
+        54,
+        10.695
+      ],
+      "same": [
+        58,
+        10.745000000000001
+      ]
+    },
+    "29301863": {
+      "guarded": [
+        55,
+        12.02
+      ],
+      "same": [
+        59,
+        12.03
+      ]
+    },
+    "29301864": {
+      "guarded": [
+        34,
+        108.915
+      ],
+      "same": [
+        36,
+        109.09
+      ]
+    },
+    "29301865": {
+      "guarded": [
+        33,
+        208.5
+      ],
+      "same": [
+        37,
+        208.5
+      ]
+    },
+    "29301866": {
+      "guarded": [
+        58,
+        99.63
+      ],
+      "same": [
+        60,
+        99.65
+      ]
+    },
+    "29301867": {
+      "guarded": [
+        58,
+        98.87
+      ],
+      "same": [
+        60,
+        98.875
+      ]
+    },
+    "29301868": {
+      "guarded": [
+        58,
+        98.51
+      ],
+      "same": [
+        60,
+        98.51
+      ]
+    },
+    "29301869": {
+      "guarded": [
+        58,
+        97.535
+      ],
+      "same": [
+        60,
+        97.53999999999999
+      ]
+    },
+    "29301870": {
+      "guarded": [
+        58,
+        96.72
+      ],
+      "same": [
+        60,
+        96.735
+      ]
+    },
+    "29301871": {
+      "guarded": [
+        58,
+        95.55
+      ],
+      "same": [
+        60,
+        95.555
+      ]
+    },
+    "29301872": {
+      "guarded": [
+        58,
+        94.46000000000001
+      ],
+      "same": [
+        60,
+        94.46000000000001
+      ]
+    },
+    "29301873": {
+      "guarded": [
+        58,
+        93.83
+      ],
+      "same": [
+        60,
+        93.87
+      ]
+    },
+    "29301874": {
+      "guarded": [
+        58,
+        96.995
+      ],
+      "same": [
+        60,
+        97.0
+      ]
+    },
+    "29301875": {
+      "guarded": [
+        58,
+        117.82
+      ],
+      "same": [
+        60,
+        117.845
+      ]
+    },
+    "29301876": {
+      "guarded": [
+        58,
+        108.77
+      ],
+      "same": [
+        60,
+        108.96000000000001
+      ]
+    },
+    "29301877": {
+      "guarded": [
+        58,
+        96.82
+      ],
+      "same": [
+        60,
+        96.995
+      ]
+    },
+    "29301878": {
+      "guarded": [
+        58,
+        85.77000000000001
+      ],
+      "same": [
+        60,
+        85.925
+      ]
+    },
+    "29301879": {
+      "guarded": [
+        58,
+        76.83000000000001
+      ],
+      "same": [
+        60,
+        76.945
+      ]
+    },
+    "29301881": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301882": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301883": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301884": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301885": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29301886": {
+      "guarded": [
+        18,
+        null
+      ],
+      "same": [
+        22,
+        null
+      ]
+    },
+    "29301887": {
+      "guarded": [
+        39,
+        44.21
+      ],
+      "same": [
+        41,
+        44.22
+      ]
+    },
+    "29301888": {
+      "guarded": [
+        40,
+        41.835
+      ],
+      "same": [
+        51,
+        41.86
+      ]
+    },
+    "29301889": {
+      "guarded": [
+        58,
+        42.35
+      ],
+      "same": [
+        60,
+        42.35
+      ]
+    },
+    "29301890": {
+      "guarded": [
+        40,
+        54.27
+      ],
+      "same": [
+        42,
+        54.275000000000006
+      ]
+    },
+    "29301891": {
+      "guarded": [
+        37,
+        54.78
+      ],
+      "same": [
+        38,
+        54.769999999999996
+      ]
+    },
+    "29301892": {
+      "guarded": [
+        32,
+        54.739999999999995
+      ],
+      "same": [
+        32,
+        54.745
+      ]
+    },
+    "29301893": {
+      "guarded": [
+        30,
+        61.375
+      ],
+      "same": [
+        31,
+        61.38
+      ]
+    },
+    "29301894": {
+      "guarded": [
+        58,
+        60.155
+      ],
+      "same": [
+        60,
+        60.155
+      ]
+    },
+    "29301896": {
+      "guarded": [
+        58,
+        217.495
+      ],
+      "same": [
+        60,
+        218.2
+      ]
+    },
+    "29301897": {
+      "guarded": [
+        58,
+        204.02
+      ],
+      "same": [
+        60,
+        204.065
+      ]
+    },
+    "29301898": {
+      "guarded": [
+        58,
+        197.73
+      ],
+      "same": [
+        60,
+        197.825
+      ]
+    },
+    "29301899": {
+      "guarded": [
+        58,
+        192.79
+      ],
+      "same": [
+        60,
+        192.82
+      ]
+    },
+    "29301900": {
+      "guarded": [
+        58,
+        189.61
+      ],
+      "same": [
+        60,
+        189.64
+      ]
+    },
+    "29301901": {
+      "guarded": [
+        58,
+        186.65
+      ],
+      "same": [
+        60,
+        186.68
+      ]
+    },
+    "29301902": {
+      "guarded": [
+        58,
+        184.255
+      ],
+      "same": [
+        60,
+        184.27
+      ]
+    },
+    "29301903": {
+      "guarded": [
+        58,
+        181.69
+      ],
+      "same": [
+        60,
+        181.70999999999998
+      ]
+    },
+    "29301904": {
+      "guarded": [
+        58,
+        179.495
+      ],
+      "same": [
+        60,
+        179.51999999999998
+      ]
+    },
+    "29301905": {
+      "guarded": [
+        58,
+        177.78500000000003
+      ],
+      "same": [
+        60,
+        177.815
+      ]
+    },
+    "29301906": {
+      "guarded": [
+        58,
+        175.62
+      ],
+      "same": [
+        60,
+        175.65499999999997
+      ]
+    },
+    "29301907": {
+      "guarded": [
+        58,
+        173.51999999999998
+      ],
+      "same": [
+        60,
+        173.54000000000002
+      ]
+    },
+    "29301908": {
+      "guarded": [
+        58,
+        171.825
+      ],
+      "same": [
+        60,
+        171.85000000000002
+      ]
+    },
+    "29301909": {
+      "guarded": [
+        58,
+        170.185
+      ],
+      "same": [
+        60,
+        170.20499999999998
+      ]
+    },
+    "29301910": {
+      "guarded": [
+        58,
+        168.39999999999998
+      ],
+      "same": [
+        60,
+        168.43
+      ]
+    },
+    "29301911": {
+      "guarded": [
+        58,
+        166.82999999999998
+      ],
+      "same": [
+        60,
+        166.86
+      ]
+    },
+    "29301912": {
+      "guarded": [
+        58,
+        165.055
+      ],
+      "same": [
+        60,
+        165.08499999999998
+      ]
+    },
+    "29301913": {
+      "guarded": [
+        58,
+        162.775
+      ],
+      "same": [
+        60,
+        162.815
+      ]
+    },
+    "29301914": {
+      "guarded": [
+        58,
+        159.415
+      ],
+      "same": [
+        60,
+        159.445
+      ]
+    },
+    "29301915": {
+      "guarded": [
+        58,
+        155.635
+      ],
+      "same": [
+        60,
+        155.68
+      ]
+    },
+    "29301916": {
+      "guarded": [
+        58,
+        152.07999999999998
+      ],
+      "same": [
+        60,
+        152.11
+      ]
+    },
+    "29301917": {
+      "guarded": [
+        55,
+        149.53
+      ],
+      "same": [
+        59,
+        149.62
+      ]
+    },
+    "29301918": {
+      "guarded": [
+        58,
+        147.63
+      ],
+      "same": [
+        60,
+        147.65499999999997
+      ]
+    },
+    "29301919": {
+      "guarded": [
+        58,
+        145.85000000000002
+      ],
+      "same": [
+        60,
+        145.89499999999998
+      ]
+    },
+    "29301920": {
+      "guarded": [
+        55,
+        126.04
+      ],
+      "same": [
+        59,
+        126.06
+      ]
+    },
+    "29301921": {
+      "guarded": [
+        58,
+        122.275
+      ],
+      "same": [
+        60,
+        122.315
+      ]
+    },
+    "29301922": {
+      "guarded": [
+        58,
+        101.725
+      ],
+      "same": [
+        60,
+        101.775
+      ]
+    },
+    "29301923": {
+      "guarded": [
+        58,
+        99.85
+      ],
+      "same": [
+        60,
+        99.905
+      ]
+    },
+    "29301924": {
+      "guarded": [
+        58,
+        94.41499999999999
+      ],
+      "same": [
+        60,
+        94.575
+      ]
+    },
+    "29301925": {
+      "guarded": [
+        58,
+        74.05
+      ],
+      "same": [
+        60,
+        75.6
+      ]
+    },
+    "29301940": {
+      "guarded": [
+        46,
+        128.085
+      ],
+      "same": [
+        47,
+        128.15
+      ]
+    },
+    "29301941": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29301942": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301943": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301944": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301945": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301946": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301947": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        3,
+        null
+      ]
+    },
+    "29301948": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301949": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301950": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        3,
+        null
+      ]
+    },
+    "29301951": {
+      "guarded": [
+        9,
+        null
+      ],
+      "same": [
+        12,
+        null
+      ]
+    },
+    "29301952": {
+      "guarded": [
+        34,
+        34.765
+      ],
+      "same": [
+        37,
+        34.85
+      ]
+    },
+    "29301953": {
+      "guarded": [
+        58,
+        52.69
+      ],
+      "same": [
+        60,
+        52.85
+      ]
+    },
+    "29301954": {
+      "guarded": [
+        58,
+        48.795
+      ],
+      "same": [
+        60,
+        48.905
+      ]
+    },
+    "29301955": {
+      "guarded": [
+        23,
+        null
+      ],
+      "same": [
+        25,
+        null
+      ]
+    },
+    "29301956": {
+      "guarded": [
+        18,
+        null
+      ],
+      "same": [
+        23,
+        null
+      ]
+    },
+    "29301957": {
+      "guarded": [
+        58,
+        18.92
+      ],
+      "same": [
+        60,
+        18.97
+      ]
+    },
+    "29301958": {
+      "guarded": [
+        58,
+        14.135
+      ],
+      "same": [
+        60,
+        14.25
+      ]
+    },
+    "29301959": {
+      "guarded": [
+        39,
+        11.1
+      ],
+      "same": [
+        41,
+        11.27
+      ]
+    },
+    "29301960": {
+      "guarded": [
+        26,
+        null
+      ],
+      "same": [
+        30,
+        37.379999999999995
+      ]
+    },
+    "29301961": {
+      "guarded": [
+        8,
+        null
+      ],
+      "same": [
+        12,
+        null
+      ]
+    },
+    "29301962": {
+      "guarded": [
+        58,
+        2.515
+      ],
+      "same": [
+        60,
+        2.64
+      ]
+    },
+    "29301963": {
+      "guarded": [
+        58,
+        3.375
+      ],
+      "same": [
+        60,
+        5.9350000000000005
+      ]
+    },
+    "29301964": {
+      "guarded": [
+        58,
+        7.365
+      ],
+      "same": [
+        60,
+        8.765
+      ]
+    },
+    "29301965": {
+      "guarded": [
+        58,
+        19.17
+      ],
+      "same": [
+        60,
+        19.21
+      ]
+    },
+    "29301966": {
+      "guarded": [
+        58,
+        48.84
+      ],
+      "same": [
+        60,
+        48.85
+      ]
+    },
+    "29301967": {
+      "guarded": [
+        58,
+        56.305
+      ],
+      "same": [
+        60,
+        56.355000000000004
+      ]
+    },
+    "29301968": {
+      "guarded": [
+        58,
+        61.185
+      ],
+      "same": [
+        60,
+        61.25
+      ]
+    },
+    "29301969": {
+      "guarded": [
+        58,
+        64.25
+      ],
+      "same": [
+        60,
+        64.275
+      ]
+    },
+    "29301971": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301972": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301973": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301974": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29301975": {
+      "guarded": [
+        29,
+        null
+      ],
+      "same": [
+        36,
+        2.91
+      ]
+    },
+    "29301976": {
+      "guarded": [
+        42,
+        4.495
+      ],
+      "same": [
+        54,
+        4.375
+      ]
+    },
+    "29301977": {
+      "guarded": [
+        58,
+        5.775
+      ],
+      "same": [
+        60,
+        5.795
+      ]
+    },
+    "29301978": {
+      "guarded": [
+        55,
+        6.89
+      ],
+      "same": [
+        59,
+        6.89
+      ]
+    },
+    "29301979": {
+      "guarded": [
+        42,
+        7.5649999999999995
+      ],
+      "same": [
+        43,
+        7.57
+      ]
+    },
+    "29301980": {
+      "guarded": [
+        40,
+        2.71
+      ],
+      "same": [
+        41,
+        2.87
+      ]
+    },
+    "29301981": {
+      "guarded": [
+        58,
+        1.9949999999999999
+      ],
+      "same": [
+        60,
+        2.475
+      ]
+    },
+    "29301982": {
+      "guarded": [
+        38,
+        5.42
+      ],
+      "same": [
+        42,
+        6.34
+      ]
+    },
+    "29301983": {
+      "guarded": [
+        55,
+        4.03
+      ],
+      "same": [
+        59,
+        7.23
+      ]
+    },
+    "29301984": {
+      "guarded": [
+        58,
+        4.26
+      ],
+      "same": [
+        60,
+        4.33
+      ]
+    },
+    "29301986": {
+      "guarded": [
+        58,
+        75.45
+      ],
+      "same": [
+        60,
+        75.585
+      ]
+    },
+    "29301987": {
+      "guarded": [
+        58,
+        71.165
+      ],
+      "same": [
+        60,
+        71.265
+      ]
+    },
+    "29301988": {
+      "guarded": [
+        58,
+        71.355
+      ],
+      "same": [
+        60,
+        71.41
+      ]
+    },
+    "29301989": {
+      "guarded": [
+        58,
+        64.61
+      ],
+      "same": [
+        60,
+        64.64500000000001
+      ]
+    },
+    "29301990": {
+      "guarded": [
+        58,
+        53.21
+      ],
+      "same": [
+        60,
+        53.325
+      ]
+    },
+    "29301991": {
+      "guarded": [
+        58,
+        49.405
+      ],
+      "same": [
+        60,
+        49.46
+      ]
+    },
+    "29301992": {
+      "guarded": [
+        55,
+        44.68
+      ],
+      "same": [
+        59,
+        44.65
+      ]
+    },
+    "29301993": {
+      "guarded": [
+        58,
+        39.724999999999994
+      ],
+      "same": [
+        60,
+        39.769999999999996
+      ]
+    },
+    "29301994": {
+      "guarded": [
+        58,
+        34.6
+      ],
+      "same": [
+        60,
+        34.61
+      ]
+    },
+    "29301995": {
+      "guarded": [
+        58,
+        29.975
+      ],
+      "same": [
+        60,
+        29.975
+      ]
+    },
+    "29301996": {
+      "guarded": [
+        58,
+        26.195
+      ],
+      "same": [
+        60,
+        26.195
+      ]
+    },
+    "29301997": {
+      "guarded": [
+        58,
+        22.845
+      ],
+      "same": [
+        60,
+        22.905
+      ]
+    },
+    "29301998": {
+      "guarded": [
+        58,
+        38.58
+      ],
+      "same": [
+        60,
+        38.879999999999995
+      ]
+    },
+    "29301999": {
+      "guarded": [
+        58,
+        33.04
+      ],
+      "same": [
+        60,
+        33.405
+      ]
+    },
+    "29302000": {
+      "guarded": [
+        58,
+        37.0
+      ],
+      "same": [
+        60,
+        37.02
+      ]
+    },
+    "29302001": {
+      "guarded": [
+        58,
+        37.19
+      ],
+      "same": [
+        60,
+        37.21
+      ]
+    },
+    "29302002": {
+      "guarded": [
+        58,
+        34.705
+      ],
+      "same": [
+        60,
+        34.775
+      ]
+    },
+    "29302003": {
+      "guarded": [
+        58,
+        35.16
+      ],
+      "same": [
+        60,
+        35.43
+      ]
+    },
+    "29302004": {
+      "guarded": [
+        58,
+        43.855000000000004
+      ],
+      "same": [
+        60,
+        43.935
+      ]
+    },
+    "29302005": {
+      "guarded": [
+        58,
+        46.769999999999996
+      ],
+      "same": [
+        60,
+        46.95
+      ]
+    },
+    "29302006": {
+      "guarded": [
+        58,
+        58.505
+      ],
+      "same": [
+        60,
+        58.655
+      ]
+    },
+    "29302007": {
+      "guarded": [
+        58,
+        58.55
+      ],
+      "same": [
+        60,
+        58.67
+      ]
+    },
+    "29302008": {
+      "guarded": [
+        58,
+        57.795
+      ],
+      "same": [
+        60,
+        57.875
+      ]
+    },
+    "29302009": {
+      "guarded": [
+        58,
+        58.019999999999996
+      ],
+      "same": [
+        60,
+        58.230000000000004
+      ]
+    },
+    "29302010": {
+      "guarded": [
+        57,
+        63.89
+      ],
+      "same": [
+        59,
+        64.06
+      ]
+    },
+    "29302011": {
+      "guarded": [
+        58,
+        67.28
+      ],
+      "same": [
+        60,
+        67.435
+      ]
+    },
+    "29302012": {
+      "guarded": [
+        58,
+        67.94
+      ],
+      "same": [
+        60,
+        67.99000000000001
+      ]
+    },
+    "29302013": {
+      "guarded": [
+        58,
+        62.44
+      ],
+      "same": [
+        60,
+        62.480000000000004
+      ]
+    },
+    "29302014": {
+      "guarded": [
+        58,
+        58.415
+      ],
+      "same": [
+        60,
+        58.455
+      ]
+    },
+    "29302015": {
+      "guarded": [
+        55,
+        57.03
+      ],
+      "same": [
+        59,
+        57.62
+      ]
+    },
+    "29302110": {
+      "guarded": [
+        25,
+        null
+      ],
+      "same": [
+        29,
+        null
+      ]
+    },
+    "29302111": {
+      "guarded": [
+        56,
+        6.53
+      ],
+      "same": [
+        58,
+        6.53
+      ]
+    },
+    "29302112": {
+      "guarded": [
+        58,
+        6.835
+      ],
+      "same": [
+        60,
+        6.845
+      ]
+    },
+    "29302113": {
+      "guarded": [
+        58,
+        6.79
+      ],
+      "same": [
+        60,
+        6.79
+      ]
+    },
+    "29302114": {
+      "guarded": [
+        58,
+        6.79
+      ],
+      "same": [
+        60,
+        6.795
+      ]
+    },
+    "29302115": {
+      "guarded": [
+        58,
+        6.529999999999999
+      ],
+      "same": [
+        60,
+        6.54
+      ]
+    },
+    "29302116": {
+      "guarded": [
+        58,
+        6.11
+      ],
+      "same": [
+        60,
+        6.11
+      ]
+    },
+    "29302117": {
+      "guarded": [
+        58,
+        5.94
+      ],
+      "same": [
+        60,
+        5.945
+      ]
+    },
+    "29302118": {
+      "guarded": [
+        58,
+        5.62
+      ],
+      "same": [
+        60,
+        5.62
+      ]
+    },
+    "29302119": {
+      "guarded": [
+        58,
+        5.62
+      ],
+      "same": [
+        60,
+        5.625
+      ]
+    },
+    "29302120": {
+      "guarded": [
+        58,
+        5.26
+      ],
+      "same": [
+        60,
+        5.26
+      ]
+    },
+    "29302121": {
+      "guarded": [
+        58,
+        5.19
+      ],
+      "same": [
+        60,
+        5.19
+      ]
+    },
+    "29302122": {
+      "guarded": [
+        58,
+        4.915
+      ],
+      "same": [
+        60,
+        4.925
+      ]
+    },
+    "29302123": {
+      "guarded": [
+        58,
+        4.735
+      ],
+      "same": [
+        60,
+        4.735
+      ]
+    },
+    "29302124": {
+      "guarded": [
+        58,
+        4.6
+      ],
+      "same": [
+        60,
+        4.6
+      ]
+    },
+    "29302125": {
+      "guarded": [
+        58,
+        4.56
+      ],
+      "same": [
+        60,
+        4.56
+      ]
+    },
+    "29302126": {
+      "guarded": [
+        58,
+        4.31
+      ],
+      "same": [
+        60,
+        4.31
+      ]
+    },
+    "29302127": {
+      "guarded": [
+        58,
+        4.35
+      ],
+      "same": [
+        60,
+        4.35
+      ]
+    },
+    "29302128": {
+      "guarded": [
+        58,
+        4.32
+      ],
+      "same": [
+        60,
+        4.32
+      ]
+    },
+    "29302129": {
+      "guarded": [
+        58,
+        4.32
+      ],
+      "same": [
+        60,
+        4.32
+      ]
+    },
+    "29302130": {
+      "guarded": [
+        58,
+        4.3
+      ],
+      "same": [
+        60,
+        4.3
+      ]
+    },
+    "29302131": {
+      "guarded": [
+        58,
+        4.33
+      ],
+      "same": [
+        60,
+        4.33
+      ]
+    },
+    "29302132": {
+      "guarded": [
+        58,
+        4.32
+      ],
+      "same": [
+        60,
+        4.32
+      ]
+    },
+    "29302133": {
+      "guarded": [
+        58,
+        4.33
+      ],
+      "same": [
+        60,
+        4.33
+      ]
+    },
+    "29302134": {
+      "guarded": [
+        58,
+        4.31
+      ],
+      "same": [
+        60,
+        4.31
+      ]
+    },
+    "29302135": {
+      "guarded": [
+        58,
+        4.3
+      ],
+      "same": [
+        60,
+        4.3
+      ]
+    },
+    "29302136": {
+      "guarded": [
+        58,
+        4.32
+      ],
+      "same": [
+        60,
+        4.32
+      ]
+    },
+    "29302137": {
+      "guarded": [
+        58,
+        4.6
+      ],
+      "same": [
+        60,
+        4.6
+      ]
+    },
+    "29302138": {
+      "guarded": [
+        58,
+        4.66
+      ],
+      "same": [
+        60,
+        4.66
+      ]
+    },
+    "29302139": {
+      "guarded": [
+        58,
+        4.69
+      ],
+      "same": [
+        60,
+        4.69
+      ]
+    },
+    "29302141": {
+      "guarded": [
+        3,
+        null
+      ],
+      "same": [
+        3,
+        null
+      ]
+    },
+    "29302142": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302143": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302144": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302145": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302146": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302147": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302148": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302149": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302150": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302151": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302152": {
+      "guarded": [
+        3,
+        null
+      ],
+      "same": [
+        3,
+        null
+      ]
+    },
+    "29302153": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302154": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302155": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302156": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302157": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302158": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302159": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302160": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302161": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29302162": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29302163": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302164": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302165": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        1,
+        null
+      ]
+    },
+    "29302166": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302167": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302168": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302169": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302170": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302171": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302172": {
+      "guarded": [
+        20,
+        null
+      ],
+      "same": [
+        20,
+        null
+      ]
+    },
+    "29302173": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302174": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302175": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302176": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302177": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302178": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302179": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302180": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302181": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302182": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302183": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302184": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302185": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302186": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302187": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302188": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302189": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302190": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302191": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302192": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302193": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302194": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302195": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302196": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29302197": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302198": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302199": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        1,
+        null
+      ]
+    },
+    "29302200": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302201": {
+      "guarded": [
+        3,
+        null
+      ],
+      "same": [
+        3,
+        null
+      ]
+    },
+    "29302202": {
+      "guarded": [
+        27,
+        null
+      ],
+      "same": [
+        28,
+        null
+      ]
+    },
+    "29302203": {
+      "guarded": [
+        58,
+        23.259999999999998
+      ],
+      "same": [
+        60,
+        23.3
+      ]
+    },
+    "29302204": {
+      "guarded": [
+        58,
+        9.105
+      ],
+      "same": [
+        60,
+        9.115
+      ]
+    },
+    "29302205": {
+      "guarded": [
+        58,
+        0.51
+      ],
+      "same": [
+        60,
+        0.655
+      ]
+    },
+    "29302206": {
+      "guarded": [
+        58,
+        2.1799999999999997
+      ],
+      "same": [
+        60,
+        2.4000000000000004
+      ]
+    },
+    "29302207": {
+      "guarded": [
+        58,
+        2.99
+      ],
+      "same": [
+        60,
+        3.255
+      ]
+    },
+    "29302208": {
+      "guarded": [
+        58,
+        4.55
+      ],
+      "same": [
+        60,
+        4.775
+      ]
+    },
+    "29302209": {
+      "guarded": [
+        58,
+        38.51
+      ],
+      "same": [
+        60,
+        38.655
+      ]
+    },
+    "29302210": {
+      "guarded": [
+        58,
+        54.644999999999996
+      ],
+      "same": [
+        60,
+        54.82
+      ]
+    },
+    "29302211": {
+      "guarded": [
+        58,
+        65.275
+      ],
+      "same": [
+        60,
+        65.455
+      ]
+    },
+    "29302212": {
+      "guarded": [
+        58,
+        76.62
+      ],
+      "same": [
+        60,
+        76.82499999999999
+      ]
+    },
+    "29302213": {
+      "guarded": [
+        58,
+        85.22999999999999
+      ],
+      "same": [
+        60,
+        85.53
+      ]
+    },
+    "29302214": {
+      "guarded": [
+        58,
+        99.755
+      ],
+      "same": [
+        60,
+        99.89
+      ]
+    },
+    "29302215": {
+      "guarded": [
+        58,
+        95.84
+      ],
+      "same": [
+        60,
+        96.13
+      ]
+    },
+    "29302216": {
+      "guarded": [
+        58,
+        86.12
+      ],
+      "same": [
+        60,
+        86.38
+      ]
+    },
+    "29302217": {
+      "guarded": [
+        58,
+        7.77
+      ],
+      "same": [
+        60,
+        8.085
+      ]
+    },
+    "29302218": {
+      "guarded": [
+        58,
+        0.29
+      ],
+      "same": [
+        60,
+        0.32
+      ]
+    },
+    "29302219": {
+      "guarded": [
+        58,
+        0.295
+      ],
+      "same": [
+        60,
+        0.32
+      ]
+    },
+    "29302220": {
+      "guarded": [
+        55,
+        0.45
+      ],
+      "same": [
+        59,
+        0.51
+      ]
+    },
+    "29302221": {
+      "guarded": [
+        58,
+        0.41000000000000003
+      ],
+      "same": [
+        60,
+        0.44
+      ]
+    },
+    "29302222": {
+      "guarded": [
+        58,
+        0.46499999999999997
+      ],
+      "same": [
+        60,
+        0.58
+      ]
+    },
+    "29302223": {
+      "guarded": [
+        58,
+        0.475
+      ],
+      "same": [
+        60,
+        0.68
+      ]
+    },
+    "29302224": {
+      "guarded": [
+        58,
+        0.25
+      ],
+      "same": [
+        60,
+        0.475
+      ]
+    },
+    "29302225": {
+      "guarded": [
+        58,
+        0.595
+      ],
+      "same": [
+        60,
+        0.71
+      ]
+    },
+    "29302226": {
+      "guarded": [
+        58,
+        0.435
+      ],
+      "same": [
+        60,
+        0.48
+      ]
+    },
+    "29302227": {
+      "guarded": [
+        58,
+        0.22999999999999998
+      ],
+      "same": [
+        60,
+        0.36
+      ]
+    },
+    "29302228": {
+      "guarded": [
+        58,
+        0.275
+      ],
+      "same": [
+        60,
+        0.35
+      ]
+    },
+    "29302229": {
+      "guarded": [
+        58,
+        0.20500000000000002
+      ],
+      "same": [
+        60,
+        0.22
+      ]
+    },
+    "29302230": {
+      "guarded": [
+        58,
+        0.24
+      ],
+      "same": [
+        60,
+        0.26
+      ]
+    },
+    "29302231": {
+      "guarded": [
+        55,
+        0.14
+      ],
+      "same": [
+        59,
+        0.2
+      ]
+    },
+    "29302232": {
+      "guarded": [
+        58,
+        0.165
+      ],
+      "same": [
+        60,
+        0.215
+      ]
+    },
+    "29302233": {
+      "guarded": [
+        58,
+        0.21
+      ],
+      "same": [
+        60,
+        0.27
+      ]
+    },
+    "29302234": {
+      "guarded": [
+        58,
+        0.11499999999999999
+      ],
+      "same": [
+        60,
+        0.31
+      ]
+    },
+    "29302235": {
+      "guarded": [
+        58,
+        0.19
+      ],
+      "same": [
+        60,
+        0.355
+      ]
+    },
+    "29302236": {
+      "guarded": [
+        58,
+        5.640000000000001
+      ],
+      "same": [
+        60,
+        5.945
+      ]
+    },
+    "29302237": {
+      "guarded": [
+        58,
+        7.47
+      ],
+      "same": [
+        60,
+        7.800000000000001
+      ]
+    },
+    "29302238": {
+      "guarded": [
+        58,
+        7.074999999999999
+      ],
+      "same": [
+        60,
+        7.37
+      ]
+    },
+    "29302239": {
+      "guarded": [
+        58,
+        6.92
+      ],
+      "same": [
+        60,
+        7.215
+      ]
+    },
+    "29302240": {
+      "guarded": [
+        58,
+        3.7649999999999997
+      ],
+      "same": [
+        60,
+        4.025
+      ]
+    },
+    "29302241": {
+      "guarded": [
+        58,
+        3.83
+      ],
+      "same": [
+        60,
+        4.165
+      ]
+    },
+    "29302242": {
+      "guarded": [
+        58,
+        0.37
+      ],
+      "same": [
+        60,
+        0.37
+      ]
+    },
+    "29302243": {
+      "guarded": [
+        55,
+        0.11
+      ],
+      "same": [
+        59,
+        0.12
+      ]
+    },
+    "29302244": {
+      "guarded": [
+        58,
+        0.14
+      ],
+      "same": [
+        60,
+        0.16
+      ]
+    },
+    "29302245": {
+      "guarded": [
+        58,
+        0.27
+      ],
+      "same": [
+        60,
+        0.33
+      ]
+    },
+    "29302246": {
+      "guarded": [
+        58,
+        0.18
+      ],
+      "same": [
+        60,
+        0.22
+      ]
+    },
+    "29302247": {
+      "guarded": [
+        58,
+        0.12
+      ],
+      "same": [
+        60,
+        0.21
+      ]
+    },
+    "29302248": {
+      "guarded": [
+        58,
+        0.12
+      ],
+      "same": [
+        60,
+        0.155
+      ]
+    },
+    "29302249": {
+      "guarded": [
+        58,
+        0.14500000000000002
+      ],
+      "same": [
+        60,
+        0.215
+      ]
+    },
+    "29302250": {
+      "guarded": [
+        58,
+        0.14500000000000002
+      ],
+      "same": [
+        60,
+        0.17
+      ]
+    },
+    "29302251": {
+      "guarded": [
+        58,
+        0.15
+      ],
+      "same": [
+        60,
+        0.16
+      ]
+    },
+    "29302252": {
+      "guarded": [
+        58,
+        0.265
+      ],
+      "same": [
+        60,
+        0.55
+      ]
+    },
+    "29302253": {
+      "guarded": [
+        58,
+        2.72
+      ],
+      "same": [
+        60,
+        3.0949999999999998
+      ]
+    },
+    "29302254": {
+      "guarded": [
+        58,
+        0.905
+      ],
+      "same": [
+        60,
+        1.27
+      ]
+    },
+    "29302255": {
+      "guarded": [
+        55,
+        1.57
+      ],
+      "same": [
+        59,
+        1.8
+      ]
+    },
+    "29302256": {
+      "guarded": [
+        58,
+        1.99
+      ],
+      "same": [
+        60,
+        2.29
+      ]
+    },
+    "29302257": {
+      "guarded": [
+        58,
+        1.415
+      ],
+      "same": [
+        60,
+        1.6400000000000001
+      ]
+    },
+    "29302258": {
+      "guarded": [
+        58,
+        0.7
+      ],
+      "same": [
+        60,
+        1.02
+      ]
+    },
+    "29302259": {
+      "guarded": [
+        58,
+        1.56
+      ],
+      "same": [
+        60,
+        1.84
+      ]
+    },
+    "29302260": {
+      "guarded": [
+        58,
+        1.885
+      ],
+      "same": [
+        60,
+        2.205
+      ]
+    },
+    "29302261": {
+      "guarded": [
+        58,
+        0.18
+      ],
+      "same": [
+        60,
+        0.415
+      ]
+    },
+    "29302262": {
+      "guarded": [
+        58,
+        0.25
+      ],
+      "same": [
+        60,
+        0.345
+      ]
+    },
+    "29302263": {
+      "guarded": [
+        58,
+        0.18
+      ],
+      "same": [
+        60,
+        0.23
+      ]
+    },
+    "29302264": {
+      "guarded": [
+        58,
+        0.28
+      ],
+      "same": [
+        60,
+        0.315
+      ]
+    },
+    "29302265": {
+      "guarded": [
+        58,
+        0.15
+      ],
+      "same": [
+        60,
+        0.235
+      ]
+    },
+    "29302266": {
+      "guarded": [
+        58,
+        0.275
+      ],
+      "same": [
+        60,
+        0.575
+      ]
+    },
+    "29302267": {
+      "guarded": [
+        58,
+        0.18
+      ],
+      "same": [
+        60,
+        0.23
+      ]
+    },
+    "29302268": {
+      "guarded": [
+        58,
+        0.21
+      ],
+      "same": [
+        60,
+        0.45
+      ]
+    },
+    "29302269": {
+      "guarded": [
+        58,
+        0.15
+      ],
+      "same": [
+        60,
+        0.395
+      ]
+    },
+    "29302270": {
+      "guarded": [
+        58,
+        0.11
+      ],
+      "same": [
+        60,
+        0.155
+      ]
+    },
+    "29302271": {
+      "guarded": [
+        58,
+        0.17
+      ],
+      "same": [
+        60,
+        0.2
+      ]
+    },
+    "29302272": {
+      "guarded": [
+        58,
+        0.21
+      ],
+      "same": [
+        60,
+        0.26
+      ]
+    },
+    "29302273": {
+      "guarded": [
+        58,
+        0.185
+      ],
+      "same": [
+        60,
+        0.21
+      ]
+    },
+    "29302274": {
+      "guarded": [
+        58,
+        0.2
+      ],
+      "same": [
+        60,
+        0.2
+      ]
+    },
+    "29302275": {
+      "guarded": [
+        58,
+        0.24
+      ],
+      "same": [
+        60,
+        0.275
+      ]
+    },
+    "29302276": {
+      "guarded": [
+        58,
+        0.2
+      ],
+      "same": [
+        60,
+        0.27
+      ]
+    },
+    "29302277": {
+      "guarded": [
+        55,
+        0.14
+      ],
+      "same": [
+        59,
+        0.25
+      ]
+    },
+    "29302278": {
+      "guarded": [
+        58,
+        0.15
+      ],
+      "same": [
+        60,
+        0.3
+      ]
+    },
+    "29302279": {
+      "guarded": [
+        58,
+        0.71
+      ],
+      "same": [
+        60,
+        1.0350000000000001
+      ]
+    },
+    "29302280": {
+      "guarded": [
+        58,
+        0.995
+      ],
+      "same": [
+        60,
+        1.3250000000000002
+      ]
+    },
+    "29302281": {
+      "guarded": [
+        58,
+        0.875
+      ],
+      "same": [
+        60,
+        1.17
+      ]
+    },
+    "29302282": {
+      "guarded": [
+        58,
+        0.545
+      ],
+      "same": [
+        60,
+        0.8049999999999999
+      ]
+    },
+    "29302283": {
+      "guarded": [
+        58,
+        0.67
+      ],
+      "same": [
+        60,
+        0.915
+      ]
+    },
+    "29302284": {
+      "guarded": [
+        58,
+        0.6799999999999999
+      ],
+      "same": [
+        60,
+        0.92
+      ]
+    },
+    "29302285": {
+      "guarded": [
+        58,
+        1.01
+      ],
+      "same": [
+        60,
+        1.295
+      ]
+    },
+    "29302286": {
+      "guarded": [
+        58,
+        1.6
+      ],
+      "same": [
+        60,
+        1.935
+      ]
+    },
+    "29302287": {
+      "guarded": [
+        58,
+        3.23
+      ],
+      "same": [
+        60,
+        3.51
+      ]
+    },
+    "29302288": {
+      "guarded": [
+        58,
+        3.18
+      ],
+      "same": [
+        60,
+        3.56
+      ]
+    },
+    "29302289": {
+      "guarded": [
+        58,
+        4.595000000000001
+      ],
+      "same": [
+        60,
+        4.945
+      ]
+    },
+    "29302290": {
+      "guarded": [
+        58,
+        5.5649999999999995
+      ],
+      "same": [
+        60,
+        5.845000000000001
+      ]
+    },
+    "29302291": {
+      "guarded": [
+        58,
+        9.305
+      ],
+      "same": [
+        60,
+        9.55
+      ]
+    },
+    "29302292": {
+      "guarded": [
+        58,
+        11.015
+      ],
+      "same": [
+        60,
+        11.25
+      ]
+    },
+    "29302293": {
+      "guarded": [
+        58,
+        9.94
+      ],
+      "same": [
+        60,
+        10.219999999999999
+      ]
+    },
+    "29302294": {
+      "guarded": [
+        58,
+        9.0
+      ],
+      "same": [
+        60,
+        9.005
+      ]
+    },
+    "29302295": {
+      "guarded": [
+        58,
+        11.235
+      ],
+      "same": [
+        60,
+        11.245000000000001
+      ]
+    },
+    "29302296": {
+      "guarded": [
+        58,
+        4.1899999999999995
+      ],
+      "same": [
+        60,
+        4.77
+      ]
+    },
+    "29302297": {
+      "guarded": [
+        58,
+        0.295
+      ],
+      "same": [
+        60,
+        0.475
+      ]
+    },
+    "29302298": {
+      "guarded": [
+        58,
+        0.32
+      ],
+      "same": [
+        60,
+        0.53
+      ]
+    },
+    "29302299": {
+      "guarded": [
+        58,
+        0.17
+      ],
+      "same": [
+        60,
+        0.3
+      ]
+    },
+    "29302300": {
+      "guarded": [
+        58,
+        0.16999999999999998
+      ],
+      "same": [
+        60,
+        0.23
+      ]
+    },
+    "29302301": {
+      "guarded": [
+        58,
+        0.14
+      ],
+      "same": [
+        60,
+        0.17
+      ]
+    },
+    "29302302": {
+      "guarded": [
+        58,
+        0.11
+      ],
+      "same": [
+        60,
+        0.15
+      ]
+    },
+    "29302303": {
+      "guarded": [
+        58,
+        0.13
+      ],
+      "same": [
+        60,
+        0.16
+      ]
+    },
+    "29302304": {
+      "guarded": [
+        58,
+        0.42
+      ],
+      "same": [
+        60,
+        0.425
+      ]
+    },
+    "29302305": {
+      "guarded": [
+        58,
+        0.32
+      ],
+      "same": [
+        60,
+        0.37
+      ]
+    },
+    "29302306": {
+      "guarded": [
+        58,
+        0.47
+      ],
+      "same": [
+        60,
+        0.53
+      ]
+    },
+    "29302307": {
+      "guarded": [
+        58,
+        0.39
+      ],
+      "same": [
+        60,
+        0.41
+      ]
+    },
+    "29302308": {
+      "guarded": [
+        58,
+        0.375
+      ],
+      "same": [
+        60,
+        0.43
+      ]
+    },
+    "29302309": {
+      "guarded": [
+        58,
+        0.65
+      ],
+      "same": [
+        60,
+        0.845
+      ]
+    },
+    "29302310": {
+      "guarded": [
+        58,
+        0.25
+      ],
+      "same": [
+        60,
+        0.39
+      ]
+    },
+    "29302311": {
+      "guarded": [
+        58,
+        0.15000000000000002
+      ],
+      "same": [
+        60,
+        0.38
+      ]
+    },
+    "29302312": {
+      "guarded": [
+        58,
+        0.11
+      ],
+      "same": [
+        60,
+        0.28500000000000003
+      ]
+    },
+    "29302313": {
+      "guarded": [
+        58,
+        0.46499999999999997
+      ],
+      "same": [
+        60,
+        0.48
+      ]
+    },
+    "29302314": {
+      "guarded": [
+        58,
+        0.58
+      ],
+      "same": [
+        60,
+        0.64
+      ]
+    },
+    "29302315": {
+      "guarded": [
+        58,
+        2.99
+      ],
+      "same": [
+        60,
+        3.2649999999999997
+      ]
+    },
+    "29302316": {
+      "guarded": [
+        58,
+        2.745
+      ],
+      "same": [
+        60,
+        3.065
+      ]
+    },
+    "29302317": {
+      "guarded": [
+        58,
+        3.4450000000000003
+      ],
+      "same": [
+        60,
+        3.69
+      ]
+    },
+    "29302318": {
+      "guarded": [
+        58,
+        4.21
+      ],
+      "same": [
+        60,
+        4.57
+      ]
+    },
+    "29302319": {
+      "guarded": [
+        58,
+        4.51
+      ],
+      "same": [
+        60,
+        4.875
+      ]
+    },
+    "29302321": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302322": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302323": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302324": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302325": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302326": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302327": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302328": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302329": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302330": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302331": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302332": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302333": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302334": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302335": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302336": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302337": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302338": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302339": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302340": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302341": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302342": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302343": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302344": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302345": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302346": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302347": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302348": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302349": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29302350": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303105": {
+      "guarded": [
+        15,
+        null
+      ],
+      "same": [
+        21,
+        null
+      ]
+    },
+    "29303106": {
+      "guarded": [
+        58,
+        2.715
+      ],
+      "same": [
+        60,
+        2.83
+      ]
+    },
+    "29303107": {
+      "guarded": [
+        58,
+        2.85
+      ],
+      "same": [
+        60,
+        2.85
+      ]
+    },
+    "29303108": {
+      "guarded": [
+        58,
+        2.74
+      ],
+      "same": [
+        60,
+        2.75
+      ]
+    },
+    "29303109": {
+      "guarded": [
+        58,
+        2.61
+      ],
+      "same": [
+        60,
+        2.615
+      ]
+    },
+    "29303110": {
+      "guarded": [
+        58,
+        2.47
+      ],
+      "same": [
+        60,
+        2.475
+      ]
+    },
+    "29303111": {
+      "guarded": [
+        58,
+        2.39
+      ],
+      "same": [
+        60,
+        2.39
+      ]
+    },
+    "29303112": {
+      "guarded": [
+        58,
+        2.33
+      ],
+      "same": [
+        60,
+        2.33
+      ]
+    },
+    "29303113": {
+      "guarded": [
+        58,
+        2.37
+      ],
+      "same": [
+        60,
+        2.37
+      ]
+    },
+    "29303114": {
+      "guarded": [
+        58,
+        2.55
+      ],
+      "same": [
+        60,
+        2.55
+      ]
+    },
+    "29303115": {
+      "guarded": [
+        58,
+        2.3049999999999997
+      ],
+      "same": [
+        60,
+        2.3200000000000003
+      ]
+    },
+    "29303116": {
+      "guarded": [
+        58,
+        4.3
+      ],
+      "same": [
+        60,
+        4.3
+      ]
+    },
+    "29303117": {
+      "guarded": [
+        58,
+        4.32
+      ],
+      "same": [
+        60,
+        4.32
+      ]
+    },
+    "29303118": {
+      "guarded": [
+        58,
+        4.42
+      ],
+      "same": [
+        60,
+        4.42
+      ]
+    },
+    "29303119": {
+      "guarded": [
+        57,
+        4.46
+      ],
+      "same": [
+        59,
+        4.46
+      ]
+    },
+    "29303120": {
+      "guarded": [
+        58,
+        2.48
+      ],
+      "same": [
+        60,
+        2.49
+      ]
+    },
+    "29303121": {
+      "guarded": [
+        58,
+        2.5
+      ],
+      "same": [
+        60,
+        2.5
+      ]
+    },
+    "29303122": {
+      "guarded": [
+        55,
+        2.37
+      ],
+      "same": [
+        59,
+        2.38
+      ]
+    },
+    "29303123": {
+      "guarded": [
+        58,
+        2.09
+      ],
+      "same": [
+        60,
+        2.09
+      ]
+    },
+    "29303124": {
+      "guarded": [
+        58,
+        1.81
+      ],
+      "same": [
+        60,
+        1.81
+      ]
+    },
+    "29303125": {
+      "guarded": [
+        58,
+        1.8
+      ],
+      "same": [
+        60,
+        1.81
+      ]
+    },
+    "29303126": {
+      "guarded": [
+        58,
+        1.8
+      ],
+      "same": [
+        60,
+        1.8
+      ]
+    },
+    "29303127": {
+      "guarded": [
+        58,
+        1.58
+      ],
+      "same": [
+        60,
+        1.59
+      ]
+    },
+    "29303128": {
+      "guarded": [
+        58,
+        1.6
+      ],
+      "same": [
+        60,
+        1.6
+      ]
+    },
+    "29303129": {
+      "guarded": [
+        58,
+        1.1
+      ],
+      "same": [
+        60,
+        1.1
+      ]
+    },
+    "29303130": {
+      "guarded": [
+        58,
+        1.14
+      ],
+      "same": [
+        60,
+        1.15
+      ]
+    },
+    "29303131": {
+      "guarded": [
+        58,
+        1.2
+      ],
+      "same": [
+        60,
+        1.2
+      ]
+    },
+    "29303132": {
+      "guarded": [
+        58,
+        1.2
+      ],
+      "same": [
+        60,
+        1.205
+      ]
+    },
+    "29303133": {
+      "guarded": [
+        58,
+        1.17
+      ],
+      "same": [
+        60,
+        1.17
+      ]
+    },
+    "29303134": {
+      "guarded": [
+        58,
+        1.16
+      ],
+      "same": [
+        60,
+        1.16
+      ]
+    },
+    "29303136": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303137": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303138": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303139": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303140": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        5,
+        null
+      ]
+    },
+    "29303141": {
+      "guarded": [
+        41,
+        225.05
+      ],
+      "same": [
+        53,
+        212.38
+      ]
+    },
+    "29303142": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        19,
+        null
+      ]
+    },
+    "29303143": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29303144": {
+      "guarded": [
+        12,
+        null
+      ],
+      "same": [
+        18,
+        null
+      ]
+    },
+    "29303145": {
+      "guarded": [
+        12,
+        null
+      ],
+      "same": [
+        20,
+        null
+      ]
+    },
+    "29303146": {
+      "guarded": [
+        13,
+        null
+      ],
+      "same": [
+        23,
+        null
+      ]
+    },
+    "29303147": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        11,
+        null
+      ]
+    },
+    "29303148": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29303149": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303150": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29303151": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29303152": {
+      "guarded": [
+        8,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29303153": {
+      "guarded": [
+        8,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29303154": {
+      "guarded": [
+        8,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29303155": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29303156": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29303157": {
+      "guarded": [
+        3,
+        null
+      ],
+      "same": [
+        5,
+        null
+      ]
+    },
+    "29303158": {
+      "guarded": [
+        11,
+        null
+      ],
+      "same": [
+        12,
+        null
+      ]
+    },
+    "29303159": {
+      "guarded": [
+        58,
+        2.17
+      ],
+      "same": [
+        60,
+        2.165
+      ]
+    },
+    "29303160": {
+      "guarded": [
+        9,
+        null
+      ],
+      "same": [
+        10,
+        null
+      ]
+    },
+    "29303161": {
+      "guarded": [
+        7,
+        null
+      ],
+      "same": [
+        7,
+        null
+      ]
+    },
+    "29303162": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        6,
+        null
+      ]
+    },
+    "29303163": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        6,
+        null
+      ]
+    },
+    "29303164": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        6,
+        null
+      ]
+    },
+    "29303165": {
+      "guarded": [
+        22,
+        null
+      ],
+      "same": [
+        23,
+        null
+      ]
+    },
+    "29303166": {
+      "guarded": [
+        58,
+        2.385
+      ],
+      "same": [
+        60,
+        2.415
+      ]
+    },
+    "29303167": {
+      "guarded": [
+        58,
+        2.91
+      ],
+      "same": [
+        60,
+        2.915
+      ]
+    },
+    "29303168": {
+      "guarded": [
+        58,
+        3.02
+      ],
+      "same": [
+        60,
+        3.02
+      ]
+    },
+    "29303169": {
+      "guarded": [
+        58,
+        3.05
+      ],
+      "same": [
+        60,
+        3.06
+      ]
+    },
+    "29303170": {
+      "guarded": [
+        58,
+        3.245
+      ],
+      "same": [
+        60,
+        3.245
+      ]
+    },
+    "29303171": {
+      "guarded": [
+        58,
+        3.29
+      ],
+      "same": [
+        60,
+        3.29
+      ]
+    },
+    "29303172": {
+      "guarded": [
+        58,
+        3.51
+      ],
+      "same": [
+        60,
+        3.51
+      ]
+    },
+    "29303173": {
+      "guarded": [
+        58,
+        2.57
+      ],
+      "same": [
+        60,
+        2.575
+      ]
+    },
+    "29303174": {
+      "guarded": [
+        58,
+        2.62
+      ],
+      "same": [
+        60,
+        2.63
+      ]
+    },
+    "29303175": {
+      "guarded": [
+        58,
+        2.82
+      ],
+      "same": [
+        60,
+        2.82
+      ]
+    },
+    "29303176": {
+      "guarded": [
+        58,
+        1.47
+      ],
+      "same": [
+        60,
+        1.47
+      ]
+    },
+    "29303177": {
+      "guarded": [
+        58,
+        1.495
+      ],
+      "same": [
+        60,
+        1.495
+      ]
+    },
+    "29303178": {
+      "guarded": [
+        58,
+        1.8050000000000002
+      ],
+      "same": [
+        60,
+        1.81
+      ]
+    },
+    "29303179": {
+      "guarded": [
+        58,
+        1.795
+      ],
+      "same": [
+        60,
+        1.795
+      ]
+    },
+    "29303180": {
+      "guarded": [
+        58,
+        1.565
+      ],
+      "same": [
+        60,
+        1.57
+      ]
+    },
+    "29303181": {
+      "guarded": [
+        58,
+        1.505
+      ],
+      "same": [
+        60,
+        1.51
+      ]
+    },
+    "29303182": {
+      "guarded": [
+        58,
+        1.48
+      ],
+      "same": [
+        60,
+        1.48
+      ]
+    },
+    "29303183": {
+      "guarded": [
+        58,
+        0.885
+      ],
+      "same": [
+        60,
+        1.16
+      ]
+    },
+    "29303184": {
+      "guarded": [
+        58,
+        1.63
+      ],
+      "same": [
+        60,
+        1.63
+      ]
+    },
+    "29303185": {
+      "guarded": [
+        8,
+        null
+      ],
+      "same": [
+        10,
+        null
+      ]
+    },
+    "29303186": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303187": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303188": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303189": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303190": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29303191": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        12,
+        null
+      ]
+    },
+    "29303192": {
+      "guarded": [
+        9,
+        null
+      ],
+      "same": [
+        15,
+        null
+      ]
+    },
+    "29303193": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        12,
+        null
+      ]
+    },
+    "29303194": {
+      "guarded": [
+        13,
+        null
+      ],
+      "same": [
+        19,
+        null
+      ]
+    },
+    "29303195": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29303196": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        12,
+        null
+      ]
+    },
+    "29303197": {
+      "guarded": [
+        3,
+        null
+      ],
+      "same": [
+        7,
+        null
+      ]
+    },
+    "29303198": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        16,
+        null
+      ]
+    },
+    "29303199": {
+      "guarded": [
+        10,
+        null
+      ],
+      "same": [
+        16,
+        null
+      ]
+    },
+    "29303200": {
+      "guarded": [
+        15,
+        null
+      ],
+      "same": [
+        23,
+        null
+      ]
+    },
+    "29303201": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        14,
+        null
+      ]
+    },
+    "29303202": {
+      "guarded": [
+        9,
+        null
+      ],
+      "same": [
+        17,
+        null
+      ]
+    },
+    "29303203": {
+      "guarded": [
+        12,
+        null
+      ],
+      "same": [
+        20,
+        null
+      ]
+    },
+    "29303204": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        14,
+        null
+      ]
+    },
+    "29303205": {
+      "guarded": [
+        8,
+        null
+      ],
+      "same": [
+        16,
+        null
+      ]
+    },
+    "29303206": {
+      "guarded": [
+        18,
+        null
+      ],
+      "same": [
+        26,
+        null
+      ]
+    },
+    "29303207": {
+      "guarded": [
+        5,
+        null
+      ],
+      "same": [
+        15,
+        null
+      ]
+    },
+    "29303208": {
+      "guarded": [
+        5,
+        null
+      ],
+      "same": [
+        11,
+        null
+      ]
+    },
+    "29303209": {
+      "guarded": [
+        18,
+        null
+      ],
+      "same": [
+        28,
+        null
+      ]
+    },
+    "29303210": {
+      "guarded": [
+        10,
+        null
+      ],
+      "same": [
+        33,
+        290.46
+      ]
+    },
+    "29303211": {
+      "guarded": [
+        46,
+        278.59000000000003
+      ],
+      "same": [
+        55,
+        279.4
+      ]
+    },
+    "29303212": {
+      "guarded": [
+        47,
+        646.52
+      ],
+      "same": [
+        49,
+        646.42
+      ]
+    },
+    "29303213": {
+      "guarded": [
+        26,
+        null
+      ],
+      "same": [
+        44,
+        590.405
+      ]
+    },
+    "29303214": {
+      "guarded": [
+        38,
+        626.485
+      ],
+      "same": [
+        51,
+        627.52
+      ]
+    },
+    "29303215": {
+      "guarded": [
+        58,
+        618.71
+      ],
+      "same": [
+        60,
+        618.8199999999999
+      ]
+    },
+    "29303216": {
+      "guarded": [
+        58,
+        611.075
+      ],
+      "same": [
+        60,
+        611.13
+      ]
+    },
+    "29303217": {
+      "guarded": [
+        58,
+        601.1800000000001
+      ],
+      "same": [
+        60,
+        601.255
+      ]
+    },
+    "29303218": {
+      "guarded": [
+        58,
+        595.375
+      ],
+      "same": [
+        60,
+        595.4300000000001
+      ]
+    },
+    "29303219": {
+      "guarded": [
+        58,
+        592.765
+      ],
+      "same": [
+        60,
+        592.81
+      ]
+    },
+    "29303221": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303222": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303223": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303224": {
+      "guarded": [
+        3,
+        null
+      ],
+      "same": [
+        3,
+        null
+      ]
+    },
+    "29303225": {
+      "guarded": [
+        5,
+        null
+      ],
+      "same": [
+        6,
+        null
+      ]
+    },
+    "29303226": {
+      "guarded": [
+        23,
+        null
+      ],
+      "same": [
+        24,
+        null
+      ]
+    },
+    "29303227": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29303228": {
+      "guarded": [
+        5,
+        null
+      ],
+      "same": [
+        6,
+        null
+      ]
+    },
+    "29303229": {
+      "guarded": [
+        2,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29303230": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303231": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        6,
+        null
+      ]
+    },
+    "29303232": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        6,
+        null
+      ]
+    },
+    "29303233": {
+      "guarded": [
+        57,
+        10.87
+      ],
+      "same": [
+        58,
+        10.885000000000002
+      ]
+    },
+    "29303234": {
+      "guarded": [
+        58,
+        10.89
+      ],
+      "same": [
+        60,
+        10.9
+      ]
+    },
+    "29303235": {
+      "guarded": [
+        58,
+        5.615
+      ],
+      "same": [
+        60,
+        5.654999999999999
+      ]
+    },
+    "29303236": {
+      "guarded": [
+        58,
+        6.3149999999999995
+      ],
+      "same": [
+        60,
+        6.33
+      ]
+    },
+    "29303237": {
+      "guarded": [
+        58,
+        8.004999999999999
+      ],
+      "same": [
+        60,
+        8.015
+      ]
+    },
+    "29303238": {
+      "guarded": [
+        58,
+        10.875
+      ],
+      "same": [
+        60,
+        10.9
+      ]
+    },
+    "29303239": {
+      "guarded": [
+        58,
+        14.045
+      ],
+      "same": [
+        60,
+        13.995000000000001
+      ]
+    },
+    "29303240": {
+      "guarded": [
+        58,
+        15.85
+      ],
+      "same": [
+        60,
+        15.865
+      ]
+    },
+    "29303241": {
+      "guarded": [
+        58,
+        19.490000000000002
+      ],
+      "same": [
+        60,
+        19.509999999999998
+      ]
+    },
+    "29303242": {
+      "guarded": [
+        58,
+        21.48
+      ],
+      "same": [
+        60,
+        21.49
+      ]
+    },
+    "29303243": {
+      "guarded": [
+        58,
+        23.205
+      ],
+      "same": [
+        60,
+        23.21
+      ]
+    },
+    "29303244": {
+      "guarded": [
+        58,
+        26.28
+      ],
+      "same": [
+        60,
+        26.284999999999997
+      ]
+    },
+    "29303245": {
+      "guarded": [
+        58,
+        28.064999999999998
+      ],
+      "same": [
+        60,
+        28.07
+      ]
+    },
+    "29303246": {
+      "guarded": [
+        58,
+        22.495
+      ],
+      "same": [
+        60,
+        22.57
+      ]
+    },
+    "29303247": {
+      "guarded": [
+        58,
+        23.875
+      ],
+      "same": [
+        60,
+        23.895
+      ]
+    },
+    "29303248": {
+      "guarded": [
+        58,
+        25.105
+      ],
+      "same": [
+        60,
+        25.134999999999998
+      ]
+    },
+    "29303249": {
+      "guarded": [
+        58,
+        22.425
+      ],
+      "same": [
+        60,
+        22.45
+      ]
+    },
+    "29303250": {
+      "guarded": [
+        58,
+        17.244999999999997
+      ],
+      "same": [
+        60,
+        17.25
+      ]
+    },
+    "29303290": {
+      "guarded": [
+        41,
+        459.1
+      ],
+      "same": [
+        45,
+        477.51
+      ]
+    },
+    "29303291": {
+      "guarded": [
+        15,
+        null
+      ],
+      "same": [
+        17,
+        null
+      ]
+    },
+    "29303292": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303293": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303294": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303295": {
+      "guarded": [
+        33,
+        86.01
+      ],
+      "same": [
+        37,
+        91.72
+      ]
+    },
+    "29303296": {
+      "guarded": [
+        24,
+        null
+      ],
+      "same": [
+        28,
+        null
+      ]
+    },
+    "29303297": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303298": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303299": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29303300": {
+      "guarded": [
+        9,
+        null
+      ],
+      "same": [
+        14,
+        null
+      ]
+    },
+    "29303301": {
+      "guarded": [
+        58,
+        11.82
+      ],
+      "same": [
+        60,
+        11.795
+      ]
+    },
+    "29303302": {
+      "guarded": [
+        58,
+        9.205
+      ],
+      "same": [
+        60,
+        9.25
+      ]
+    },
+    "29303303": {
+      "guarded": [
+        58,
+        10.16
+      ],
+      "same": [
+        60,
+        10.215
+      ]
+    },
+    "29303304": {
+      "guarded": [
+        58,
+        13.105
+      ],
+      "same": [
+        60,
+        13.175
+      ]
+    },
+    "29303305": {
+      "guarded": [
+        58,
+        15.715
+      ],
+      "same": [
+        60,
+        15.775
+      ]
+    },
+    "29303306": {
+      "guarded": [
+        58,
+        18.035
+      ],
+      "same": [
+        60,
+        18.085
+      ]
+    },
+    "29303307": {
+      "guarded": [
+        58,
+        20.055
+      ],
+      "same": [
+        60,
+        20.105
+      ]
+    },
+    "29303308": {
+      "guarded": [
+        58,
+        22.34
+      ],
+      "same": [
+        60,
+        22.384999999999998
+      ]
+    },
+    "29303309": {
+      "guarded": [
+        58,
+        24.265
+      ],
+      "same": [
+        60,
+        24.305
+      ]
+    },
+    "29303310": {
+      "guarded": [
+        58,
+        26.08
+      ],
+      "same": [
+        60,
+        26.115000000000002
+      ]
+    },
+    "29303311": {
+      "guarded": [
+        58,
+        27.59
+      ],
+      "same": [
+        60,
+        27.625
+      ]
+    },
+    "29303312": {
+      "guarded": [
+        58,
+        29.33
+      ],
+      "same": [
+        60,
+        29.355
+      ]
+    },
+    "29303313": {
+      "guarded": [
+        58,
+        30.655
+      ],
+      "same": [
+        60,
+        30.67
+      ]
+    },
+    "29303314": {
+      "guarded": [
+        58,
+        29.665
+      ],
+      "same": [
+        60,
+        29.715
+      ]
+    },
+    "29303315": {
+      "guarded": [
+        13,
+        null
+      ],
+      "same": [
+        17,
+        null
+      ]
+    },
+    "29303316": {
+      "guarded": [
+        58,
+        34.52
+      ],
+      "same": [
+        60,
+        34.58
+      ]
+    },
+    "29303317": {
+      "guarded": [
+        58,
+        16.055
+      ],
+      "same": [
+        60,
+        16.134999999999998
+      ]
+    },
+    "29303318": {
+      "guarded": [
+        58,
+        8.79
+      ],
+      "same": [
+        60,
+        8.835
+      ]
+    },
+    "29303319": {
+      "guarded": [
+        55,
+        5.98
+      ],
+      "same": [
+        59,
+        6.29
+      ]
+    },
+    "29303321": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303322": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303323": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303324": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303325": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303326": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303327": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303328": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303329": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303330": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303331": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303332": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29303333": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303334": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303336": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303337": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303338": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303339": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303340": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303341": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303342": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303343": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303344": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303345": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303346": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303347": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303348": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303349": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303350": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303351": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303352": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303353": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303354": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303355": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303356": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303357": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303358": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303359": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303360": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303361": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303362": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303363": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303364": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303365": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303366": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303367": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303368": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303369": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303370": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303371": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303372": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303373": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303374": {
+      "guarded": [
+        48,
+        223.115
+      ],
+      "same": [
+        49,
+        222.48
+      ]
+    },
+    "29303375": {
+      "guarded": [
+        58,
+        221.145
+      ],
+      "same": [
+        60,
+        221.64
+      ]
+    },
+    "29303376": {
+      "guarded": [
+        58,
+        251.10500000000002
+      ],
+      "same": [
+        60,
+        251.11
+      ]
+    },
+    "29303377": {
+      "guarded": [
+        58,
+        247.785
+      ],
+      "same": [
+        60,
+        247.77499999999998
+      ]
+    },
+    "29303378": {
+      "guarded": [
+        58,
+        235.595
+      ],
+      "same": [
+        60,
+        235.60000000000002
+      ]
+    },
+    "29303379": {
+      "guarded": [
+        58,
+        237.43
+      ],
+      "same": [
+        60,
+        237.945
+      ]
+    },
+    "29303380": {
+      "guarded": [
+        53,
+        52.05
+      ],
+      "same": [
+        57,
+        52.07
+      ]
+    },
+    "29303381": {
+      "guarded": [
+        58,
+        64.77
+      ],
+      "same": [
+        60,
+        64.77
+      ]
+    },
+    "29303382": {
+      "guarded": [
+        58,
+        34.745000000000005
+      ],
+      "same": [
+        60,
+        34.760000000000005
+      ]
+    },
+    "29303383": {
+      "guarded": [
+        58,
+        29.74
+      ],
+      "same": [
+        60,
+        29.75
+      ]
+    },
+    "29303384": {
+      "guarded": [
+        58,
+        28.775
+      ],
+      "same": [
+        60,
+        28.814999999999998
+      ]
+    },
+    "29303385": {
+      "guarded": [
+        58,
+        18.165
+      ],
+      "same": [
+        60,
+        18.195
+      ]
+    },
+    "29303386": {
+      "guarded": [
+        58,
+        19.155
+      ],
+      "same": [
+        60,
+        19.185000000000002
+      ]
+    },
+    "29303387": {
+      "guarded": [
+        58,
+        20.509999999999998
+      ],
+      "same": [
+        60,
+        20.545
+      ]
+    },
+    "29303388": {
+      "guarded": [
+        58,
+        21.775
+      ],
+      "same": [
+        60,
+        21.795
+      ]
+    },
+    "29303389": {
+      "guarded": [
+        58,
+        23.005000000000003
+      ],
+      "same": [
+        60,
+        23.045
+      ]
+    },
+    "29303390": {
+      "guarded": [
+        58,
+        14.795
+      ],
+      "same": [
+        60,
+        15.18
+      ]
+    },
+    "29303391": {
+      "guarded": [
+        58,
+        98.33000000000001
+      ],
+      "same": [
+        60,
+        99.32499999999999
+      ]
+    },
+    "29303392": {
+      "guarded": [
+        58,
+        167.06
+      ],
+      "same": [
+        60,
+        167.15499999999997
+      ]
+    },
+    "29303393": {
+      "guarded": [
+        58,
+        239.7
+      ],
+      "same": [
+        60,
+        239.98000000000002
+      ]
+    },
+    "29303394": {
+      "guarded": [
+        58,
+        247.725
+      ],
+      "same": [
+        60,
+        247.82999999999998
+      ]
+    },
+    "29303395": {
+      "guarded": [
+        58,
+        240.11
+      ],
+      "same": [
+        60,
+        240.285
+      ]
+    },
+    "29303396": {
+      "guarded": [
+        58,
+        245.945
+      ],
+      "same": [
+        60,
+        246.155
+      ]
+    },
+    "29303397": {
+      "guarded": [
+        58,
+        254.405
+      ],
+      "same": [
+        60,
+        254.415
+      ]
+    },
+    "29303398": {
+      "guarded": [
+        58,
+        274.49
+      ],
+      "same": [
+        60,
+        274.66499999999996
+      ]
+    },
+    "29303399": {
+      "guarded": [
+        58,
+        287.265
+      ],
+      "same": [
+        60,
+        287.365
+      ]
+    },
+    "29303400": {
+      "guarded": [
+        58,
+        294.685
+      ],
+      "same": [
+        60,
+        294.83500000000004
+      ]
+    },
+    "29303401": {
+      "guarded": [
+        58,
+        40.989999999999995
+      ],
+      "same": [
+        60,
+        40.995
+      ]
+    },
+    "29303402": {
+      "guarded": [
+        58,
+        40.21
+      ],
+      "same": [
+        60,
+        40.22
+      ]
+    },
+    "29303403": {
+      "guarded": [
+        58,
+        40.18
+      ],
+      "same": [
+        60,
+        40.2
+      ]
+    },
+    "29303404": {
+      "guarded": [
+        58,
+        40.17
+      ],
+      "same": [
+        60,
+        40.18
+      ]
+    },
+    "29303405": {
+      "guarded": [
+        58,
+        39.96
+      ],
+      "same": [
+        60,
+        39.974999999999994
+      ]
+    },
+    "29303406": {
+      "guarded": [
+        58,
+        39.45
+      ],
+      "same": [
+        60,
+        39.47
+      ]
+    },
+    "29303407": {
+      "guarded": [
+        58,
+        39.76
+      ],
+      "same": [
+        60,
+        39.77
+      ]
+    },
+    "29303408": {
+      "guarded": [
+        58,
+        40.315
+      ],
+      "same": [
+        60,
+        40.335
+      ]
+    },
+    "29303409": {
+      "guarded": [
+        58,
+        40.97
+      ],
+      "same": [
+        60,
+        40.995
+      ]
+    },
+    "29303410": {
+      "guarded": [
+        58,
+        41.875
+      ],
+      "same": [
+        60,
+        41.9
+      ]
+    },
+    "29303411": {
+      "guarded": [
+        58,
+        42.394999999999996
+      ],
+      "same": [
+        60,
+        42.4
+      ]
+    },
+    "29303412": {
+      "guarded": [
+        58,
+        42.62
+      ],
+      "same": [
+        60,
+        42.625
+      ]
+    },
+    "29303413": {
+      "guarded": [
+        58,
+        42.775000000000006
+      ],
+      "same": [
+        60,
+        42.79
+      ]
+    },
+    "29303414": {
+      "guarded": [
+        58,
+        42.82
+      ],
+      "same": [
+        60,
+        42.82
+      ]
+    },
+    "29303415": {
+      "guarded": [
+        6,
+        null
+      ],
+      "same": [
+        7,
+        null
+      ]
+    },
+    "29303416": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303417": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303418": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303419": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303420": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        4,
+        null
+      ]
+    },
+    "29303421": {
+      "guarded": [
+        25,
+        null
+      ],
+      "same": [
+        29,
+        null
+      ]
+    },
+    "29303422": {
+      "guarded": [
+        31,
+        106.04
+      ],
+      "same": [
+        50,
+        107.58500000000001
+      ]
+    },
+    "29303423": {
+      "guarded": [
+        20,
+        null
+      ],
+      "same": [
+        36,
+        103.545
+      ]
+    },
+    "29303424": {
+      "guarded": [
+        25,
+        null
+      ],
+      "same": [
+        39,
+        100.06
+      ]
+    },
+    "29303425": {
+      "guarded": [
+        18,
+        null
+      ],
+      "same": [
+        34,
+        98.265
+      ]
+    },
+    "29303426": {
+      "guarded": [
+        40,
+        96.03
+      ],
+      "same": [
+        53,
+        95.89
+      ]
+    },
+    "29303427": {
+      "guarded": [
+        58,
+        91.955
+      ],
+      "same": [
+        60,
+        92.0
+      ]
+    },
+    "29303428": {
+      "guarded": [
+        58,
+        88.125
+      ],
+      "same": [
+        60,
+        88.15
+      ]
+    },
+    "29303429": {
+      "guarded": [
+        58,
+        85.015
+      ],
+      "same": [
+        60,
+        85.035
+      ]
+    },
+    "29303430": {
+      "guarded": [
+        58,
+        82.435
+      ],
+      "same": [
+        60,
+        82.455
+      ]
+    },
+    "29303431": {
+      "guarded": [
+        58,
+        80.245
+      ],
+      "same": [
+        60,
+        80.265
+      ]
+    },
+    "29303432": {
+      "guarded": [
+        58,
+        78.44999999999999
+      ],
+      "same": [
+        60,
+        78.47
+      ]
+    },
+    "29303433": {
+      "guarded": [
+        58,
+        76.935
+      ],
+      "same": [
+        60,
+        76.955
+      ]
+    },
+    "29303434": {
+      "guarded": [
+        58,
+        75.68
+      ],
+      "same": [
+        60,
+        75.695
+      ]
+    },
+    "29303435": {
+      "guarded": [
+        58,
+        74.62
+      ],
+      "same": [
+        60,
+        74.625
+      ]
+    },
+    "29303436": {
+      "guarded": [
+        58,
+        73.74000000000001
+      ],
+      "same": [
+        60,
+        73.745
+      ]
+    },
+    "29303437": {
+      "guarded": [
+        58,
+        73.025
+      ],
+      "same": [
+        60,
+        73.03
+      ]
+    },
+    "29303438": {
+      "guarded": [
+        58,
+        72.475
+      ],
+      "same": [
+        60,
+        72.475
+      ]
+    },
+    "29303439": {
+      "guarded": [
+        58,
+        72.02
+      ],
+      "same": [
+        60,
+        72.025
+      ]
+    },
+    "29303440": {
+      "guarded": [
+        43,
+        90.96
+      ],
+      "same": [
+        45,
+        90.98
+      ]
+    },
+    "29303441": {
+      "guarded": [
+        58,
+        91.11
+      ],
+      "same": [
+        60,
+        91.13499999999999
+      ]
+    },
+    "29303442": {
+      "guarded": [
+        58,
+        91.19
+      ],
+      "same": [
+        60,
+        91.205
+      ]
+    },
+    "29303443": {
+      "guarded": [
+        58,
+        90.565
+      ],
+      "same": [
+        60,
+        90.57
+      ]
+    },
+    "29303444": {
+      "guarded": [
+        58,
+        88.36500000000001
+      ],
+      "same": [
+        60,
+        88.375
+      ]
+    },
+    "29303445": {
+      "guarded": [
+        58,
+        86.57
+      ],
+      "same": [
+        60,
+        86.58500000000001
+      ]
+    },
+    "29303446": {
+      "guarded": [
+        58,
+        85.275
+      ],
+      "same": [
+        60,
+        85.285
+      ]
+    },
+    "29303447": {
+      "guarded": [
+        58,
+        84.275
+      ],
+      "same": [
+        60,
+        84.285
+      ]
+    },
+    "29303448": {
+      "guarded": [
+        58,
+        84.09
+      ],
+      "same": [
+        60,
+        84.09
+      ]
+    },
+    "29303449": {
+      "guarded": [
+        58,
+        84.015
+      ],
+      "same": [
+        60,
+        84.015
+      ]
+    },
+    "29303450": {
+      "guarded": [
+        58,
+        84.35499999999999
+      ],
+      "same": [
+        60,
+        84.36500000000001
+      ]
+    },
+    "29303451": {
+      "guarded": [
+        58,
+        84.305
+      ],
+      "same": [
+        60,
+        84.315
+      ]
+    },
+    "29303452": {
+      "guarded": [
+        58,
+        85.0
+      ],
+      "same": [
+        60,
+        85.01
+      ]
+    },
+    "29303453": {
+      "guarded": [
+        58,
+        85.755
+      ],
+      "same": [
+        60,
+        85.75999999999999
+      ]
+    },
+    "29303454": {
+      "guarded": [
+        58,
+        87.405
+      ],
+      "same": [
+        60,
+        87.415
+      ]
+    },
+    "29303455": {
+      "guarded": [
+        35,
+        72.67
+      ],
+      "same": [
+        38,
+        72.68
+      ]
+    },
+    "29303456": {
+      "guarded": [
+        58,
+        123.05000000000001
+      ],
+      "same": [
+        60,
+        123.05000000000001
+      ]
+    },
+    "29303457": {
+      "guarded": [
+        58,
+        122.83500000000001
+      ],
+      "same": [
+        60,
+        122.85
+      ]
+    },
+    "29303458": {
+      "guarded": [
+        58,
+        124.3
+      ],
+      "same": [
+        60,
+        124.25999999999999
+      ]
+    },
+    "29303459": {
+      "guarded": [
+        58,
+        122.775
+      ],
+      "same": [
+        60,
+        122.775
+      ]
+    },
+    "29303460": {
+      "guarded": [
+        38,
+        126.59
+      ],
+      "same": [
+        42,
+        126.575
+      ]
+    },
+    "29303461": {
+      "guarded": [
+        58,
+        124.97
+      ],
+      "same": [
+        60,
+        124.975
+      ]
+    },
+    "29303462": {
+      "guarded": [
+        38,
+        119.715
+      ],
+      "same": [
+        42,
+        119.935
+      ]
+    },
+    "29303463": {
+      "guarded": [
+        58,
+        116.85
+      ],
+      "same": [
+        60,
+        116.88
+      ]
+    },
+    "29303464": {
+      "guarded": [
+        58,
+        114.495
+      ],
+      "same": [
+        60,
+        114.52
+      ]
+    },
+    "29303465": {
+      "guarded": [
+        58,
+        113.66499999999999
+      ],
+      "same": [
+        60,
+        113.68
+      ]
+    },
+    "29303466": {
+      "guarded": [
+        58,
+        110.725
+      ],
+      "same": [
+        60,
+        110.725
+      ]
+    },
+    "29303467": {
+      "guarded": [
+        58,
+        110.305
+      ],
+      "same": [
+        60,
+        110.315
+      ]
+    },
+    "29303468": {
+      "guarded": [
+        58,
+        104.5
+      ],
+      "same": [
+        60,
+        104.725
+      ]
+    },
+    "29303469": {
+      "guarded": [
+        58,
+        102.72999999999999
+      ],
+      "same": [
+        60,
+        102.775
+      ]
+    },
+    "29303470": {
+      "guarded": [
+        58,
+        103.435
+      ],
+      "same": [
+        60,
+        103.425
+      ]
+    },
+    "29303471": {
+      "guarded": [
+        58,
+        102.87
+      ],
+      "same": [
+        60,
+        102.885
+      ]
+    },
+    "29303472": {
+      "guarded": [
+        58,
+        103.52000000000001
+      ],
+      "same": [
+        60,
+        103.525
+      ]
+    },
+    "29303473": {
+      "guarded": [
+        58,
+        103.36
+      ],
+      "same": [
+        60,
+        103.38
+      ]
+    },
+    "29303474": {
+      "guarded": [
+        58,
+        99.72
+      ],
+      "same": [
+        60,
+        99.755
+      ]
+    },
+    "29303475": {
+      "guarded": [
+        38,
+        91.595
+      ],
+      "same": [
+        42,
+        91.9
+      ]
+    },
+    "29303476": {
+      "guarded": [
+        58,
+        109.485
+      ],
+      "same": [
+        60,
+        109.495
+      ]
+    },
+    "29303477": {
+      "guarded": [
+        58,
+        118.94999999999999
+      ],
+      "same": [
+        60,
+        118.97
+      ]
+    },
+    "29303478": {
+      "guarded": [
+        58,
+        242.27999999999997
+      ],
+      "same": [
+        60,
+        242.27999999999997
+      ]
+    },
+    "29303479": {
+      "guarded": [
+        58,
+        315.355
+      ],
+      "same": [
+        60,
+        315.36
+      ]
+    },
+    "29303481": {
+      "guarded": [
+        58,
+        170.74
+      ],
+      "same": [
+        60,
+        171.27
+      ]
+    },
+    "29303482": {
+      "guarded": [
+        58,
+        137.38
+      ],
+      "same": [
+        60,
+        137.655
+      ]
+    },
+    "29303483": {
+      "guarded": [
+        58,
+        111.09
+      ],
+      "same": [
+        60,
+        111.545
+      ]
+    },
+    "29303484": {
+      "guarded": [
+        58,
+        87.145
+      ],
+      "same": [
+        60,
+        87.32
+      ]
+    },
+    "29303485": {
+      "guarded": [
+        58,
+        69.63
+      ],
+      "same": [
+        60,
+        69.83
+      ]
+    },
+    "29303486": {
+      "guarded": [
+        58,
+        64.9
+      ],
+      "same": [
+        60,
+        64.94
+      ]
+    },
+    "29303487": {
+      "guarded": [
+        58,
+        64.535
+      ],
+      "same": [
+        60,
+        64.52000000000001
+      ]
+    },
+    "29303488": {
+      "guarded": [
+        58,
+        62.209999999999994
+      ],
+      "same": [
+        60,
+        62.205
+      ]
+    },
+    "29303489": {
+      "guarded": [
+        58,
+        61.19
+      ],
+      "same": [
+        60,
+        61.195
+      ]
+    },
+    "29303490": {
+      "guarded": [
+        10,
+        null
+      ],
+      "same": [
+        11,
+        null
+      ]
+    },
+    "29303491": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303492": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303493": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303494": {
+      "guarded": [
+        0,
+        null
+      ],
+      "same": [
+        0,
+        null
+      ]
+    },
+    "29303495": {
+      "guarded": [
+        1,
+        null
+      ],
+      "same": [
+        2,
+        null
+      ]
+    },
+    "29303496": {
+      "guarded": [
+        24,
+        null
+      ],
+      "same": [
+        34,
+        303.6
+      ]
+    },
+    "29303497": {
+      "guarded": [
+        49,
+        372.79
+      ],
+      "same": [
+        55,
+        369.31
+      ]
+    },
+    "29303498": {
+      "guarded": [
+        58,
+        335.525
+      ],
+      "same": [
+        60,
+        335.53
+      ]
+    },
+    "29303499": {
+      "guarded": [
+        58,
+        352.65999999999997
+      ],
+      "same": [
+        60,
+        352.4
+      ]
+    },
+    "29303500": {
+      "guarded": [
+        58,
+        336.95500000000004
+      ],
+      "same": [
+        60,
+        336.96500000000003
+      ]
+    },
+    "29303501": {
+      "guarded": [
+        58,
+        332.625
+      ],
+      "same": [
+        60,
+        332.53
+      ]
+    },
+    "29303502": {
+      "guarded": [
+        34,
+        314.065
+      ],
+      "same": [
+        45,
+        318.78
+      ]
+    },
+    "29303503": {
+      "guarded": [
+        4,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29303504": {
+      "guarded": [
+        3,
+        null
+      ],
+      "same": [
+        8,
+        null
+      ]
+    },
+    "29303505": {
+      "guarded": [
+        10,
+        null
+      ],
+      "same": [
+        15,
+        null
+      ]
+    },
+    "29303506": {
+      "guarded": [
+        24,
+        null
+      ],
+      "same": [
+        41,
+        241.38
+      ]
+    },
+    "29303507": {
+      "guarded": [
+        15,
+        null
+      ],
+      "same": [
+        31,
+        232.87
+      ]
+    },
+    "29303508": {
+      "guarded": [
+        29,
+        null
+      ],
+      "same": [
+        35,
+        226.71
+      ]
+    },
+    "29303509": {
+      "guarded": [
+        25,
+        null
+      ],
+      "same": [
+        35,
+        187.35
+      ]
+    },
+    "29303510": {
+      "guarded": [
+        35,
+        183.76
+      ],
+      "same": [
+        43,
+        183.79
+      ]
+    }
+  }
+}
