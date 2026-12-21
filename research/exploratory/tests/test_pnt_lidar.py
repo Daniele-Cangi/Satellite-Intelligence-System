@@ -123,3 +123,19 @@ def test_prefix_is_separate_from_frozen_rejection():
     assert extra['nominal']['A'] == frozen['nominal']['A']
     assert extra['nominal']['cuts'] == frozen['nominal']['cuts']
     assert extra['nominal']['B']['groups']['control']['paired'] == 133
+
+
+def test_isolated_velocity_spikes_and_corroboration():
+    from research.exploratory.pnt_lidar_sensitivity import peak_change, sensitivity
+
+    p = linear_path()
+    p[23][1] -= 400
+    assert study.quality(p) == 'strict'
+    assert peak_change(p) > 1.5
+    result = sensitivity()
+    assert result['A']['flagged'] == 38
+    assert result['B']['flagged'] == 50
+    assert result['A']['changed'] == [['2012-03-17', 305]]
+    assert result['B']['changed'] == [['2012-12-01', 266]]
+    assert result['A']['corroborated']['groups']['control']['paired'] == 107
+    assert result['B']['corroborated']['groups']['control']['paired'] == 111

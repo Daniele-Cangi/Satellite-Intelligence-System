@@ -134,6 +134,30 @@ a gain at equal false alarms. There were only 16 training controls at
 1 s stress, so no fixed threshold there. Consistency is a proxy for
 normal movement, not an independently certified absence of anomalies.
 
+## Post hoc trajectory checks
+
+Visual inspection of the first scored single discrepancy (17 March,
+window 305, zero-based) showed a brief reversal. The frozen 90th
+percentile screen can miss isolated jumps. Two additional checks
+apply separately to the nominal result. Reproduce both offline with
+`python -m research.exploratory.pnt_lidar_sensitivity`.
+
+* Flag a peak change of local velocity over 1.5 m/s between adjacent
+  links anywhere on a strict path. This exploratory cutoff flags
+  38/537 in A and 50/601 in B, including one scored single discrepancy
+  per group. It cannot distinguish true acceleration from fit failure.
+  Excluding those paths leaves 100 and 101 scored controls and gives
+  0 vs 1 of 2 and 7 vs 2 of 12 at a newly matched 1% budget.
+* Require the same classification using the older odometry and
+  wheel/gyro envelope at each GPS endpoint time. Two of 16 scored
+  single discrepancies become ambiguous on NovAtel (17 March, window
+  305 and 1 December, window 266). The intersection retains 107 and
+  111 scored controls, with 0 vs 1 of 2 and 6 vs 2 of 12. These labels
+  still share the GPS measurements and the host clock.
+
+Neither check changes the primary result. They expose sensitivity
+to the reference and the influence of a few high-scoring controls.
+
 ## Corrupted tail and next evidence
 
 The final 30 m member has 360,168,520 bytes, leaving 600 bytes beyond
