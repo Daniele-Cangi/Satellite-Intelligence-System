@@ -142,11 +142,13 @@ def cohort(records, old, files, grids, cuts):
                 **{k: block(rows, cuts.get(k, cuts['nominal'])) for k, rows in tests.items()})
 
 
-def replay():
+def replay(*, audit=False):
     records, old, files, grids = [json.loads(gzip.decompress(p.read_bytes()))
                                   for p in (RAW, planar.RAW, OUTPUT, REFERENCE)]
     if [v['day'] for v in records] != DAYS[:2]+DAYS[9:]:
         raise ValueError('unexpected 3D roster')
+    if audit:
+        return reference_audit(records[2:], old[9:], files[9:], grids[9:])
     prior = json.loads(planar.SUMMARY.read_bytes())
     cuts = {k: prior[k]['cuts'] for k in planar.SHIFTS}
     return {k: cohort(records[i:j], old[a:b], files[a:b], grids[a:b], cuts)
@@ -154,5 +156,39 @@ def replay():
                                   ('B', 11, 20, 18, 27)]}
 
 
+def reference_audit(records, old, files, grids):
+    """Post hoc cross-check after finding a consistent negative displacement difference."""
+    signed, triple, disputed = [], [], []
+    for rec, prev, file, ref in zip(records, old, files, grids, strict=True):
+        for i, path in enumerate(rec['paths']):
+            bounds = ref['bounds'][i][:2]
+            if quality(path) != 'accepted' or None in bounds:
+                continue
+            d = planar.distance(trajectory(path, (0., 0., 0.)), [0, 10000000], 0, [0])[0]
+            wheel = sum(bounds)/2
+            before = prev['paths'][i]
+            if planar.quality(before) == 'strict':
+                if wheel >= 5:
+                    laser = planar.distance(before, [0, 10000000], planar.BODY, [0])[0]
+                    triple.append([d-wheel, laser-wheel, d-laser])
+                continue
+            if d >= 5:
+                signed.append(d-wheel)
+            ends, _, (_, score) = prev['receivers'][i]
+            a, b = [file[k][i] for k in ('gps', 'gps_rtk')]
+            key = outcome(path, ends, [a[0], b[0]], [0])
+            if (key.endswith('_only') and score is not None) or abs(d-wheel) > 3:
+                disputed.append(dict(day=file['day'], index=i, velodyne=d, midpoint=wheel,
+                                     label=key, earlier=[planar.label(row, False) for row in (a, b)]))
+    return dict(added_moving=len(signed), shorter=sum(x < 0 for x in signed),
+                common_moving=len(triple), common_medians=np.median(triple, axis=0).tolist()
+                if triple else None, cross_checks=disputed)
+
+
 if __name__ == '__main__':
-    print(json.dumps(replay(), sort_keys=True, indent=2, allow_nan=False))
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--audit', action='store_true', help='Post hoc reference comparison')
+    args = parser.parse_args()
+    print(json.dumps(replay(audit=args.audit), sort_keys=True, indent=2, allow_nan=False))

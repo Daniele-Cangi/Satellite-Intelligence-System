@@ -11,6 +11,16 @@ storici conservano il loro significato originale.
 
 ## P2 e persistenza delle anomalie locali
 
+La [verifica con contatore indipendente, rubidio e LiDAR 3D](../research/exploratory/PNT_VELODYNE.md)
+separa tre esperimenti. Il confronto con UTC(OP) misura la deriva
+relativa di un orologio di laboratorio. In un secondo impianto i salti
+di circa 1 ms sono prevedibili aggiornando il periodo, con 89 riscontri
+su 89 nelle ore finali. La causa resta da accertare. In NCLT la copertura
+sale da 32 a 101 finestre sulle 216 esaminate. I nuovi spostamenti
+in movimento sono sistematicamente più brevi del riferimento su ruote
+e il gruppo B fallisce due criteri. Manca ancora una misura indipendente
+del tempo di acquisizione dei singoli fix in movimento.
+
 La [verifica con traiettorie LiDAR](../research/exploratory/PNT_LIDAR.md)
 riduce il 95° percentile dello scarto tra gli orari dei fix da 439 a
 81 ms e da 340 a 89 ms nei due gruppi. Perde 361 finestre su 4.563.
