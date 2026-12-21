@@ -278,6 +278,8 @@ research/exploratory/results/*
 !research/exploratory/results/pnt_persistence_v2.json
 !research/exploratory/results/pnt_onset_bins_v1.json.gz
 !research/exploratory/results/pnt_onset_v1.json
+!research/exploratory/results/pnt_local_timing_v1.json.gz
+!research/exploratory/results/pnt_local_summary_v1.json
 !research/exploratory/results/pnt_solar_transfer_v1.json
 !research/exploratory/results/pnt_alarm_strict_v1.json
 !research/exploratory/results/pnt_navigation_comparison_2024255_v1.json.gz
