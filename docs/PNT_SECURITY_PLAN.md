@@ -9,6 +9,29 @@ Il ciclo software mobile e completo in forma sperimentale; il beneficio fisico
 di sicurezza resta da dimostrare. Esperimenti conclusi, risultati e criteri
 storici conservano il loro significato originale.
 
+## P2 e falsi allarmi su un fenomeno naturale
+
+Lo [studio delle emissioni radio solari](../research/exploratory/PNT_SOLAR_RADIO.md)
+usa radiotelescopi esterni per definire gli intervalli ad alto flusso e di
+quiete. In cinque episodi, all'1% di falsi positivi attesi sui campioni
+di quiete abbinati, la sensibilita S1 passa dal 24,77% al 29,50%. La variante
+esplorativa a due bande passa dal 43,68% al 50,76% sui 656 campioni coperti
+su 1.200 richiesti. Sono confronti retrospettivi aggregati per sito ed epoca.
+Il risultato cambia con frequenza, visibilita del Sole e disponibilita.
+I soli altri siti raggiungono il 49,85% nella variante a due bande.
+Con una decisione per regione e per epoca, il controllo scelto in base
+all'altezza prevista del Sole raggiunge il 57,14% contro il 56,25% della
+mediana regionale. Il vantaggio dipende dunque anche dal confronto locale.
+Le soglie trasferite dal giorno precedente non garantiscono lo stesso tasso di falsi
+allarmi. L'etichetta esterna riguarda la sorgente solare. Impatto locale,
+spoofing, indipendenza temporale e conferma P3 restano da verificare.
+
+La [verifica con un secondo radiotelescopio e i dati di Hel](../research/exploratory/PNT_HEL_BACKGROUND.md)
+trova 33 intervalli su 80 sopra soglia anche altrove, 35 sotto soglia e 12
+senza confronto. A Hel due ricevitori nello stesso sito producono in media
+un punteggio che supera la soglia nel 4,92% dei campioni di quiete dopo
+una calibrazione all'1%. La stabilita del tasso di allarme resta da provare.
+
 ## P2 e distribuzione spaziale delle anomalie
 
 Il [confronto su SVN63 e JammerTest](../research/exploratory/PNT_SVN63.md)

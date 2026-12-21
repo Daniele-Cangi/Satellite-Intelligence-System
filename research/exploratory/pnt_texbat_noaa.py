@@ -97,6 +97,15 @@ def rinex2_c1(data, station):
 
 def rinex2_c1_text(content, station, *, midnight=DAY, allow_default_clock=False):
     """Return (GPS second of week, PRN) codes. TEXBAT requires explicit clock status."""
+    return rinex2_field_text(content, station, 'C1', midnight=midnight,
+                             allow_default_clock=allow_default_clock)
+
+
+def rinex2_field_text(content, station, field, *, midnight, allow_default_clock=False):
+    """Read one positive GPS observation, preserving receiver-native S1/S2 units."""
+    if field not in ('C1', 'S1', 'S2'):
+        raise ValueError('unsupported NOAA observation')
+    suffix = field.lower()
     if midnight.time() != datetime.min.time() or midnight < GPS_EPOCH:
         raise ValueError('expected GPST midnight')
     week = (midnight - GPS_EPOCH).days // 7
@@ -118,7 +127,9 @@ def rinex2_c1_text(content, station, *, midnight=DAY, allow_default_clock=False)
     if len(first) != 1 or first[0][48:51] != 'GPS':
         raise ValueError('NOAA time scale is not uniquely GPST')
     clock = header['RCV CLOCK OFFS APPL']
-    default_clock = not clock and allow_default_clock and float(version[0][:9]) == 2.11
+    revision = float(version[0][:9])
+    default_clock = (not clock and allow_default_clock and
+                     (revision == 2.11 or (revision == 2.10 and field in ('S1', 'S2'))))
     if not default_clock and (len(clock) != 1 or int(clock[0]) != 0):
         raise ValueError('NOAA receiver clock correction requires interpretation')
     types_header = header['# / TYPES OF OBSERV']
@@ -126,13 +137,13 @@ def rinex2_c1_text(content, station, *, midnight=DAY, allow_default_clock=False)
         raise ValueError('missing RINEX 2 observation types')
     ntypes = int(types_header[0][:6])
     types = [line[start:start + 6].strip() for line in types_header for start in range(6, 60, 6)]
-    if (ntypes != len([item for item in types if item]) or types.count('C1') != 1
+    if (ntypes != len([item for item in types if item]) or types.count(field) != 1
             or not all(types[:ntypes])):
-        raise ValueError('invalid RINEX 2 GPS C1 observation types')
-    c1_index = types.index('C1')
+        raise ValueError(f'invalid RINEX 2 GPS {field} observation types')
+    index = types.index(field)
     rows, counts = {}, Counter()
     if default_clock:
-        counts['rinex211_default_clock'] = 1
+        counts[f'rinex{round(revision * 100)}_default_clock'] = 1
     seen = set()
     for line in lines:
         if not line.strip():
@@ -180,19 +191,19 @@ def rinex2_c1_text(content, station, *, midnight=DAY, allow_default_clock=False)
                 counts['non_gps_rows'] += 1
                 continue
             counts['gps_rows'] += 1
-            cell = records[c1_index // 5][16 * (c1_index % 5):16 * (c1_index % 5) + 14].strip()
+            cell = records[index // 5][16 * (index % 5):16 * (index % 5) + 14].strip()
             if not cell:
-                counts['missing_c1'] += 1
+                counts['missing_' + suffix] += 1
                 continue
             value = float(cell)
             if not math.isfinite(value) or value <= 0:
-                counts['invalid_c1'] += 1
+                counts['invalid_' + suffix] += 1
                 continue
             key = seconds, int(satellite[1:])
             if key in rows:
                 raise ValueError('duplicate NOAA epoch/PRN')
             rows[key] = value
-    counts['selected_c1_rows'] = len(rows)
+    counts['selected_' + suffix + '_rows'] = len(rows)
     return rows, dict(sorted(counts.items()))
 
 
