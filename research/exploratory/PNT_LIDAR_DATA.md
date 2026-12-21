@@ -3,7 +3,8 @@
 Uses the [University of Michigan NCLT dataset](https://robots.engin.umich.edu/nclt/)
 by Nicholas Carlevaris-Bianco, Arash K. Ushani and Ryan M. Eustice.
 The original and adapted databases, including
-[laser paths](results/pnt_lidar_paths_v1.json.gz) and
+[laser paths](results/pnt_lidar_paths_v1.json.gz),
+[last-session prefix](results/pnt_lidar_prefix_v1.json.gz) and
 [results](results/pnt_lidar_summary_v1.json), are available under
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/).
 Individual database contents are available under
@@ -30,6 +31,7 @@ in a separate environment with NumPy 2.3.3 and Numba 0.63.1, run
 python -m research.exploratory.pnt_motion_archives ../nclt
 python -m research.exploratory.pnt_motion_archives ../nclt --hokuyo
 python -m research.exploratory.pnt_lidar_inputs ../nclt ../rebuilt.json.gz
+python -m research.exploratory.pnt_lidar_inputs ../nclt ../prefix.json.gz --prefix-only
 ```
 
 Use a fresh cache. Compare the day, URL and SHA-256 values with the
@@ -39,6 +41,11 @@ study. Each laser download has its own receipt. Changes to a provider
 archive or a floating-point implementation can change the reconstruction.
 The JIT accelerates raw rebuilds only. No raw scans or absolute positions
 are redistributed here.
+
+The final command rebuilds one supplemental record only. Replay that
+post hoc sensitivity with `python -m research.exploratory.pnt_lidar --prefix`.
+The original rejection remains the default. The prefix flag is restricted
+to the observed SHA-256 and exact member length of 2013-04-05.
 
 ## Measurement conventions
 

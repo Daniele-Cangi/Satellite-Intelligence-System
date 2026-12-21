@@ -43,7 +43,7 @@ def select(stream, size, targets):
     return selected.reshape(targets.shape)
 
 
-def scans(root, day, starts):
+def scans(root, day, starts, *, prefix=False):
     receipt = json.loads((root / (day+'.hokuyo.json')).read_bytes())
     path = root / (day+'_hokuyo.tar.gz')
     with path.open('rb') as raw:
@@ -56,16 +56,24 @@ def scans(root, day, starts):
                 continue
             if found is not None or not member.isfile():
                 raise ValueError('ambiguous laser member')
-            found = select(archive.extractfile(member), member.size,
+            size = member.size
+            if prefix:
+                # Post hoc sensitivity only, ending before the first >1 s jump.
+                if (day != '2013-04-05' or size != 360_168_520 or receipt['sha256'] !=
+                        '1d6bf842718ec062c15ea863e71bc26f9a670a4e0a2cda12de4876bdff238102'):
+                    raise ValueError('unexpected prefix source')
+                size = 165_946 * SCAN.itemsize
+                receipt['discarded_bytes'] = member.size - size
+            found = select(archive.extractfile(member), size,
                            starts[:, None] * SECOND + OFFSETS)
-            receipt['scans'] = member.size // SCAN.itemsize
+            receipt['scans'] = size // SCAN.itemsize
     if found is None:
         raise ValueError('missing laser member')
     return receipt, found
 
 
-def paths(root, day, starts):
-    receipt, selected = scans(root, day, starts)
+def paths(root, day, starts, *, prefix=False):
+    receipt, selected = scans(root, day, starts, prefix=prefix)
     runs = []
     for start, scan in zip(starts, selected, strict=True):
         t = scan['t'].astype(np.int64) - start * SECOND
@@ -129,12 +137,12 @@ def turn_errors(path, gyro, origin):
     return np.rint(abs(turn[good, None] - angle[good]) * 1.e6).astype(int).tolist()
 
 
-def rebuild(root, file):
+def rebuild(root, file, *, prefix=False):
     day = file['day']
     starts = file['first'] + 15*np.arange(file['windows'])
     try:
-        record = paths(root, day, starts)
-        record['status'] = 'READ'
+        record = paths(root, day, starts, prefix=prefix)
+        record['status'] = 'PREFIX' if prefix else 'READ'
     except (ValueError, OSError, tarfile.TarError, EOFError) as exc:
         record = json.loads((root / (day+'.hokuyo.json')).read_bytes())
         record.update(first=file['first'], paths=[None]*len(starts),
@@ -154,11 +162,13 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('cache', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--prefix-only', action='store_true',
+                        help='Separate sensitivity using the last session up to the corrupt tail')
     args = parser.parse_args()
     files = json.loads(gzip.decompress(OUTPUT.read_bytes()))
     records = []
-    for file in files:
-        result = rebuild(args.cache, file)
+    for file in (files[-1:] if args.prefix_only else files):
+        result = rebuild(args.cache, file, prefix=args.prefix_only)
         print(file['day'], result['status'], result.get('reason', ''), flush=True)
         records.append(result)
     raw = json.dumps(records, sort_keys=True, allow_nan=False, separators=(',', ':')).encode()

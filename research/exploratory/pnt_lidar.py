@@ -1,5 +1,6 @@
 """Replay the laser-only NCLT movement comparison from reduced measurements."""
 
+import argparse
 from collections import Counter
 import gzip
 import json
@@ -161,9 +162,22 @@ def study(records, files, grids):
     return result
 
 
-def replay():
-    return study(*(json.loads(gzip.decompress(p.read_bytes())) for p in (RAW, OUTPUT, REFERENCE)))
+def replay(*, prefix=False):
+    records, files, grids = (json.loads(gzip.decompress(p.read_bytes()))
+                             for p in (RAW, OUTPUT, REFERENCE))
+    if prefix:
+        path = RAW.parent / 'pnt_lidar_prefix_v1.json.gz'
+        extra, = json.loads(gzip.decompress(path.read_bytes()))
+        if (extra['status'] != 'PREFIX' or records[-1]['status'] != 'REJECTED'
+                or extra['sha256'] != records[-1]['sha256']
+                or extra['receivers'] != records[-1]['receivers']):
+            raise ValueError('inconsistent prefix evidence')
+        records[-1] = extra
+    return study(records, files, grids)
 
 
 if __name__ == '__main__':
-    print(json.dumps(replay(), sort_keys=True, indent=2, allow_nan=False))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--prefix', action='store_true', help='Post hoc sensitivity only')
+    args = parser.parse_args()
+    print(json.dumps(replay(prefix=args.prefix), sort_keys=True, indent=2, allow_nan=False))

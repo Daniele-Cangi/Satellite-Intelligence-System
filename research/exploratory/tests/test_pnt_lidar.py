@@ -112,3 +112,14 @@ def test_replay_and_accounting():
         for label in ('control', 'garmin_only', 'novatel_only', 'both'):
             assert (result['old_common'][group]['groups'][label]['paired']
                     == result['new_common'][group]['groups'][label]['paired'])
+
+
+def test_prefix_is_separate_from_frozen_rejection():
+    frozen = json.loads(study.SUMMARY.read_bytes())
+    extra = study.replay(prefix=True)
+    last = study.DAYS[-1]
+    assert frozen['daily'][last]['counts']['gap'] == 278
+    assert extra['daily'][last]['counts']['strict'] == 67
+    assert extra['nominal']['A'] == frozen['nominal']['A']
+    assert extra['nominal']['cuts'] == frozen['nominal']['cuts']
+    assert extra['nominal']['B']['groups']['control']['paired'] == 133
