@@ -1,0 +1,229 @@
+"""Separate relative-time control using the LC-HERC2 external-clock experiment."""
+
+import argparse
+from datetime import date, timedelta
+import gzip
+from hashlib import sha256
+from http.client import HTTPException
+import json
+from pathlib import Path
+import struct
+import subprocess
+import tempfile
+from urllib.request import Request, urlopen
+import zlib
+
+import numpy as np
+
+
+URL = 'https://zenodo.org/records/19237676/files/LC-HERC2_low-cost_RINEX.zip'
+# Stored nested ZIP members from the two central directories. Absolute header
+# offsets, compressed RINEX sizes and CRC-32. No extraction to archive paths.
+MEMBERS = [
+    ('UPT10220.crx.gz', 33562287, 47564453, 964941238),
+    ('UPT10550.crx.gz', 1636672631, 49314794, 3718669342),
+    ('UPT10880.crx.gz', 3249901245, 47879835, 1217408942),
+    ('UPT20220.crx.gz', 3348161397, 51834667, 2508877847),
+    ('UPT20550.crx.gz', 5063351848, 52743897, 1897035839),
+    ('UPT20880.crx.gz', 6757742597, 51775145, 3400487462),
+]
+OUTPUT = Path(__file__).parent / 'results' / 'pnt_rubidium_v1.json.gz'
+
+
+def download(root):
+    root.mkdir(exist_ok=True, parents=True)
+    records = []
+    for name, pos, size, crc in MEMBERS:
+        result = dict(name=name, errors=[])
+        end = pos+45+size-1
+        for _ in range(3):
+            try:
+                request = Request(URL, headers={'Range': f'bytes={pos}-{end}',
+                                                'User-Agent': 'Satellite-RF-Observatory PNT research'})
+                with urlopen(request, timeout=120) as response:
+                    if (response.status != 206 or response.headers.get('Content-Range')
+                            != f'bytes {pos}-{end}/6809524695'):
+                        raise OSError('range unavailable')
+                    buf = response.read(size+46)
+                if (buf[:4] != b'PK\x03\x04' or buf[30:45] != name.encode()
+                        or struct.unpack_from('<HH', buf, 26) != (15, 0)
+                        or len(buf) != size+45 or zlib.crc32(buf[45:]) != crc):
+                    raise OSError('invalid member')
+                raw = buf[45:]
+                result['sha256'] = sha256(raw).hexdigest()
+                (root / name).write_bytes(raw)
+                break
+            except (OSError, HTTPException) as exc:
+                result['errors'].append(str(exc))
+        records.append(result)
+        print(result, flush=True)
+    (root / 'receipts.json').write_text(json.dumps(records, indent=2), encoding='utf8')
+
+
+def parse(stream, name):
+    """First GPS hour only. Retain L1C phase on GPS/Galileo, no gap filling."""
+    expected = date(2026, 1, 1) + timedelta(days=int(name[4:7])-1)
+    systems, xyz, station = set(), None, None
+    clock_flag = None
+    for line in stream:
+        if b'MARKER NAME' in line:
+            station = line[:60].strip().decode()
+        if b'APPROX POSITION XYZ' in line:
+            xyz = list(map(float, line[:60].split()))
+        if b'RCV CLOCK OFFS APPL' in line:
+            clock_flag = int(line[:6])
+        if (b'SYS / # / OBS TYPES' in line and line[0:1] in (b'G', b'E')
+                and line[:60].split()[2:4] == [b'C1C', b'L1C']):
+            systems.add(line[0:1])
+        if b'END OF HEADER' in line:
+            break
+    if len(systems) != 2 or station != name[:4] or xyz is None:
+        raise ValueError('unsupported station or phase layout')
+    epochs = {}
+    offsets = skipped = 0
+    for line in stream:
+        tokens = line.split()
+        if not tokens or tokens[0] != b'>' or date(*map(int, tokens[1:4])) != expected:
+            raise ValueError('unexpected epoch')
+        if int(tokens[4]) > 0:
+            break
+        t = 60*int(tokens[5])+float(tokens[6])
+        if t != int(t) or not 0 <= t < 3600 or int(t) in epochs:
+            raise ValueError('duplicate or non-grid epoch')
+        offsets += int(len(tokens) > 9)
+        flag = int(tokens[7])
+        if flag not in (0, 1):
+            raise ValueError('unexpected event')
+        phase = {}
+        for _ in range(int(tokens[8])):
+            sat = next(stream)
+            if sat[:1] not in systems:
+                continue
+            if (flag or not sat[19:33].strip() or sat[33:34] not in (b' ', b'0')):
+                skipped += 1
+                continue
+            cycles = float(sat[19:33])
+            if np.isfinite(cycles) and cycles != 0:
+                phase[sat[:3]] = cycles
+        epochs[int(t)] = phase
+    return dict(xyz=xyz, clock_flag=clock_flag, epochs=len(epochs),
+                offsets=offsets, excluded=skipped), epochs
+
+
+def decode(raw, name):
+    import hatanaka
+    import shutil
+    import sys
+
+    program = 'crx2rnx.exe' if sys.platform == 'win32' else 'crx2rnx'
+    binary = Path(hatanaka.__file__).parent / 'bin' / program
+    with tempfile.TemporaryFile(dir='.') as source:
+        import io
+        with gzip.GzipFile(fileobj=io.BytesIO(raw)) as zipped:
+            shutil.copyfileobj(zipped, source)
+        source.seek(0)
+        with subprocess.Popen([str(binary)], stdin=source, stdout=subprocess.PIPE) as proc:
+            try:
+                result = parse(proc.stdout, name)
+                while proc.stdout.read(1024**2):
+                    pass
+            finally:
+                proc.stdout.close()
+            if proc.wait() != 0:
+                raise ValueError('invalid compact RINEX')
+    return result
+
+
+def compare(first, second):
+    """Median common-view phase increment and second difference in ns."""
+    rows = []
+    for t in range(1, 3599):
+        series = [r.get(j, {}) for r in (first, second) for j in (t-1, t, t+1)]
+        shared = set.intersection(*(set(e) for e in series))
+        row = []
+        for system in (b'G', b'E'):
+            sats = sorted(k for k in shared if k.startswith(system))
+            if len(sats) < 4:
+                row.append([len(sats), None, None])
+                continue
+            p = np.array([[e[k] for k in sats] for e in series])
+            diff = (p[3:] - p[:3]) / 1.57542
+            velocity = np.diff(diff, axis=0)
+            row.append([len(sats), round(float(np.median(velocity[0])), 6),
+                        round(float(np.median(velocity[1]-velocity[0])), 6)])
+        rows.append(row)
+    return rows
+
+
+def build(root):
+    records = json.loads((root / 'receipts.json').read_bytes())
+    if [r['name'] for r in records] != [m[0] for m in MEMBERS]:
+        raise ValueError('unexpected day roster')
+    output = []
+    for first, second in zip(records[:3], records[3:], strict=True):
+        series = []
+        for receipt in (first, second):
+            if 'sha256' not in receipt:
+                receipt['status'] = 'unavailable'
+                series.append({})
+                continue
+            name = receipt['name']
+            raw = (root / name).read_bytes()
+            if sha256(raw).hexdigest() != receipt['sha256']:
+                raise ValueError('member changed')
+            try:
+                meta, data = decode(raw, name)
+                receipt.update(meta, status='read')
+            except (ValueError, EOFError, gzip.BadGzipFile, StopIteration) as exc:
+                receipt.update(status='rejected', reason=str(exc))
+                data = {}
+            print(receipt, flush=True)
+            series.append(data)
+        output.append(dict(sites=[first, second], rows=compare(*series)))
+    return output
+
+
+def stats(x):
+    return dict(n=len(x), median=float(np.median(x)), p95_abs=float(np.percentile(abs(x), 95)),
+                max_abs=float(max(abs(x)))) if len(x) else dict(n=0)
+
+
+def study(records):
+    output = {}
+    for i, record in enumerate(records):
+        a, b = record['sites']
+        if (a['name'], b['name']) != (MEMBERS[i][0], MEMBERS[i+3][0]):
+            raise ValueError('date mismatch')
+        values = np.asarray(record['rows'], float)
+        if values.shape != (3598, 2, 3):
+            raise ValueError('unexpected time grid')
+        common = np.isfinite(values).all(axis=(1, 2))
+        both = values[common]
+        day = {}
+        for j, key in [(1, 'increment_ns'), (2, 'second_difference_ns')]:
+            gps, gal = both[:, :, j].T
+            day[key] = dict(gps=stats(gps), galileo=stats(gal), difference=stats(gps-gal))
+        if a['status'] == b['status'] == 'read':
+            day['baseline_m'] = float(np.linalg.norm(np.subtract(a['xyz'], b['xyz'])))
+        output[a['name'][4:7]] = day
+    if len(output) != 3:
+        raise ValueError('incomplete days')
+    return output
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--download', type=Path)
+    parser.add_argument('--rebuild', type=Path)
+    parser.add_argument('--output', type=Path)
+    args = parser.parse_args()
+    if args.download:
+        download(args.download)
+    elif args.rebuild:
+        if not args.output:
+            parser.error('specify --output for a rebuild')
+        encoded = json.dumps(build(args.rebuild), sort_keys=True, allow_nan=False).encode()
+        args.output.write_bytes(gzip.compress(encoded, mtime=0))
+    else:
+        print(json.dumps(study(json.loads(gzip.decompress(OUTPUT.read_bytes()))),
+                         indent=2, allow_nan=False))
