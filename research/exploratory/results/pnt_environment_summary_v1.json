@@ -1,0 +1,137 @@
+{
+  "indoors_08_may_2017_node1F.txt": {
+    "admitted": [
+      1759,
+      590,
+      2961
+    ],
+    "bounded": {
+      "calibration_alerts": 5,
+      "test_alerts": 6,
+      "test_mae": 1.02560183487725,
+      "threshold": 72.23698844624944
+    },
+    "coefficients": [
+      -1524.7078625383294,
+      130.07132313708777,
+      -2.7716428657625016
+    ],
+    "constant": {
+      "calibration_alerts": 5,
+      "test_alerts": 6,
+      "test_mae": 0.8370764191151637,
+      "threshold": 73.545761
+    },
+    "median": 0.215898,
+    "quadratic": {
+      "calibration_alerts": 5,
+      "test_alerts": 6,
+      "test_mae": 2.6215165965541236,
+      "threshold": 72.23698844624944
+    },
+    "requested": 5413,
+    "status": "FIT",
+    "test_c": [
+      21.67,
+      24.01
+    ],
+    "test_inside": 1314,
+    "train_c": [
+      22.72,
+      25.05
+    ]
+  },
+  "indoors_08_may_2017_node2F.txt": {
+    "admitted": [
+      1759,
+      590,
+      2962
+    ],
+    "bounded": {
+      "calibration_alerts": 5,
+      "test_alerts": 8,
+      "test_mae": 2.535888534209836,
+      "threshold": 73.025354837039
+    },
+    "coefficients": [
+      -1203.564141688113,
+      102.61116168582707,
+      -2.1852938452303903
+    ],
+    "constant": {
+      "calibration_alerts": 5,
+      "test_alerts": 8,
+      "test_mae": 2.478463656313302,
+      "threshold": 71.75427499999999
+    },
+    "median": -0.13247,
+    "quadratic": {
+      "calibration_alerts": 5,
+      "test_alerts": 8,
+      "test_mae": 3.121269648311055,
+      "threshold": 73.025354837039
+    },
+    "requested": 5413,
+    "status": "FIT",
+    "test_c": [
+      21.97,
+      24.21
+    ],
+    "test_inside": 2101,
+    "train_c": [
+      22.5,
+      24.99
+    ]
+  },
+  "indoors_08_may_2017_node3F.txt": {
+    "admitted": [
+      1759,
+      590,
+      2963
+    ],
+    "bounded": {
+      "calibration_alerts": 5,
+      "test_alerts": 10,
+      "test_mae": 3.2962919759934515,
+      "threshold": 66.52804329949815
+    },
+    "coefficients": [
+      -336.81838674241106,
+      28.533697796623155,
+      -0.6037377563836159
+    ],
+    "constant": {
+      "calibration_alerts": 5,
+      "test_alerts": 10,
+      "test_mae": 3.4669353840701995,
+      "threshold": 65.921293
+    },
+    "median": -0.533693,
+    "quadratic": {
+      "calibration_alerts": 5,
+      "test_alerts": 10,
+      "test_mae": 3.3118279575900975,
+      "threshold": 66.52804329949815
+    },
+    "requested": 5413,
+    "status": "FIT",
+    "test_c": [
+      22.11,
+      24.12
+    ],
+    "test_inside": 2869,
+    "train_c": [
+      22.16,
+      24.96
+    ]
+  },
+  "outdoors_19_june_2017_node1F.txt": {
+    "status": "BAD_CLOCK"
+  },
+  "outdoors_19_june_2017_node2F.txt": {
+    "status": "BAD_CLOCK"
+  },
+  "outdoors_19_june_2017_node3F.txt": {
+    "status": "BAD_CLOCK"
+  }
+}
