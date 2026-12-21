@@ -1,0 +1,1954 @@
+{
+  "chamber": {
+    "node1F.txt": {
+      "all": {
+        "constant_mae": 6.462430758985201,
+        "n": 473,
+        "quadratic_mae": 10.187219305755566
+      },
+      "blocked": 33,
+      "coefficients": [
+        -8.705813128320392,
+        0.649983131871182,
+        -0.012394452039493076
+      ],
+      "constant": -0.9826429999999999,
+      "inside": {
+        "n": 0
+      },
+      "outside": {
+        "constant_mae": 6.462430758985201,
+        "n": 473,
+        "quadratic_mae": 10.187219305755566
+      },
+      "requested": 961,
+      "status": "FIT",
+      "test": 473,
+      "test_c": [
+        37.71,
+        57.61
+      ],
+      "train": 352,
+      "train_c": [
+        0.34,
+        37.4
+      ]
+    },
+    "node2F.txt": {
+      "all": {
+        "constant_mae": 4.674909684322033,
+        "n": 472,
+        "quadratic_mae": 4.460866842377683
+      },
+      "blocked": 34,
+      "coefficients": [
+        -8.109173281885822,
+        0.42485666094581587,
+        -0.005563459017928429
+      ],
+      "constant": -1.2923745,
+      "inside": {
+        "n": 0
+      },
+      "outside": {
+        "constant_mae": 4.674909684322033,
+        "n": 472,
+        "quadratic_mae": 4.460866842377683
+      },
+      "requested": 961,
+      "status": "FIT",
+      "test": 472,
+      "test_c": [
+        36.94,
+        56.78
+      ],
+      "train": 352,
+      "train_c": [
+        -5.0,
+        36.67
+      ]
+    },
+    "node3F.txt": {
+      "all": {
+        "constant_mae": 6.888350681917212,
+        "n": 459,
+        "quadratic_mae": 24.920803693961233
+      },
+      "blocked": 47,
+      "coefficients": [
+        -28.798904355902504,
+        2.2484317652016967,
+        -0.038921514032618454
+      ],
+      "constant": 0.576586,
+      "inside": {
+        "n": 0
+      },
+      "outside": {
+        "constant_mae": 6.888350681917212,
+        "n": 459,
+        "quadratic_mae": 24.920803693961233
+      },
+      "requested": 960,
+      "status": "FIT",
+      "test": 459,
+      "test_c": [
+        38.04,
+        57.41
+      ],
+      "train": 350,
+      "train_c": [
+        0.48,
+        37.77
+      ]
+    }
+  },
+  "events": [
+    {
+      "cohort": "long",
+      "end": "2025-09-16T20:00:03.872Z",
+      "id": "1.16.5",
+      "modules": [
+        {
+          "after": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 30,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 36.75,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 179,
+            "far": 103,
+            "longest_far": 103,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 36.5,
+            "minutes": 179,
+            "observed": 179,
+            "positions": 179,
+            "strength_minutes": 171
+          },
+          "interior": {
+            "classified": 169,
+            "far": 98,
+            "longest_far": 98,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 37.0,
+            "minutes": 169,
+            "observed": 169,
+            "positions": 169,
+            "strength_minutes": 161
+          },
+          "last_third": {
+            "classified": 60,
+            "far": 60,
+            "longest_far": 60,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 34.5,
+            "minutes": 60,
+            "observed": 60,
+            "positions": 60,
+            "strength_minutes": 60
+          },
+          "reference_minutes": 30
+        },
+        {
+          "after": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 30,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 40.125,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 179,
+            "far": 103,
+            "longest_far": 103,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 38.0,
+            "minutes": 179,
+            "observed": 179,
+            "positions": 179,
+            "strength_minutes": 179
+          },
+          "interior": {
+            "classified": 169,
+            "far": 98,
+            "longest_far": 98,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 38.0,
+            "minutes": 169,
+            "observed": 169,
+            "positions": 169,
+            "strength_minutes": 169
+          },
+          "last_third": {
+            "classified": 60,
+            "far": 60,
+            "longest_far": 60,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 38.0,
+            "minutes": 60,
+            "observed": 60,
+            "positions": 60,
+            "strength_minutes": 60
+          },
+          "reference_minutes": 30
+        }
+      ],
+      "start": "2025-09-16T17:00:11.334Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-17T09:45:02.164Z",
+      "id": "2.1.9",
+      "modules": [
+        {
+          "after": {
+            "classified": 12,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 30,
+            "observed": 12,
+            "positions": 12,
+            "strength_minutes": 12
+          },
+          "before": {
+            "classified": 28,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 42.5,
+            "minutes": 30,
+            "observed": 28,
+            "positions": 28,
+            "strength_minutes": 28
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 14,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 19,
+            "observed": 14,
+            "positions": 14,
+            "strength_minutes": 14
+          },
+          "interior": {
+            "classified": 9,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 9,
+            "observed": 9,
+            "positions": 9,
+            "strength_minutes": 9
+          },
+          "last_third": {
+            "classified": 7,
+            "far": 2,
+            "longest_far": 2,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 7,
+            "observed": 7,
+            "positions": 7,
+            "strength_minutes": 7
+          },
+          "reference_minutes": 28
+        },
+        {
+          "after": {
+            "classified": 23,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 43.5,
+            "minutes": 30,
+            "observed": 23,
+            "positions": 23,
+            "strength_minutes": 22
+          },
+          "before": {
+            "classified": 29,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 44.0,
+            "minutes": 30,
+            "observed": 29,
+            "positions": 29,
+            "strength_minutes": 26
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 15,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 19,
+            "observed": 15,
+            "positions": 15,
+            "strength_minutes": 14
+          },
+          "interior": {
+            "classified": 9,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 9,
+            "observed": 9,
+            "positions": 9,
+            "strength_minutes": 9
+          },
+          "last_third": {
+            "classified": 7,
+            "far": 2,
+            "longest_far": 2,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 7,
+            "observed": 7,
+            "positions": 7,
+            "strength_minutes": 7
+          },
+          "reference_minutes": 29
+        }
+      ],
+      "start": "2025-09-17T09:25:01.207Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-17T10:05:19.046Z",
+      "id": "2.1.10",
+      "modules": [
+        {
+          "after": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 30,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "before": {
+            "classified": 22,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 30,
+            "observed": 22,
+            "positions": 22,
+            "strength_minutes": 22
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 9,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 14,
+            "observed": 9,
+            "positions": 9,
+            "strength_minutes": 9
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 5
+          },
+          "reference_minutes": 22
+        },
+        {
+          "after": {
+            "classified": 25,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 41.5,
+            "minutes": 30,
+            "observed": 25,
+            "positions": 25,
+            "strength_minutes": 24
+          },
+          "before": {
+            "classified": 24,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.5,
+            "minutes": 30,
+            "observed": 24,
+            "positions": 24,
+            "strength_minutes": 23
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 9,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 14,
+            "observed": 9,
+            "positions": 9,
+            "strength_minutes": 8
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 4
+          },
+          "reference_minutes": 24
+        }
+      ],
+      "start": "2025-09-17T09:50:02.943Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-17T11:00:01.358Z",
+      "id": "2.8.2",
+      "modules": [
+        {
+          "after": {
+            "classified": 23,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 35.0,
+            "minutes": 30,
+            "observed": 23,
+            "positions": 0,
+            "strength_minutes": 20
+          },
+          "before": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 39.0,
+            "minutes": 30,
+            "observed": 4,
+            "positions": 0,
+            "strength_minutes": 4
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 14,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 14,
+            "observed": 14,
+            "positions": 0,
+            "strength_minutes": 14
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 0,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 49.5,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 0,
+            "strength_minutes": 5
+          },
+          "reference_minutes": 4
+        },
+        {
+          "after": {
+            "classified": 15,
+            "far": 9,
+            "longest_far": 9,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 40.25,
+            "minutes": 30,
+            "observed": 15,
+            "positions": 15,
+            "strength_minutes": 14
+          },
+          "before": {
+            "classified": 21,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 40.0,
+            "minutes": 30,
+            "observed": 21,
+            "positions": 21,
+            "strength_minutes": 19
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 14,
+            "far": 14,
+            "longest_far": 14,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 52.0,
+            "minutes": 14,
+            "observed": 14,
+            "positions": 14,
+            "strength_minutes": 14
+          },
+          "interior": {
+            "classified": 4,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 52.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 5,
+            "longest_far": 5,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 52.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 5
+          },
+          "reference_minutes": 21
+        }
+      ],
+      "start": "2025-09-17T10:45:01.147Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-17T12:55:00.624Z",
+      "id": "2.2.2",
+      "modules": [
+        {
+          "after": {
+            "classified": 30,
+            "far": 30,
+            "longest_far": 30,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 40.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 29
+          },
+          "before": {
+            "classified": 30,
+            "far": 19,
+            "longest_far": 15,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 29
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 10,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 14,
+            "observed": 10,
+            "positions": 10,
+            "strength_minutes": 8
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 3
+          },
+          "reference_minutes": 30
+        },
+        {
+          "after": {
+            "classified": 30,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 42.5,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 28
+          },
+          "before": {
+            "classified": 30,
+            "far": 19,
+            "longest_far": 15,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 8,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 14,
+            "observed": 8,
+            "positions": 8,
+            "strength_minutes": 7
+          },
+          "interior": {
+            "classified": 3,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 49.5,
+            "minutes": 4,
+            "observed": 3,
+            "positions": 3,
+            "strength_minutes": 2
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 5
+          },
+          "reference_minutes": 30
+        }
+      ],
+      "start": "2025-09-17T12:40:00.616Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-17T14:25:17.131Z",
+      "id": "2.3.11",
+      "modules": [
+        {
+          "after": {
+            "classified": 30,
+            "far": 15,
+            "longest_far": 15,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 38.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "before": {
+            "classified": 20,
+            "far": 5,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 44.5,
+            "minutes": 30,
+            "observed": 20,
+            "positions": 20,
+            "strength_minutes": 16
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 10,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 14,
+            "observed": 10,
+            "positions": 10,
+            "strength_minutes": 8
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 3
+          },
+          "reference_minutes": 20
+        },
+        {
+          "after": {
+            "classified": 30,
+            "far": 1,
+            "longest_far": 1,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 46.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "before": {
+            "classified": 18,
+            "far": 6,
+            "longest_far": 3,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.5,
+            "minutes": 30,
+            "observed": 18,
+            "positions": 18,
+            "strength_minutes": 17
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 10,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 49.5,
+            "minutes": 14,
+            "observed": 10,
+            "positions": 10,
+            "strength_minutes": 9
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 49.25,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 48.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 4
+          },
+          "reference_minutes": 18
+        }
+      ],
+      "start": "2025-09-17T14:10:02.981Z"
+    },
+    {
+      "cohort": "long",
+      "end": "2025-09-17T20:00:00.930Z",
+      "id": "2.3.17",
+      "modules": [
+        {
+          "after": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 30,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 37.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 117,
+            "far": 109,
+            "longest_far": 54,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 179,
+            "observed": 117,
+            "positions": 117,
+            "strength_minutes": 115
+          },
+          "interior": {
+            "classified": 112,
+            "far": 105,
+            "longest_far": 54,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 169,
+            "observed": 112,
+            "positions": 112,
+            "strength_minutes": 110
+          },
+          "last_third": {
+            "classified": 60,
+            "far": 53,
+            "longest_far": 53,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 60,
+            "observed": 60,
+            "positions": 60,
+            "strength_minutes": 58
+          },
+          "reference_minutes": 30
+        },
+        {
+          "after": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 30,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "before": {
+            "classified": 29,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 44.0,
+            "minutes": 30,
+            "observed": 29,
+            "positions": 29,
+            "strength_minutes": 29
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 179,
+            "far": 150,
+            "longest_far": 52,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 179,
+            "observed": 179,
+            "positions": 179,
+            "strength_minutes": 178
+          },
+          "interior": {
+            "classified": 169,
+            "far": 146,
+            "longest_far": 52,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 169,
+            "observed": 169,
+            "positions": 169,
+            "strength_minutes": 168
+          },
+          "last_third": {
+            "classified": 60,
+            "far": 52,
+            "longest_far": 52,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.5,
+            "minutes": 60,
+            "observed": 60,
+            "positions": 60,
+            "strength_minutes": 59
+          },
+          "reference_minutes": 29
+        }
+      ],
+      "start": "2025-09-17T17:00:01.541Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-18T10:00:01.586Z",
+      "id": "2.5.22",
+      "modules": [
+        {
+          "after": {
+            "classified": 19,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 37.5,
+            "minutes": 30,
+            "observed": 19,
+            "positions": 19,
+            "strength_minutes": 19
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 38.5,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 29
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 9,
+            "far": 9,
+            "longest_far": 8,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 53.5,
+            "minutes": 24,
+            "observed": 9,
+            "positions": 9,
+            "strength_minutes": 9
+          },
+          "interior": {
+            "classified": 7,
+            "far": 7,
+            "longest_far": 7,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 54.5,
+            "minutes": 14,
+            "observed": 7,
+            "positions": 7,
+            "strength_minutes": 7
+          },
+          "last_third": {
+            "classified": 1,
+            "far": 1,
+            "longest_far": 1,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 53.5,
+            "minutes": 8,
+            "observed": 1,
+            "positions": 1,
+            "strength_minutes": 1
+          },
+          "reference_minutes": 30
+        },
+        {
+          "after": {
+            "classified": 24,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 40.0,
+            "minutes": 30,
+            "observed": 24,
+            "positions": 24,
+            "strength_minutes": 24
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 39.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 29
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 8,
+            "far": 8,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 24,
+            "observed": 8,
+            "positions": 8,
+            "strength_minutes": 7
+          },
+          "interior": {
+            "classified": 4,
+            "far": 4,
+            "longest_far": 3,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 14,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 7,
+            "far": 7,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 8,
+            "observed": 7,
+            "positions": 7,
+            "strength_minutes": 6
+          },
+          "reference_minutes": 30
+        }
+      ],
+      "start": "2025-09-18T09:35:01.904Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-18T11:00:02.303Z",
+      "id": "2.5.25",
+      "modules": [
+        {
+          "after": {
+            "classified": 18,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 37.0,
+            "minutes": 30,
+            "observed": 18,
+            "positions": 18,
+            "strength_minutes": 18
+          },
+          "before": {
+            "classified": 20,
+            "far": 1,
+            "longest_far": 1,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 37.75,
+            "minutes": 30,
+            "observed": 20,
+            "positions": 20,
+            "strength_minutes": 20
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 29,
+            "far": 29,
+            "longest_far": 29,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.5,
+            "minutes": 34,
+            "observed": 29,
+            "positions": 29,
+            "strength_minutes": 25
+          },
+          "interior": {
+            "classified": 24,
+            "far": 24,
+            "longest_far": 24,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.5,
+            "minutes": 24,
+            "observed": 24,
+            "positions": 24,
+            "strength_minutes": 20
+          },
+          "last_third": {
+            "classified": 12,
+            "far": 12,
+            "longest_far": 12,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.25,
+            "minutes": 12,
+            "observed": 12,
+            "positions": 12,
+            "strength_minutes": 12
+          },
+          "reference_minutes": 20
+        },
+        {
+          "after": {
+            "classified": 29,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 36.5,
+            "minutes": 30,
+            "observed": 29,
+            "positions": 29,
+            "strength_minutes": 28
+          },
+          "before": {
+            "classified": 29,
+            "far": 5,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 40.0,
+            "minutes": 30,
+            "observed": 29,
+            "positions": 29,
+            "strength_minutes": 27
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 10,
+            "far": 10,
+            "longest_far": 10,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 34,
+            "observed": 10,
+            "positions": 10,
+            "strength_minutes": 10
+          },
+          "interior": {
+            "classified": 5,
+            "far": 5,
+            "longest_far": 5,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 24,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 5
+          },
+          "last_third": {
+            "classified": 10,
+            "far": 10,
+            "longest_far": 10,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 12,
+            "observed": 10,
+            "positions": 10,
+            "strength_minutes": 10
+          },
+          "reference_minutes": 29
+        }
+      ],
+      "start": "2025-09-18T10:25:01.665Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-18T12:55:01.430Z",
+      "id": "2.5.6",
+      "modules": [
+        {
+          "after": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 30,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "before": {
+            "classified": 29,
+            "far": 10,
+            "longest_far": 10,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.125,
+            "minutes": 30,
+            "observed": 29,
+            "positions": 29,
+            "strength_minutes": 22
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 14,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "interior": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 4,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "last_third": {
+            "classified": 0,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": null,
+            "minutes": 5,
+            "observed": 0,
+            "positions": 0,
+            "strength_minutes": 0
+          },
+          "reference_minutes": 29
+        },
+        {
+          "after": {
+            "classified": 26,
+            "far": 26,
+            "longest_far": 26,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 39.0,
+            "minutes": 30,
+            "observed": 26,
+            "positions": 26,
+            "strength_minutes": 25
+          },
+          "before": {
+            "classified": 20,
+            "far": 1,
+            "longest_far": 1,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 30,
+            "observed": 20,
+            "positions": 20,
+            "strength_minutes": 18
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 13,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.5,
+            "minutes": 14,
+            "observed": 13,
+            "positions": 13,
+            "strength_minutes": 13
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.5,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.5,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 5
+          },
+          "reference_minutes": 20
+        }
+      ],
+      "start": "2025-09-18T12:40:01.097Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-18T14:00:01.250Z",
+      "id": "2.5.15",
+      "modules": [
+        {
+          "after": {
+            "classified": 25,
+            "far": 11,
+            "longest_far": 11,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 41.0,
+            "minutes": 30,
+            "observed": 25,
+            "positions": 25,
+            "strength_minutes": 24
+          },
+          "before": {
+            "classified": 11,
+            "far": 2,
+            "longest_far": 2,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 30,
+            "observed": 11,
+            "positions": 11,
+            "strength_minutes": 11
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 14,
+            "far": 8,
+            "longest_far": 8,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 53.0,
+            "minutes": 14,
+            "observed": 14,
+            "positions": 14,
+            "strength_minutes": 14
+          },
+          "interior": {
+            "classified": 4,
+            "far": 3,
+            "longest_far": 3,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 52.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 5,
+            "longest_far": 5,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 53.0,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 5
+          },
+          "reference_minutes": 11
+        },
+        {
+          "after": {
+            "classified": 23,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 41.0,
+            "minutes": 30,
+            "observed": 23,
+            "positions": 23,
+            "strength_minutes": 23
+          },
+          "before": {
+            "classified": 30,
+            "far": 7,
+            "longest_far": 7,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 44.5,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 14,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 51.0,
+            "minutes": 14,
+            "observed": 14,
+            "positions": 14,
+            "strength_minutes": 11
+          },
+          "interior": {
+            "classified": 4,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 52.0,
+            "minutes": 4,
+            "observed": 4,
+            "positions": 4,
+            "strength_minutes": 4
+          },
+          "last_third": {
+            "classified": 5,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.25,
+            "minutes": 5,
+            "observed": 5,
+            "positions": 5,
+            "strength_minutes": 2
+          },
+          "reference_minutes": 30
+        }
+      ],
+      "start": "2025-09-18T13:45:00.697Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-18T14:40:01.725Z",
+      "id": "2.5.16",
+      "modules": [
+        {
+          "after": {
+            "classified": 30,
+            "far": 29,
+            "longest_far": 15,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "before": {
+            "classified": 30,
+            "far": 8,
+            "longest_far": 8,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 45.75,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 20,
+            "far": 20,
+            "longest_far": 20,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 54.0,
+            "minutes": 24,
+            "observed": 20,
+            "positions": 20,
+            "strength_minutes": 19
+          },
+          "interior": {
+            "classified": 14,
+            "far": 14,
+            "longest_far": 14,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 54.0,
+            "minutes": 14,
+            "observed": 14,
+            "positions": 14,
+            "strength_minutes": 14
+          },
+          "last_third": {
+            "classified": 8,
+            "far": 8,
+            "longest_far": 8,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 54.0,
+            "minutes": 8,
+            "observed": 8,
+            "positions": 8,
+            "strength_minutes": 8
+          },
+          "reference_minutes": 30
+        },
+        {
+          "after": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 41.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 27
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 18,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 48.0,
+            "minutes": 24,
+            "observed": 18,
+            "positions": 18,
+            "strength_minutes": 18
+          },
+          "interior": {
+            "classified": 13,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 48.0,
+            "minutes": 14,
+            "observed": 13,
+            "positions": 13,
+            "strength_minutes": 13
+          },
+          "last_third": {
+            "classified": 8,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 48.0,
+            "minutes": 8,
+            "observed": 8,
+            "positions": 8,
+            "strength_minutes": 8
+          },
+          "reference_minutes": 30
+        }
+      ],
+      "start": "2025-09-18T14:15:01.165Z"
+    },
+    {
+      "cohort": "day",
+      "end": "2025-09-18T15:20:01.889Z",
+      "id": "2.5.26",
+      "modules": [
+        {
+          "after": {
+            "classified": 24,
+            "far": 15,
+            "longest_far": 15,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 50.0,
+            "minutes": 30,
+            "observed": 24,
+            "positions": 24,
+            "strength_minutes": 22
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 47.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "1"
+          ],
+          "during": {
+            "classified": 24,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 54.0,
+            "minutes": 24,
+            "observed": 24,
+            "positions": 24,
+            "strength_minutes": 24
+          },
+          "interior": {
+            "classified": 14,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 54.25,
+            "minutes": 14,
+            "observed": 14,
+            "positions": 14,
+            "strength_minutes": 14
+          },
+          "last_third": {
+            "classified": 8,
+            "far": 4,
+            "longest_far": 4,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 55.5,
+            "minutes": 8,
+            "observed": 8,
+            "positions": 8,
+            "strength_minutes": 8
+          },
+          "reference_minutes": 30
+        },
+        {
+          "after": {
+            "classified": 21,
+            "far": 12,
+            "longest_far": 9,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 43.0,
+            "minutes": 30,
+            "observed": 21,
+            "positions": 21,
+            "strength_minutes": 19
+          },
+          "before": {
+            "classified": 30,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 43.0,
+            "minutes": 30,
+            "observed": 30,
+            "positions": 30,
+            "strength_minutes": 30
+          },
+          "device": [
+            "3102",
+            "2"
+          ],
+          "during": {
+            "classified": 24,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 52.0,
+            "minutes": 24,
+            "observed": 24,
+            "positions": 24,
+            "strength_minutes": 24
+          },
+          "interior": {
+            "classified": 14,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 53.875,
+            "minutes": 14,
+            "observed": 14,
+            "positions": 14,
+            "strength_minutes": 14
+          },
+          "last_third": {
+            "classified": 8,
+            "far": 0,
+            "longest_far": 0,
+            "longest_loss": 0,
+            "loss": 0,
+            "median_dbhz": 52.0,
+            "minutes": 8,
+            "observed": 8,
+            "positions": 8,
+            "strength_minutes": 8
+          },
+          "reference_minutes": 30
+        }
+      ],
+      "start": "2025-09-18T14:55:01.353Z"
+    }
+  ]
+}
