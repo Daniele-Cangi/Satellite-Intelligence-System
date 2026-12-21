@@ -3,7 +3,7 @@
 **Retrospective physical comparison, 21 December 2026.** A separate
 radiotelescope supplies the environmental labels. On GPS S1, at an expected
 1% false-positive fraction on the same quiet samples, the local score
-identifies 24.77% of high-flux site-tags and the combined score 29.51%.
+identifies 24.77% of high-flux site-tags and the combined score 29.50%.
 An exploratory two-band comparison gives 43.68% and 50.76%. Both are
 conditional on measurement availability. Results vary greatly by event,
 frequency and geography. Only five solar events were studied. With one
@@ -144,7 +144,7 @@ column counts changes versus local within site-dates at 1%.
 
 | Score | High / quiet support | Local → combined at 0% | At 0.1% | At 1% | Other sites alone at 1% | Better / tied / worse |
 |---|---:|---:|---:|---:|---:|---:|
-| S1 | 703 / 24,278 | 18.63 → 27.60 | 19.17 → 27.60 | 24.77 → 29.51 | 29.49 | 28 / 12 / 12 |
+| S1 | 703 / 24,278 | 18.63 → 27.60 | 19.17 → 27.60 | 24.77 → 29.50 | 29.49 | 28 / 12 / 12 |
 | S2 | 656 / 23,761 | 35.06 → 44.66 | 36.21 → 44.66 | 41.99 → 46.34 | 45.88 | 17 / 27 / 7 |
 | Dual | 656 / 23,737 | 35.98 → 50.15 | 36.41 → 50.15 | 43.68 → 50.76 | 49.85 | 23 / 24 / 4 |
 

@@ -14,7 +14,7 @@ storici conservano il loro significato originale.
 Lo [studio delle emissioni radio solari](../research/exploratory/PNT_SOLAR_RADIO.md)
 usa radiotelescopi esterni per definire gli intervalli ad alto flusso e di
 quiete. In cinque episodi, all'1% di falsi positivi attesi sui campioni
-di quiete abbinati, la sensibilita S1 passa dal 24,77% al 29,51%. La variante
+di quiete abbinati, la sensibilita S1 passa dal 24,77% al 29,50%. La variante
 esplorativa a due bande passa dal 43,68% al 50,76% sui 656 campioni coperti
 su 1.200 richiesti. Sono confronti retrospettivi aggregati per sito ed epoca.
 Il risultato cambia con frequenza, visibilita del Sole e disponibilita.
