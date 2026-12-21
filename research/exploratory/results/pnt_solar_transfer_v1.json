@@ -1,0 +1,2607 @@
+{
+  "2006-12-06": {
+    "CORS": {
+      "calibration": 256,
+      "calibration_centered": 256,
+      "centered": [
+        1.5613830227542973,
+        1.9608331417948117,
+        0.9348415144077661
+      ],
+      "choices": {
+        "coverage": "ZJX1",
+        "elevation": "ZMA1"
+      },
+      "fixed": [
+        1.6128141990804474,
+        1.9758655503451847,
+        0.8493276069386343
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": 0.14247603595995928,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 13.0,
+            "sensitivity": 0.8125,
+            "tie_probability": 0.89
+          },
+          "elevation": {
+            "cutoff": -0.6456473381566632,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 16.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.89
+          },
+          "network": {
+            "cutoff": 0.008025223858520558,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 16.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.89
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": 0.11127705066353522,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 13.0,
+            "sensitivity": 0.8125,
+            "tie_probability": 0.89
+          },
+          "elevation": {
+            "cutoff": -0.6046467715995671,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 16.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.89
+          },
+          "network": {
+            "cutoff": 0.043988901324828356,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 16.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.89
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": 0.777302559795911,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 9.0,
+            "sensitivity": 0.5625,
+            "tie_probability": 0.89
+          },
+          "elevation": {
+            "cutoff": -0.13001299684350176,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 15.0,
+            "sensitivity": 0.9375,
+            "tie_probability": 0.89
+          },
+          "network": {
+            "cutoff": 0.3767058220826429,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 13.0,
+            "sensitivity": 0.8125,
+            "tie_probability": 0.89
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": 0.5311319303332569,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 4.0,
+            "sensitivity": 0.25,
+            "tie_probability": 0.89
+          },
+          "elevation": {
+            "cutoff": -0.29228264600956533,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 7.0,
+            "sensitivity": 0.4375,
+            "tie_probability": 0.89
+          },
+          "network": {
+            "cutoff": 0.12534582832251207,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 5.0,
+            "sensitivity": 0.3125,
+            "tie_probability": 0.89
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": 0.5766543601501379,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 6.0,
+            "sensitivity": 0.375,
+            "tie_probability": 0.89
+          },
+          "elevation": {
+            "cutoff": -0.13001299684350176,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 10.0,
+            "sensitivity": 0.625,
+            "tie_probability": 0.89
+          },
+          "network": {
+            "cutoff": 0.1641552253429266,
+            "expected_false_alarms": 0.89,
+            "expected_hits": 8.0,
+            "sensitivity": 0.5,
+            "tie_probability": 0.89
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 13,
+              "elevation": 13,
+              "n": 16,
+              "network": 16
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 99,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 13,
+              "elevation": 13,
+              "n": 16,
+              "network": 16
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 89,
+              "network": 1
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 13,
+              "elevation": 13,
+              "n": 16,
+              "network": 16
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 99,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 13,
+              "elevation": 13,
+              "n": 16,
+              "network": 16
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 89,
+              "network": 1
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 10,
+              "elevation": 14,
+              "n": 16,
+              "network": 15
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 0,
+              "n": 89,
+              "network": 3
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 10,
+              "elevation": 14,
+              "n": 16,
+              "network": 15
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 0,
+              "n": 89,
+              "network": 3
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 4,
+              "elevation": 7,
+              "n": 16,
+              "network": 6
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 99,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 4,
+              "elevation": 7,
+              "n": 16,
+              "network": 6
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 89,
+              "network": 2
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 6,
+              "elevation": 10,
+              "n": 16,
+              "network": 8
+            },
+            "quiet": {
+              "coverage": 3,
+              "elevation": 0,
+              "n": 99,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 6,
+              "elevation": 10,
+              "n": 16,
+              "network": 8
+            },
+            "quiet": {
+              "coverage": 3,
+              "elevation": 0,
+              "n": 89,
+              "network": 2
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    },
+    "EPN": {
+      "status": "INSUFFICIENT_SITES"
+    }
+  },
+  "2011-03-07": {
+    "CORS": {
+      "calibration": 318,
+      "calibration_centered": 318,
+      "centered": [
+        2.0816797231227984,
+        1.2311967215758801,
+        0.6843512794626414
+      ],
+      "choices": {
+        "coverage": "CRO1",
+        "elevation": "ZMA1"
+      },
+      "fixed": [
+        2.0816797231227984,
+        1.237708425366812,
+        0.6843512794626414
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": -2.0816797231227984,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 1.010212765957447,
+            "sensitivity": 0.5051063829787235,
+            "tie_probability": 0.010212765957446808
+          },
+          "elevation": {
+            "cutoff": 0.12710535927675948,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.96
+          },
+          "network": {
+            "cutoff": -0.27621775794589626,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.96
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": -2.0816797231227984,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 1.010212765957447,
+            "sensitivity": 0.5051063829787235,
+            "tie_probability": 0.010212765957446808
+          },
+          "elevation": {
+            "cutoff": 0.16747673096430948,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.96
+          },
+          "network": {
+            "cutoff": -0.27621775794589626,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.96
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": -1.5950122261632051,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.03428571428571429
+          },
+          "elevation": {
+            "cutoff": 0.060166712848714,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.96
+          },
+          "network": {
+            "cutoff": -0.0465714156983818,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.96
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": -1.5950122261632051,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 1.0,
+            "sensitivity": 0.5,
+            "tie_probability": 0.03428571428571429
+          },
+          "elevation": {
+            "cutoff": 0.060166712848714,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.96
+          },
+          "network": {
+            "cutoff": -0.14300135537343334,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 1.0,
+            "sensitivity": 0.5,
+            "tie_probability": 0.96
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 1.0,
+            "sensitivity": 0.5,
+            "tie_probability": 0.035555555555555556
+          },
+          "elevation": {
+            "cutoff": 0.11382172190651185,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.96
+          },
+          "network": {
+            "cutoff": -0.11828883033911092,
+            "expected_false_alarms": 0.96,
+            "expected_hits": 1.0,
+            "sensitivity": 0.5,
+            "tie_probability": 0.96
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 4,
+              "n": 201,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 3,
+              "n": 96,
+              "network": 0
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 4,
+              "n": 201,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 3,
+              "n": 96,
+              "network": 0
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 96,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 96,
+              "network": 0
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 1,
+              "n": 201,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 1,
+              "n": 96,
+              "network": 0
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 3,
+              "n": 201,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 3,
+              "n": 96,
+              "network": 0
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    },
+    "EPN": {
+      "calibration": 318,
+      "calibration_centered": 318,
+      "centered": [
+        2.399521680945055,
+        2.399521680945055,
+        0.8466090044590155
+      ],
+      "choices": {
+        "coverage": "EBRE",
+        "elevation": "EBRE"
+      },
+      "fixed": [
+        2.399521680945055,
+        2.399521680945055,
+        0.8466090044590155
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.20200000000000004
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.20200000000000004
+          },
+          "network": {
+            "cutoff": 0.01777196844286899,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.010000000000000231
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.20200000000000004
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.20200000000000004
+          },
+          "network": {
+            "cutoff": 0.07034708653516653,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.010000000000000231
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": -0.6037243167992594,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.0025000000000000577
+          },
+          "elevation": {
+            "cutoff": -0.6037243167992594,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.0025000000000000577
+          },
+          "network": {
+            "cutoff": -0.10244840583317338,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.010000000000000231
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": -0.6037243167992594,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.0025000000000000577
+          },
+          "elevation": {
+            "cutoff": -0.6037243167992594,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.0025000000000000577
+          },
+          "network": {
+            "cutoff": -0.15411943417932794,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.010000000000000231
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.3366666666666667
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.3366666666666667
+          },
+          "network": {
+            "cutoff": -0.10164660311558493,
+            "expected_false_alarms": 2.0100000000000002,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.010000000000000231
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 3
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 3
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 3
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 3
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 2
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 2
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 2,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 201,
+              "network": 2
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    }
+  },
+  "2011-09-24": {
+    "CORS": {
+      "calibration": 339,
+      "calibration_centered": 339,
+      "centered": [
+        2.7925232242793996,
+        2.7925232242793996,
+        0.6004418626720511
+      ],
+      "choices": {
+        "coverage": "CRO1",
+        "elevation": "CRO1"
+      },
+      "fixed": [
+        2.7925232242793996,
+        2.7925232242793996,
+        0.6004418626720511
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": 0.9308410747598002,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 8.262,
+            "sensitivity": 0.48600000000000004,
+            "tie_probability": 0.262
+          },
+          "elevation": {
+            "cutoff": 0.9308410747598002,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 8.262,
+            "sensitivity": 0.48600000000000004,
+            "tie_probability": 0.262
+          },
+          "network": {
+            "cutoff": -0.021136965394370377,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 11.0,
+            "sensitivity": 0.6470588235294118,
+            "tie_probability": 0.31000000000000005
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": 0.9308410747598002,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 8.262,
+            "sensitivity": 0.48600000000000004,
+            "tie_probability": 0.262
+          },
+          "elevation": {
+            "cutoff": 0.9308410747598002,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 8.262,
+            "sensitivity": 0.48600000000000004,
+            "tie_probability": 0.262
+          },
+          "network": {
+            "cutoff": -0.021136965394370377,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 11.0,
+            "sensitivity": 0.6470588235294118,
+            "tie_probability": 0.31000000000000005
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": -1.8616821495195999,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 9.0,
+            "sensitivity": 0.5294117647058824,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": -1.8616821495195999,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 9.0,
+            "sensitivity": 0.5294117647058824,
+            "tie_probability": 0.31000000000000005
+          },
+          "network": {
+            "cutoff": -0.41626234438404297,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 10.0,
+            "sensitivity": 0.5882352941176471,
+            "tie_probability": 0.4366666666666667
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": -1.8616821495195999,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": -1.8616821495195999,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.31000000000000005
+          },
+          "network": {
+            "cutoff": -0.606605473723846,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.025833333333333337
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": -1.8616821495195999,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 3.0,
+            "sensitivity": 0.17647058823529413,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": -1.8616821495195999,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 3.0,
+            "sensitivity": 0.17647058823529413,
+            "tie_probability": 0.31000000000000005
+          },
+          "network": {
+            "cutoff": -0.579304897277691,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 3.0,
+            "sensitivity": 0.17647058823529413,
+            "tie_probability": 0.025833333333333337
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 10,
+              "elevation": 10,
+              "n": 17,
+              "network": 11
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 131,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 10,
+              "elevation": 10,
+              "n": 17,
+              "network": 11
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 131,
+              "network": 1
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 10,
+              "elevation": 10,
+              "n": 17,
+              "network": 11
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 131,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 10,
+              "elevation": 10,
+              "n": 17,
+              "network": 11
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 131,
+              "network": 1
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 8,
+              "elevation": 8,
+              "n": 17,
+              "network": 10
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 131,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 8,
+              "elevation": 8,
+              "n": 17,
+              "network": 10
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 131,
+              "network": 0
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 17,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 131,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 17,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 131,
+              "network": 0
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 3,
+              "elevation": 3,
+              "n": 17,
+              "network": 3
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 131,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 3,
+              "elevation": 3,
+              "n": 17,
+              "network": 3
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 131,
+              "network": 0
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    },
+    "EPN": {
+      "calibration": 339,
+      "calibration_centered": 339,
+      "centered": [
+        1.9361049226557503,
+        2.4817356299500144,
+        0.9696947199303949
+      ],
+      "choices": {
+        "coverage": "EBRE",
+        "elevation": "VILL"
+      },
+      "fixed": [
+        1.9361049226557503,
+        2.4817356299500144,
+        0.9696947199303949
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": -0.1473031381250871,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 8.0,
+            "sensitivity": 0.47058823529411764,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 10.0,
+            "sensitivity": 0.5882352941176471,
+            "tie_probability": 0.655
+          },
+          "network": {
+            "cutoff": -0.03904753731930477,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 10.0,
+            "sensitivity": 0.5882352941176471,
+            "tie_probability": 0.31000000000000005
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": -0.1473031381250871,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 8.0,
+            "sensitivity": 0.47058823529411764,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 10.0,
+            "sensitivity": 0.5882352941176471,
+            "tie_probability": 0.655
+          },
+          "network": {
+            "cutoff": -0.03904753731930477,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 10.0,
+            "sensitivity": 0.5882352941176471,
+            "tie_probability": 0.31000000000000005
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": -0.29883910165609806,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 7.0,
+            "sensitivity": 0.4117647058823529,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": -0.3946597024045908,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 9.0,
+            "sensitivity": 0.5294117647058824,
+            "tie_probability": 0.655
+          },
+          "network": {
+            "cutoff": 0.3651710840297554,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 8.0,
+            "sensitivity": 0.47058823529411764,
+            "tie_probability": 0.31000000000000005
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": -0.5934453779062718,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": -0.3946597024045908,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.655
+          },
+          "network": {
+            "cutoff": 0.23935009945744068,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.31000000000000005
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": -0.29883910165609806,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.31000000000000005
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 2.0,
+            "sensitivity": 0.11764705882352941,
+            "tie_probability": 0.655
+          },
+          "network": {
+            "cutoff": 0.2951417413479014,
+            "expected_false_alarms": 1.31,
+            "expected_hits": 3.0,
+            "sensitivity": 0.17647058823529413,
+            "tie_probability": 0.31000000000000005
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 8,
+              "elevation": 10,
+              "n": 17,
+              "network": 10
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 8,
+              "elevation": 10,
+              "n": 17,
+              "network": 10
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 1
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 8,
+              "elevation": 10,
+              "n": 17,
+              "network": 10
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 8,
+              "elevation": 10,
+              "n": 17,
+              "network": 10
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 1
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 7,
+              "elevation": 9,
+              "n": 17,
+              "network": 9
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 8
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 7,
+              "elevation": 9,
+              "n": 17,
+              "network": 9
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 8
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 17,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 3
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 17,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 3
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 17,
+              "network": 3
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 6
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 17,
+              "network": 3
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 131,
+              "network": 6
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    }
+  },
+  "2012-03-04": {
+    "CORS": {
+      "calibration": 286,
+      "calibration_centered": 286,
+      "centered": [
+        4.975418123486527,
+        4.975418123486527,
+        0.6303491294100367
+      ],
+      "choices": {
+        "coverage": "CRO1",
+        "elevation": "CRO1"
+      },
+      "fixed": [
+        4.975418123486527,
+        4.975418123486527,
+        0.6303491294100367
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": -2.4877090617432636,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 6.73,
+            "sensitivity": 0.24925925925925926,
+            "tie_probability": 0.73
+          },
+          "elevation": {
+            "cutoff": -2.4877090617432636,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 6.73,
+            "sensitivity": 0.24925925925925926,
+            "tie_probability": 0.73
+          },
+          "network": {
+            "cutoff": -0.17231691509188618,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 1.0,
+            "sensitivity": 0.037037037037037035,
+            "tie_probability": 0.45999999999999996
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": -2.4877090617432636,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 6.73,
+            "sensitivity": 0.24925925925925926,
+            "tie_probability": 0.73
+          },
+          "elevation": {
+            "cutoff": -2.4877090617432636,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 6.73,
+            "sensitivity": 0.24925925925925926,
+            "tie_probability": 0.73
+          },
+          "network": {
+            "cutoff": -0.17231691509188618,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 1.0,
+            "sensitivity": 0.037037037037037035,
+            "tie_probability": 0.45999999999999996
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 9.922105263157896,
+            "sensitivity": 0.3674853801169591,
+            "tie_probability": 0.07684210526315789
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 9.922105263157896,
+            "sensitivity": 0.3674853801169591,
+            "tie_probability": 0.07684210526315789
+          },
+          "network": {
+            "cutoff": -0.02157594985888528,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 3.0,
+            "sensitivity": 0.1111111111111111,
+            "tie_probability": 0.45999999999999996
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 3.230526315789474,
+            "sensitivity": 0.11964912280701755,
+            "tie_probability": 0.07684210526315789
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 3.230526315789474,
+            "sensitivity": 0.11964912280701755,
+            "tie_probability": 0.07684210526315789
+          },
+          "network": {
+            "cutoff": -0.05134195919100326,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 3.0,
+            "sensitivity": 0.1111111111111111,
+            "tie_probability": 0.45999999999999996
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 5.153684210526316,
+            "sensitivity": 0.19087719298245615,
+            "tie_probability": 0.07684210526315789
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 5.153684210526316,
+            "sensitivity": 0.19087719298245615,
+            "tie_probability": 0.07684210526315789
+          },
+          "network": {
+            "cutoff": -0.012789827134631393,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 3.0,
+            "sensitivity": 0.1111111111111111,
+            "tie_probability": 0.45999999999999996
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 27,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 27,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 27,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 27,
+              "network": 0
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 9,
+              "elevation": 9,
+              "n": 27,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 9,
+              "elevation": 9,
+              "n": 27,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 1
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 3,
+              "elevation": 3,
+              "n": 27,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 3,
+              "elevation": 3,
+              "n": 27,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 1
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 5,
+              "elevation": 5,
+              "n": 27,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 5,
+              "elevation": 5,
+              "n": 27,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 0,
+              "n": 146,
+              "network": 1
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    },
+    "EPN": {
+      "calibration": 286,
+      "calibration_centered": 286,
+      "centered": [
+        2.1771256289510066,
+        2.0926961604507395,
+        0.743544418001406
+      ],
+      "choices": {
+        "coverage": "EBRE",
+        "elevation": "NICO"
+      },
+      "fixed": [
+        2.1771256289510066,
+        2.0926961604507395,
+        0.743544418001406
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": -0.6202926855818982,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 18.0,
+            "sensitivity": 0.6666666666666666,
+            "tie_probability": 0.15333333333333332
+          },
+          "elevation": {
+            "cutoff": -0.17778481661257883,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 19.0,
+            "sensitivity": 0.7037037037037037,
+            "tie_probability": 0.48666666666666664
+          },
+          "network": {
+            "cutoff": -0.08703176542928703,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 19.0,
+            "sensitivity": 0.7037037037037037,
+            "tie_probability": 0.73
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": -0.6202926855818982,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 18.0,
+            "sensitivity": 0.6666666666666666,
+            "tie_probability": 0.15333333333333332
+          },
+          "elevation": {
+            "cutoff": -0.17778481661257883,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 19.0,
+            "sensitivity": 0.7037037037037037,
+            "tie_probability": 0.48666666666666664
+          },
+          "network": {
+            "cutoff": -0.08703176542928703,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 19.0,
+            "sensitivity": 0.7037037037037037,
+            "tie_probability": 0.73
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": -1.5568329433691084,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 18.0,
+            "sensitivity": 0.6666666666666666,
+            "tie_probability": 0.45999999999999996
+          },
+          "elevation": {
+            "cutoff": 0.3282563262860596,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 19.0,
+            "sensitivity": 0.7037037037037037,
+            "tie_probability": 0.45999999999999996
+          },
+          "network": {
+            "cutoff": -0.02731330693909817,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 19.0,
+            "sensitivity": 0.7037037037037037,
+            "tie_probability": 0.45999999999999996
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": -1.5568329433691084,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 3.0,
+            "sensitivity": 0.1111111111111111,
+            "tie_probability": 0.45999999999999996
+          },
+          "elevation": {
+            "cutoff": 0.0,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 2.0,
+            "sensitivity": 0.07407407407407407,
+            "tie_probability": 0.45999999999999996
+          },
+          "network": {
+            "cutoff": -0.22351661042320792,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 4.0,
+            "sensitivity": 0.14814814814814814,
+            "tie_probability": 0.45999999999999996
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": -1.5568329433691084,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 6.0,
+            "sensitivity": 0.2222222222222222,
+            "tie_probability": 0.45999999999999996
+          },
+          "elevation": {
+            "cutoff": 0.3282563262860596,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 2.0,
+            "sensitivity": 0.07407407407407407,
+            "tie_probability": 0.73
+          },
+          "network": {
+            "cutoff": -0.09193198895760113,
+            "expected_false_alarms": 1.46,
+            "expected_hits": 6.0,
+            "sensitivity": 0.2222222222222222,
+            "tie_probability": 0.45999999999999996
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 17,
+              "elevation": 18,
+              "n": 27,
+              "network": 19
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 17,
+              "elevation": 18,
+              "n": 27,
+              "network": 19
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 17,
+              "elevation": 18,
+              "n": 27,
+              "network": 19
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 17,
+              "elevation": 18,
+              "n": 27,
+              "network": 19
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 146,
+              "network": 0
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 11,
+              "elevation": 19,
+              "n": 27,
+              "network": 19
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 146,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 11,
+              "elevation": 19,
+              "n": 27,
+              "network": 19
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 146,
+              "network": 1
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 27,
+              "network": 3
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 1,
+              "n": 146,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 27,
+              "network": 3
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 1,
+              "n": 146,
+              "network": 1
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 3,
+              "elevation": 2,
+              "n": 27,
+              "network": 4
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 146,
+              "network": 1
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 3,
+              "elevation": 2,
+              "n": 27,
+              "network": 4
+            },
+            "quiet": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 146,
+              "network": 1
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    }
+  },
+  "2017-09-06": {
+    "CORS": {
+      "calibration": 336,
+      "calibration_centered": 336,
+      "centered": [
+        2.0518342687333324,
+        2.0518342687333324,
+        0.4763059784966709
+      ],
+      "choices": {
+        "coverage": "CRO1",
+        "elevation": "CRO1"
+      },
+      "fixed": [
+        2.0518342687333324,
+        2.0518342687333324,
+        0.4763059784966709
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": 6.155502806199998,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.04500000000000004
+          },
+          "elevation": {
+            "cutoff": 6.155502806199998,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.04500000000000004
+          },
+          "network": {
+            "cutoff": -0.1393037508506061,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": 6.155502806199998,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.04500000000000004
+          },
+          "elevation": {
+            "cutoff": 6.155502806199998,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.04500000000000004
+          },
+          "network": {
+            "cutoff": -0.1393037508506061,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": 2.051834268733332,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": 2.051834268733332,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "network": {
+            "cutoff": -0.19284661131415387,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": -1.2481704083693153,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": -1.2481704083693153,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "network": {
+            "cutoff": -0.19284661131415387,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": 2.051834268733332,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": 2.051834268733332,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "network": {
+            "cutoff": -0.16885083700869036,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 109,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 109,
+              "network": 0
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 109,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 6,
+              "elevation": 6,
+              "n": 109,
+              "network": 0
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 109,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 109,
+              "network": 0
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 109,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 1,
+              "n": 109,
+              "network": 0
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 109,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 109,
+              "network": 0
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    },
+    "EPN": {
+      "calibration": 336,
+      "calibration_centered": 336,
+      "centered": [
+        1.6030241258116298,
+        1.6738384487193096,
+        0.7291582734451524
+      ],
+      "choices": {
+        "coverage": "EBRE",
+        "elevation": "VILL"
+      },
+      "fixed": [
+        1.6172187986604705,
+        1.810123024865793,
+        0.8003618480035919
+      ],
+      "matched": {
+        "centered": {
+          "coverage": {
+            "cutoff": -0.0536065114934281,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": -0.21142131340516968,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.04500000000000004
+          },
+          "network": {
+            "cutoff": 0.0696914932472198,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "fixed": {
+          "coverage": {
+            "cutoff": -0.16031851207362813,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": -0.2550983411821677,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "network": {
+            "cutoff": -0.028989764221277525,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "guarded": {
+          "coverage": {
+            "cutoff": -0.30026403695648574,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": 0.3249815856253644,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "network": {
+            "cutoff": 0.08318077353972186,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "rank_limit": {
+          "coverage": {
+            "cutoff": -0.3677316873644967,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 0.0,
+            "sensitivity": 0.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": 0.09260754836948526,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          },
+          "network": {
+            "cutoff": 0.05666039793928246,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 1.0,
+            "sensitivity": 0.5,
+            "tie_probability": 0.09000000000000008
+          }
+        },
+        "two_hours": {
+          "coverage": {
+            "cutoff": -0.30026403695648574,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 1.0,
+            "sensitivity": 0.5,
+            "tie_probability": 0.09000000000000008
+          },
+          "elevation": {
+            "cutoff": 0.1624907928126822,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.36333333333333334
+          },
+          "network": {
+            "cutoff": 0.08318077353972186,
+            "expected_false_alarms": 1.09,
+            "expected_hits": 2.0,
+            "sensitivity": 1.0,
+            "tie_probability": 0.09000000000000008
+          }
+        }
+      },
+      "methods": {
+        "centered": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 109,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 109,
+              "network": 2
+            }
+          }
+        },
+        "fixed": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 109,
+              "network": 0
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 0,
+              "n": 109,
+              "network": 0
+            }
+          }
+        },
+        "guarded": {
+          "available": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 5,
+              "n": 109,
+              "network": 3
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 2,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 5,
+              "n": 109,
+              "network": 3
+            }
+          }
+        },
+        "rank_limit": {
+          "available": {
+            "high": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 4,
+              "n": 109,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 0,
+              "elevation": 2,
+              "n": 2,
+              "network": 1
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 4,
+              "n": 109,
+              "network": 2
+            }
+          }
+        },
+        "two_hours": {
+          "available": {
+            "high": {
+              "coverage": 1,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 5,
+              "n": 109,
+              "network": 2
+            }
+          },
+          "paired": {
+            "high": {
+              "coverage": 1,
+              "elevation": 2,
+              "n": 2,
+              "network": 2
+            },
+            "quiet": {
+              "coverage": 1,
+              "elevation": 5,
+              "n": 109,
+              "network": 2
+            }
+          }
+        }
+      },
+      "status": "EVALUATED"
+    }
+  }
+}

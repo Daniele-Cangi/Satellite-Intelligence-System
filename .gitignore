@@ -270,6 +270,10 @@ research/exploratory/results/*
 !research/exploratory/results/pnt_svn63_v1.json.gz
 !research/exploratory/results/pnt_svn63_daily_v1.json.gz
 !research/exploratory/results/pnt_solar_radio_v1.json.gz
+!research/exploratory/results/pnt_stability_scores_v1.json.gz
+!research/exploratory/results/pnt_alarm_stability_v1.json
+!research/exploratory/results/pnt_solar_transfer_v1.json
+!research/exploratory/results/pnt_alarm_strict_v1.json
 !research/exploratory/results/pnt_navigation_comparison_2024255_v1.json.gz
 !research/exploratory/results/pnt_close_reference_transfer_2024255_v1.json.gz
 !research/exploratory/results/pnt_internet_time_v1.json

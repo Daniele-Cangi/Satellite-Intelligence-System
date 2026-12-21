@@ -1,0 +1,4779 @@
+{
+  "epn": {
+    "observed": 53280,
+    "observed_quiet": 49623,
+    "requested": 55440,
+    "requested_quiet": 51651,
+    "scores": {
+      "BOR100POL_R": {
+        "calibration": {
+          "alarms": 160,
+          "daily_p95": 0.01565793947636858,
+          "days": 25,
+          "fraction": 0.009437857606323364,
+          "quiet": 16953,
+          "runs": 147,
+          "worst_day": 0.0167427701674277
+        },
+        "center": 0.0,
+        "fixed_cutoff": 2.6136516929718105,
+        "methods": {
+          "centered": {
+            "early": {
+              "available": {
+                "alarms": 54,
+                "daily_p95": 0.0117096018735363,
+                "days": 24,
+                "fraction": 0.005097706032285472,
+                "quiet": 10593,
+                "runs": 48,
+                "worst_day": 0.015486725663716814
+              },
+              "paired": {
+                "alarms": 54,
+                "daily_p95": 0.0117096018735363,
+                "days": 24,
+                "fraction": 0.005097706032285472,
+                "quiet": 10593,
+                "runs": 48,
+                "worst_day": 0.015486725663716814
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 190,
+                "daily_p95": 0.012216504375693323,
+                "days": 74,
+                "fraction": 0.005829830321254334,
+                "quiet": 32591,
+                "runs": 174,
+                "worst_day": 0.0182648401826484
+              },
+              "paired": {
+                "alarms": 190,
+                "daily_p95": 0.012216504375693323,
+                "days": 74,
+                "fraction": 0.005829830321254334,
+                "quiet": 32591,
+                "runs": 174,
+                "worst_day": 0.0182648401826484
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 60,
+                "daily_p95": 0.010820000871877586,
+                "days": 25,
+                "fraction": 0.005526388505111909,
+                "quiet": 10857,
+                "runs": 60,
+                "worst_day": 0.01545253863134658
+              },
+              "paired": {
+                "alarms": 60,
+                "daily_p95": 0.010820000871877586,
+                "days": 25,
+                "fraction": 0.005526388505111909,
+                "quiet": 10857,
+                "runs": 60,
+                "worst_day": 0.01545253863134658
+              }
+            },
+            "max_abs_period_error": 0.004902293967714529,
+            "summer": {
+              "available": {
+                "alarms": 76,
+                "daily_p95": 0.012728958961279846,
+                "days": 25,
+                "fraction": 0.006821649762139844,
+                "quiet": 11141,
+                "runs": 66,
+                "worst_day": 0.0182648401826484
+              },
+              "paired": {
+                "alarms": 76,
+                "daily_p95": 0.012728958961279846,
+                "days": 25,
+                "fraction": 0.006821649762139844,
+                "quiet": 11141,
+                "runs": 66,
+                "worst_day": 0.0182648401826484
+              }
+            }
+          },
+          "fixed": {
+            "early": {
+              "available": {
+                "alarms": 104,
+                "daily_p95": 0.011704778533046294,
+                "days": 24,
+                "fraction": 0.006462437084446654,
+                "quiet": 16093,
+                "runs": 95,
+                "worst_day": 0.014450867052023121
+              },
+              "paired": {
+                "alarms": 57,
+                "daily_p95": 0.011358313817330207,
+                "days": 24,
+                "fraction": 0.0053809119229679975,
+                "quiet": 10593,
+                "runs": 51,
+                "worst_day": 0.017699115044247787
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 296,
+                "daily_p95": 0.011620022714559353,
+                "days": 74,
+                "fraction": 0.005964975918424924,
+                "quiet": 49623,
+                "runs": 273,
+                "worst_day": 0.016897081413210446
+              },
+              "paired": {
+                "alarms": 197,
+                "daily_p95": 0.012640687697778354,
+                "days": 74,
+                "fraction": 0.006044613543616336,
+                "quiet": 32591,
+                "runs": 183,
+                "worst_day": 0.02054794520547945
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 93,
+                "daily_p95": 0.008992808984729192,
+                "days": 25,
+                "fraction": 0.005580558055805581,
+                "quiet": 16665,
+                "runs": 92,
+                "worst_day": 0.010479041916167664
+              },
+              "paired": {
+                "alarms": 69,
+                "daily_p95": 0.01305908067725834,
+                "days": 25,
+                "fraction": 0.0063553467808786955,
+                "quiet": 10857,
+                "runs": 69,
+                "worst_day": 0.013953488372093023
+              }
+            },
+            "max_abs_period_error": 0.004619088077032003,
+            "summer": {
+              "available": {
+                "alarms": 99,
+                "daily_p95": 0.012440635969440422,
+                "days": 25,
+                "fraction": 0.005870145271271865,
+                "quiet": 16865,
+                "runs": 86,
+                "worst_day": 0.016897081413210446
+              },
+              "paired": {
+                "alarms": 71,
+                "daily_p95": 0.011003555143365021,
+                "days": 25,
+                "fraction": 0.006372857014630644,
+                "quiet": 11141,
+                "runs": 63,
+                "worst_day": 0.02054794520547945
+              }
+            }
+          },
+          "guarded": {
+            "early": {
+              "available": {
+                "alarms": 97,
+                "daily_p95": 0.01871659462106854,
+                "days": 24,
+                "fraction": 0.009156990465401681,
+                "quiet": 10593,
+                "runs": 85,
+                "worst_day": 0.02197802197802198
+              },
+              "paired": {
+                "alarms": 97,
+                "daily_p95": 0.01871659462106854,
+                "days": 24,
+                "fraction": 0.009156990465401681,
+                "quiet": 10593,
+                "runs": 85,
+                "worst_day": 0.02197802197802198
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 429,
+                "daily_p95": 0.023060099402943776,
+                "days": 74,
+                "fraction": 0.01316314319904268,
+                "quiet": 32591,
+                "runs": 388,
+                "worst_day": 0.026570048309178744
+              },
+              "paired": {
+                "alarms": 429,
+                "daily_p95": 0.023060099402943776,
+                "days": 74,
+                "fraction": 0.01316314319904268,
+                "quiet": 32591,
+                "runs": 388,
+                "worst_day": 0.026570048309178744
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 162,
+                "daily_p95": 0.023677943431311767,
+                "days": 25,
+                "fraction": 0.014921248963802156,
+                "quiet": 10857,
+                "runs": 153,
+                "worst_day": 0.02558139534883721
+              },
+              "paired": {
+                "alarms": 162,
+                "daily_p95": 0.023677943431311767,
+                "days": 25,
+                "fraction": 0.014921248963802156,
+                "quiet": 10857,
+                "runs": 153,
+                "worst_day": 0.02558139534883721
+              }
+            },
+            "max_abs_period_error": 0.005258953415312809,
+            "summer": {
+              "available": {
+                "alarms": 170,
+                "daily_p95": 0.023084045508242782,
+                "days": 25,
+                "fraction": 0.015258953415312809,
+                "quiet": 11141,
+                "runs": 150,
+                "worst_day": 0.026570048309178744
+              },
+              "paired": {
+                "alarms": 170,
+                "daily_p95": 0.023084045508242782,
+                "days": 25,
+                "fraction": 0.015258953415312809,
+                "quiet": 11141,
+                "runs": 150,
+                "worst_day": 0.026570048309178744
+              }
+            }
+          },
+          "monthly": {
+            "early": {
+              "available": {
+                "alarms": 138,
+                "daily_p95": 0.014947512710945743,
+                "days": 24,
+                "fraction": 0.008575156900515753,
+                "quiet": 16093,
+                "runs": 124,
+                "worst_day": 0.017341040462427744
+              },
+              "paired": {
+                "alarms": 74,
+                "daily_p95": 0.013700234192037466,
+                "days": 24,
+                "fraction": 0.0069857453035023125,
+                "quiet": 10593,
+                "runs": 67,
+                "worst_day": 0.01991150442477876
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 463,
+                "daily_p95": 0.016789004341759752,
+                "days": 74,
+                "fraction": 0.00933035084537412,
+                "quiet": 49623,
+                "runs": 422,
+                "worst_day": 0.030346820809248554
+              },
+              "paired": {
+                "alarms": 311,
+                "daily_p95": 0.020268059271455027,
+                "days": 74,
+                "fraction": 0.009542511736368936,
+                "quiet": 32591,
+                "runs": 283,
+                "worst_day": 0.035398230088495575
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 163,
+                "daily_p95": 0.016457234784163017,
+                "days": 25,
+                "fraction": 0.00978097809780978,
+                "quiet": 16665,
+                "runs": 154,
+                "worst_day": 0.030346820809248554
+              },
+              "paired": {
+                "alarms": 125,
+                "daily_p95": 0.02184609066173828,
+                "days": 25,
+                "fraction": 0.011513309385649812,
+                "quiet": 10857,
+                "runs": 117,
+                "worst_day": 0.035398230088495575
+              }
+            },
+            "max_abs_period_error": 0.0030142546964976877,
+            "summer": {
+              "available": {
+                "alarms": 162,
+                "daily_p95": 0.018240879560219886,
+                "days": 25,
+                "fraction": 0.009605692262081232,
+                "quiet": 16865,
+                "runs": 144,
+                "worst_day": 0.019969278033794162
+              },
+              "paired": {
+                "alarms": 112,
+                "daily_p95": 0.01719344242684039,
+                "days": 25,
+                "fraction": 0.010052957544206086,
+                "quiet": 11141,
+                "runs": 99,
+                "worst_day": 0.0228310502283105
+              }
+            }
+          },
+          "rank_limit": {
+            "early": {
+              "available": {
+                "alarms": 71,
+                "daily_p95": 0.011030250103097786,
+                "days": 24,
+                "fraction": 0.006702539412819787,
+                "quiet": 10593,
+                "runs": 64,
+                "worst_day": 0.012861736334405145
+              },
+              "paired": {
+                "alarms": 71,
+                "daily_p95": 0.011030250103097786,
+                "days": 24,
+                "fraction": 0.006702539412819787,
+                "quiet": 10593,
+                "runs": 64,
+                "worst_day": 0.012861736334405145
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 284,
+                "daily_p95": 0.014930875576036855,
+                "days": 74,
+                "fraction": 0.008714062164401215,
+                "quiet": 32591,
+                "runs": 267,
+                "worst_day": 0.019704433497536946
+              },
+              "paired": {
+                "alarms": 284,
+                "daily_p95": 0.014930875576036855,
+                "days": 74,
+                "fraction": 0.008714062164401215,
+                "quiet": 32591,
+                "runs": 267,
+                "worst_day": 0.019704433497536946
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 105,
+                "daily_p95": 0.015807478551772506,
+                "days": 25,
+                "fraction": 0.009671179883945842,
+                "quiet": 10857,
+                "runs": 102,
+                "worst_day": 0.019704433497536946
+              },
+              "paired": {
+                "alarms": 105,
+                "daily_p95": 0.015807478551772506,
+                "days": 25,
+                "fraction": 0.009671179883945842,
+                "quiet": 10857,
+                "runs": 102,
+                "worst_day": 0.019704433497536946
+              }
+            },
+            "max_abs_period_error": 0.0032974605871802136,
+            "summer": {
+              "available": {
+                "alarms": 108,
+                "daily_p95": 0.015760368663594464,
+                "days": 25,
+                "fraction": 0.009693923346198726,
+                "quiet": 11141,
+                "runs": 101,
+                "worst_day": 0.016166281755196306
+              },
+              "paired": {
+                "alarms": 108,
+                "daily_p95": 0.015760368663594464,
+                "days": 25,
+                "fraction": 0.009693923346198726,
+                "quiet": 11141,
+                "runs": 101,
+                "worst_day": 0.016166281755196306
+              }
+            }
+          },
+          "two_hours": {
+            "early": {
+              "available": {
+                "alarms": 109,
+                "daily_p95": 0.01871659462106854,
+                "days": 24,
+                "fraction": 0.010289814028131785,
+                "quiet": 10593,
+                "runs": 99,
+                "worst_day": 0.02197802197802198
+              },
+              "paired": {
+                "alarms": 109,
+                "daily_p95": 0.01871659462106854,
+                "days": 24,
+                "fraction": 0.010289814028131785,
+                "quiet": 10593,
+                "runs": 99,
+                "worst_day": 0.02197802197802198
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 424,
+                "daily_p95": 0.021296958855098386,
+                "days": 74,
+                "fraction": 0.01300972661164125,
+                "quiet": 32591,
+                "runs": 395,
+                "worst_day": 0.022172949002217297
+              },
+              "paired": {
+                "alarms": 424,
+                "daily_p95": 0.021296958855098386,
+                "days": 74,
+                "fraction": 0.01300972661164125,
+                "quiet": 32591,
+                "runs": 395,
+                "worst_day": 0.022172949002217297
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 153,
+                "daily_p95": 0.02184609066173828,
+                "days": 25,
+                "fraction": 0.014092290688035369,
+                "quiet": 10857,
+                "runs": 148,
+                "worst_day": 0.022167487684729065
+              },
+              "paired": {
+                "alarms": 153,
+                "daily_p95": 0.02184609066173828,
+                "days": 25,
+                "fraction": 0.014092290688035369,
+                "quiet": 10857,
+                "runs": 148,
+                "worst_day": 0.022167487684729065
+              }
+            },
+            "max_abs_period_error": 0.004540885019298087,
+            "summer": {
+              "available": {
+                "alarms": 162,
+                "daily_p95": 0.020210434971255013,
+                "days": 25,
+                "fraction": 0.014540885019298087,
+                "quiet": 11141,
+                "runs": 148,
+                "worst_day": 0.022172949002217297
+              },
+              "paired": {
+                "alarms": 162,
+                "daily_p95": 0.020210434971255013,
+                "days": 25,
+                "fraction": 0.014540885019298087,
+                "quiet": 11141,
+                "runs": 148,
+                "worst_day": 0.022172949002217297
+              }
+            }
+          }
+        },
+        "numerical_step": {
+          "blocks": 38,
+          "days": [
+            99,
+            102,
+            109,
+            113,
+            123,
+            130,
+            137,
+            151,
+            155,
+            158,
+            169,
+            172,
+            176,
+            186,
+            190,
+            200,
+            204,
+            207,
+            214,
+            221,
+            225,
+            228,
+            232,
+            249,
+            253,
+            256,
+            267,
+            277,
+            281,
+            302,
+            319,
+            337,
+            340,
+            344,
+            347,
+            351,
+            354,
+            361
+          ],
+          "methods": {
+            "centered": {
+              "synthetic": {
+                "first": 26,
+                "first_five_min": 249,
+                "last": 22,
+                "last_five_min": 219,
+                "total": 1372
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 3,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 9
+              }
+            },
+            "fixed": {
+              "synthetic": {
+                "first": 26,
+                "first_five_min": 255,
+                "last": 27,
+                "last_five_min": 270,
+                "total": 1527
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 3,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 9
+              }
+            },
+            "guarded": {
+              "synthetic": {
+                "first": 25,
+                "first_five_min": 270,
+                "last": 29,
+                "last_five_min": 279,
+                "total": 1648
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 4,
+                "last": 0,
+                "last_five_min": 2,
+                "total": 19
+              }
+            },
+            "monthly": {
+              "synthetic": {
+                "first": 28,
+                "first_five_min": 278,
+                "last": 29,
+                "last_five_min": 300,
+                "total": 1706
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 5,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 13
+              }
+            },
+            "rank_limit": {
+              "synthetic": {
+                "first": 24,
+                "first_five_min": 130,
+                "last": 1,
+                "last_five_min": 13,
+                "total": 241
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 4,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 9
+              }
+            },
+            "two_hours": {
+              "synthetic": {
+                "first": 27,
+                "first_five_min": 175,
+                "last": 1,
+                "last_five_min": 27,
+                "total": 353
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 6,
+                "last": 0,
+                "last_five_min": 4,
+                "total": 19
+              }
+            }
+          }
+        },
+        "residual_cutoff": 2.613651692971811,
+        "scale": 0.29651999999999895
+      },
+      "ONSA00SWE_R": {
+        "calibration": {
+          "alarms": 164,
+          "daily_p95": 0.017861011690686445,
+          "days": 25,
+          "fraction": 0.009673804046481448,
+          "quiet": 16953,
+          "runs": 143,
+          "worst_day": 0.02167630057803468
+        },
+        "center": 0.0,
+        "fixed_cutoff": 2.363960402204044,
+        "methods": {
+          "centered": {
+            "early": {
+              "available": {
+                "alarms": 166,
+                "daily_p95": 0.03154664638508399,
+                "days": 24,
+                "fraction": 0.015670725951099782,
+                "quiet": 10593,
+                "runs": 145,
+                "worst_day": 0.03736263736263736
+              },
+              "paired": {
+                "alarms": 166,
+                "daily_p95": 0.03154664638508399,
+                "days": 24,
+                "fraction": 0.015670725951099782,
+                "quiet": 10593,
+                "runs": 145,
+                "worst_day": 0.03736263736263736
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 410,
+                "daily_p95": 0.028289005354434685,
+                "days": 74,
+                "fraction": 0.012580160166917247,
+                "quiet": 32591,
+                "runs": 368,
+                "worst_day": 0.06153846153846154
+              },
+              "paired": {
+                "alarms": 410,
+                "daily_p95": 0.028289005354434685,
+                "days": 74,
+                "fraction": 0.012580160166917247,
+                "quiet": 32591,
+                "runs": 368,
+                "worst_day": 0.06153846153846154
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 88,
+                "daily_p95": 0.01842354393908211,
+                "days": 25,
+                "fraction": 0.008105369807497468,
+                "quiet": 10857,
+                "runs": 88,
+                "worst_day": 0.018691588785046728
+              },
+              "paired": {
+                "alarms": 88,
+                "daily_p95": 0.01842354393908211,
+                "days": 25,
+                "fraction": 0.008105369807497468,
+                "quiet": 10857,
+                "runs": 88,
+                "worst_day": 0.018691588785046728
+              }
+            },
+            "max_abs_period_error": 0.005670725951099782,
+            "summer": {
+              "available": {
+                "alarms": 156,
+                "daily_p95": 0.027764001128064483,
+                "days": 25,
+                "fraction": 0.014002333722287048,
+                "quiet": 11141,
+                "runs": 135,
+                "worst_day": 0.06153846153846154
+              },
+              "paired": {
+                "alarms": 156,
+                "daily_p95": 0.027764001128064483,
+                "days": 25,
+                "fraction": 0.014002333722287048,
+                "quiet": 11141,
+                "runs": 135,
+                "worst_day": 0.06153846153846154
+              }
+            }
+          },
+          "fixed": {
+            "early": {
+              "available": {
+                "alarms": 222,
+                "daily_p95": 0.02336130180523773,
+                "days": 24,
+                "fraction": 0.013794817622568819,
+                "quiet": 16093,
+                "runs": 196,
+                "worst_day": 0.027338129496402876
+              },
+              "paired": {
+                "alarms": 162,
+                "daily_p95": 0.03154664638508399,
+                "days": 24,
+                "fraction": 0.015293118096856415,
+                "quiet": 10593,
+                "runs": 141,
+                "worst_day": 0.03736263736263736
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 554,
+                "daily_p95": 0.022205537404708042,
+                "days": 74,
+                "fraction": 0.011164177901376377,
+                "quiet": 49623,
+                "runs": 498,
+                "worst_day": 0.041791044776119404
+              },
+              "paired": {
+                "alarms": 396,
+                "daily_p95": 0.02766306979317977,
+                "days": 74,
+                "fraction": 0.012150593722193244,
+                "quiet": 32591,
+                "runs": 356,
+                "worst_day": 0.05934065934065934
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 123,
+                "daily_p95": 0.014007321881160235,
+                "days": 25,
+                "fraction": 0.007380738073807381,
+                "quiet": 16665,
+                "runs": 120,
+                "worst_day": 0.016417910447761194
+              },
+              "paired": {
+                "alarms": 89,
+                "daily_p95": 0.017430320072781405,
+                "days": 25,
+                "fraction": 0.008197476282582666,
+                "quiet": 10857,
+                "runs": 89,
+                "worst_day": 0.018604651162790697
+              }
+            },
+            "max_abs_period_error": 0.005293118096856415,
+            "summer": {
+              "available": {
+                "alarms": 209,
+                "daily_p95": 0.018800017284590777,
+                "days": 25,
+                "fraction": 0.012392528906018382,
+                "quiet": 16865,
+                "runs": 182,
+                "worst_day": 0.041791044776119404
+              },
+              "paired": {
+                "alarms": 145,
+                "daily_p95": 0.023356769845669097,
+                "days": 25,
+                "fraction": 0.013014989677766807,
+                "quiet": 11141,
+                "runs": 126,
+                "worst_day": 0.05934065934065934
+              }
+            }
+          },
+          "guarded": {
+            "early": {
+              "available": {
+                "alarms": 151,
+                "daily_p95": 0.028251456882661494,
+                "days": 24,
+                "fraction": 0.014254696497687153,
+                "quiet": 10593,
+                "runs": 126,
+                "worst_day": 0.03747072599531616
+              },
+              "paired": {
+                "alarms": 151,
+                "daily_p95": 0.028251456882661494,
+                "days": 24,
+                "fraction": 0.014254696497687153,
+                "quiet": 10593,
+                "runs": 126,
+                "worst_day": 0.03747072599531616
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 453,
+                "daily_p95": 0.027187007253232406,
+                "days": 74,
+                "fraction": 0.013899542818569545,
+                "quiet": 32591,
+                "runs": 405,
+                "worst_day": 0.03747072599531616
+              },
+              "paired": {
+                "alarms": 453,
+                "daily_p95": 0.027187007253232406,
+                "days": 74,
+                "fraction": 0.013899542818569545,
+                "quiet": 32591,
+                "runs": 405,
+                "worst_day": 0.03747072599531616
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 148,
+                "daily_p95": 0.019614969967657474,
+                "days": 25,
+                "fraction": 0.013631758312609377,
+                "quiet": 10857,
+                "runs": 141,
+                "worst_day": 0.026373626373626374
+              },
+              "paired": {
+                "alarms": 148,
+                "daily_p95": 0.019614969967657474,
+                "days": 25,
+                "fraction": 0.013631758312609377,
+                "quiet": 10857,
+                "runs": 141,
+                "worst_day": 0.026373626373626374
+              }
+            },
+            "max_abs_period_error": 0.004254696497687152,
+            "summer": {
+              "available": {
+                "alarms": 154,
+                "daily_p95": 0.028995993309215363,
+                "days": 25,
+                "fraction": 0.013822816623283368,
+                "quiet": 11141,
+                "runs": 138,
+                "worst_day": 0.0365296803652968
+              },
+              "paired": {
+                "alarms": 154,
+                "daily_p95": 0.028995993309215363,
+                "days": 25,
+                "fraction": 0.013822816623283368,
+                "quiet": 11141,
+                "runs": 138,
+                "worst_day": 0.0365296803652968
+              }
+            }
+          },
+          "monthly": {
+            "early": {
+              "available": {
+                "alarms": 177,
+                "daily_p95": 0.022947554999478675,
+                "days": 24,
+                "fraction": 0.010998570807183248,
+                "quiet": 16093,
+                "runs": 160,
+                "worst_day": 0.024922118380062305
+              },
+              "paired": {
+                "alarms": 140,
+                "daily_p95": 0.029992144191148127,
+                "days": 24,
+                "fraction": 0.013216274898517889,
+                "quiet": 10593,
+                "runs": 123,
+                "worst_day": 0.03076923076923077
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 514,
+                "daily_p95": 0.022144719007402766,
+                "days": 74,
+                "fraction": 0.010358100074562199,
+                "quiet": 49623,
+                "runs": 468,
+                "worst_day": 0.03880597014925373
+              },
+              "paired": {
+                "alarms": 380,
+                "daily_p95": 0.026855793286285047,
+                "days": 74,
+                "fraction": 0.011659660642508668,
+                "quiet": 32591,
+                "runs": 344,
+                "worst_day": 0.05714285714285714
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 162,
+                "daily_p95": 0.019902623355860762,
+                "days": 25,
+                "fraction": 0.00972097209720972,
+                "quiet": 16665,
+                "runs": 157,
+                "worst_day": 0.0239880059970015
+              },
+              "paired": {
+                "alarms": 115,
+                "daily_p95": 0.025148096936176388,
+                "days": 25,
+                "fraction": 0.010592244634797826,
+                "quiet": 10857,
+                "runs": 114,
+                "worst_day": 0.02654867256637168
+              }
+            },
+            "max_abs_period_error": 0.0032162748985178884,
+            "summer": {
+              "available": {
+                "alarms": 175,
+                "daily_p95": 0.0163940022469968,
+                "days": 25,
+                "fraction": 0.010376519418914912,
+                "quiet": 16865,
+                "runs": 151,
+                "worst_day": 0.03880597014925373
+              },
+              "paired": {
+                "alarms": 125,
+                "daily_p95": 0.01985879744435044,
+                "days": 25,
+                "fraction": 0.011219818687730006,
+                "quiet": 11141,
+                "runs": 107,
+                "worst_day": 0.05714285714285714
+              }
+            }
+          },
+          "rank_limit": {
+            "early": {
+              "available": {
+                "alarms": 94,
+                "daily_p95": 0.01881806866507623,
+                "days": 24,
+                "fraction": 0.008873784574719153,
+                "quiet": 10593,
+                "runs": 87,
+                "worst_day": 0.019867549668874173
+              },
+              "paired": {
+                "alarms": 94,
+                "daily_p95": 0.01881806866507623,
+                "days": 24,
+                "fraction": 0.008873784574719153,
+                "quiet": 10593,
+                "runs": 87,
+                "worst_day": 0.019867549668874173
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 296,
+                "daily_p95": 0.01574985730593607,
+                "days": 74,
+                "fraction": 0.009082261974164646,
+                "quiet": 32591,
+                "runs": 285,
+                "worst_day": 0.019867549668874173
+              },
+              "paired": {
+                "alarms": 296,
+                "daily_p95": 0.01574985730593607,
+                "days": 74,
+                "fraction": 0.009082261974164646,
+                "quiet": 32591,
+                "runs": 285,
+                "worst_day": 0.019867549668874173
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 98,
+                "daily_p95": 0.012955917624679509,
+                "days": 25,
+                "fraction": 0.009026434558349452,
+                "quiet": 10857,
+                "runs": 98,
+                "worst_day": 0.014018691588785047
+              },
+              "paired": {
+                "alarms": 98,
+                "daily_p95": 0.012955917624679509,
+                "days": 25,
+                "fraction": 0.009026434558349452,
+                "quiet": 10857,
+                "runs": 98,
+                "worst_day": 0.014018691588785047
+              }
+            },
+            "max_abs_period_error": 0.0011262154252808469,
+            "summer": {
+              "available": {
+                "alarms": 104,
+                "daily_p95": 0.015604212860310421,
+                "days": 25,
+                "fraction": 0.009334889148191364,
+                "quiet": 11141,
+                "runs": 100,
+                "worst_day": 0.01598173515981735
+              },
+              "paired": {
+                "alarms": 104,
+                "daily_p95": 0.015604212860310421,
+                "days": 25,
+                "fraction": 0.009334889148191364,
+                "quiet": 11141,
+                "runs": 100,
+                "worst_day": 0.01598173515981735
+              }
+            }
+          },
+          "two_hours": {
+            "early": {
+              "available": {
+                "alarms": 141,
+                "daily_p95": 0.02192835387151759,
+                "days": 24,
+                "fraction": 0.013310676862078732,
+                "quiet": 10593,
+                "runs": 128,
+                "worst_day": 0.022508038585209004
+              },
+              "paired": {
+                "alarms": 141,
+                "daily_p95": 0.02192835387151759,
+                "days": 24,
+                "fraction": 0.013310676862078732,
+                "quiet": 10593,
+                "runs": 128,
+                "worst_day": 0.022508038585209004
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 432,
+                "daily_p95": 0.022011983601387577,
+                "days": 74,
+                "fraction": 0.013255193151483538,
+                "quiet": 32591,
+                "runs": 404,
+                "worst_day": 0.02412280701754386
+              },
+              "paired": {
+                "alarms": 432,
+                "daily_p95": 0.022011983601387577,
+                "days": 74,
+                "fraction": 0.013255193151483538,
+                "quiet": 32591,
+                "runs": 404,
+                "worst_day": 0.02412280701754386
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 143,
+                "daily_p95": 0.019555366966220615,
+                "days": 25,
+                "fraction": 0.013171225937183385,
+                "quiet": 10857,
+                "runs": 137,
+                "worst_day": 0.02197802197802198
+              },
+              "paired": {
+                "alarms": 143,
+                "daily_p95": 0.019555366966220615,
+                "days": 25,
+                "fraction": 0.013171225937183385,
+                "quiet": 10857,
+                "runs": 137,
+                "worst_day": 0.02197802197802198
+              }
+            },
+            "max_abs_period_error": 0.0033106768620787316,
+            "summer": {
+              "available": {
+                "alarms": 148,
+                "daily_p95": 0.022550554468362682,
+                "days": 25,
+                "fraction": 0.013284265326272327,
+                "quiet": 11141,
+                "runs": 139,
+                "worst_day": 0.02412280701754386
+              },
+              "paired": {
+                "alarms": 148,
+                "daily_p95": 0.022550554468362682,
+                "days": 25,
+                "fraction": 0.013284265326272327,
+                "quiet": 11141,
+                "runs": 139,
+                "worst_day": 0.02412280701754386
+              }
+            }
+          }
+        },
+        "numerical_step": {
+          "blocks": 38,
+          "days": [
+            99,
+            102,
+            109,
+            113,
+            123,
+            130,
+            137,
+            151,
+            155,
+            158,
+            169,
+            172,
+            176,
+            186,
+            190,
+            200,
+            204,
+            207,
+            214,
+            221,
+            225,
+            228,
+            232,
+            249,
+            253,
+            256,
+            267,
+            277,
+            281,
+            302,
+            319,
+            337,
+            340,
+            344,
+            347,
+            351,
+            354,
+            361
+          ],
+          "methods": {
+            "centered": {
+              "synthetic": {
+                "first": 32,
+                "first_five_min": 308,
+                "last": 24,
+                "last_five_min": 253,
+                "total": 1650
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 1,
+                "last": 0,
+                "last_five_min": 4,
+                "total": 17
+              }
+            },
+            "fixed": {
+              "synthetic": {
+                "first": 30,
+                "first_five_min": 298,
+                "last": 29,
+                "last_five_min": 301,
+                "total": 1730
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 2,
+                "last": 0,
+                "last_five_min": 4,
+                "total": 16
+              }
+            },
+            "guarded": {
+              "synthetic": {
+                "first": 34,
+                "first_five_min": 300,
+                "last": 28,
+                "last_five_min": 288,
+                "total": 1700
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 3,
+                "last": 0,
+                "last_five_min": 3,
+                "total": 21
+              }
+            },
+            "monthly": {
+              "synthetic": {
+                "first": 32,
+                "first_five_min": 292,
+                "last": 28,
+                "last_five_min": 297,
+                "total": 1709
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 1,
+                "last": 0,
+                "last_five_min": 4,
+                "total": 16
+              }
+            },
+            "rank_limit": {
+              "synthetic": {
+                "first": 32,
+                "first_five_min": 149,
+                "last": 0,
+                "last_five_min": 10,
+                "total": 272
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 2,
+                "last": 0,
+                "last_five_min": 1,
+                "total": 13
+              }
+            },
+            "two_hours": {
+              "synthetic": {
+                "first": 35,
+                "first_five_min": 197,
+                "last": 0,
+                "last_five_min": 18,
+                "total": 372
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 3,
+                "last": 0,
+                "last_five_min": 1,
+                "total": 20
+              }
+            }
+          }
+        },
+        "residual_cutoff": 2.299105521485153,
+        "scale": 0.2312855999999982
+      },
+      "WARN00DEU_R": {
+        "calibration": {
+          "alarms": 66,
+          "daily_p95": 0.010451562432091773,
+          "days": 25,
+          "fraction": 0.003893116262608388,
+          "quiet": 16953,
+          "runs": 63,
+          "worst_day": 0.01300578034682081
+        },
+        "center": 0.0,
+        "fixed_cutoff": 2.697963037906381,
+        "methods": {
+          "centered": {
+            "early": {
+              "available": {
+                "alarms": 76,
+                "daily_p95": 0.01581740575659137,
+                "days": 24,
+                "fraction": 0.007174549230623997,
+                "quiet": 10593,
+                "runs": 74,
+                "worst_day": 0.01873536299765808
+              },
+              "paired": {
+                "alarms": 76,
+                "daily_p95": 0.01581740575659137,
+                "days": 24,
+                "fraction": 0.007174549230623997,
+                "quiet": 10593,
+                "runs": 74,
+                "worst_day": 0.01873536299765808
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 259,
+                "daily_p95": 0.017687454418192586,
+                "days": 74,
+                "fraction": 0.007946979227394065,
+                "quiet": 32591,
+                "runs": 245,
+                "worst_day": 0.024229074889867842
+              },
+              "paired": {
+                "alarms": 259,
+                "daily_p95": 0.017687454418192586,
+                "days": 74,
+                "fraction": 0.007946979227394065,
+                "quiet": 32591,
+                "runs": 245,
+                "worst_day": 0.024229074889867842
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 89,
+                "daily_p95": 0.017492574153871895,
+                "days": 25,
+                "fraction": 0.008197476282582666,
+                "quiet": 10857,
+                "runs": 83,
+                "worst_day": 0.024229074889867842
+              },
+              "paired": {
+                "alarms": 89,
+                "daily_p95": 0.017492574153871895,
+                "days": 25,
+                "fraction": 0.008197476282582666,
+                "quiet": 10857,
+                "runs": 83,
+                "worst_day": 0.024229074889867842
+              }
+            },
+            "max_abs_period_error": 0.002825450769376003,
+            "summer": {
+              "available": {
+                "alarms": 94,
+                "daily_p95": 0.01720495839701137,
+                "days": 25,
+                "fraction": 0.008437303653172966,
+                "quiet": 11141,
+                "runs": 88,
+                "worst_day": 0.022123893805309734
+              },
+              "paired": {
+                "alarms": 94,
+                "daily_p95": 0.01720495839701137,
+                "days": 25,
+                "fraction": 0.008437303653172966,
+                "quiet": 11141,
+                "runs": 88,
+                "worst_day": 0.022123893805309734
+              }
+            }
+          },
+          "fixed": {
+            "early": {
+              "available": {
+                "alarms": 52,
+                "daily_p95": 0.00595952023988006,
+                "days": 24,
+                "fraction": 0.003231218542223327,
+                "quiet": 16093,
+                "runs": 51,
+                "worst_day": 0.010263929618768328
+              },
+              "paired": {
+                "alarms": 38,
+                "daily_p95": 0.00871152182627592,
+                "days": 24,
+                "fraction": 0.0035872746153119985,
+                "quiet": 10593,
+                "runs": 37,
+                "worst_day": 0.00936768149882904
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 202,
+                "daily_p95": 0.010106118993402231,
+                "days": 74,
+                "fraction": 0.004070693025411604,
+                "quiet": 49623,
+                "runs": 190,
+                "worst_day": 0.011940298507462687
+              },
+              "paired": {
+                "alarms": 130,
+                "daily_p95": 0.01107053156211369,
+                "days": 74,
+                "fraction": 0.003988831272437176,
+                "quiet": 32591,
+                "runs": 123,
+                "worst_day": 0.015486725663716814
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 72,
+                "daily_p95": 0.008655513554649002,
+                "days": 25,
+                "fraction": 0.00432043204320432,
+                "quiet": 16665,
+                "runs": 65,
+                "worst_day": 0.010115606936416185
+              },
+              "paired": {
+                "alarms": 48,
+                "daily_p95": 0.010611672059568821,
+                "days": 25,
+                "fraction": 0.004421110804089527,
+                "quiet": 10857,
+                "runs": 44,
+                "worst_day": 0.011086474501108648
+              }
+            },
+            "max_abs_period_error": 0.006412725384688001,
+            "summer": {
+              "available": {
+                "alarms": 78,
+                "daily_p95": 0.011268756933496814,
+                "days": 25,
+                "fraction": 0.0046249629410020756,
+                "quiet": 16865,
+                "runs": 74,
+                "worst_day": 0.011940298507462687
+              },
+              "paired": {
+                "alarms": 44,
+                "daily_p95": 0.013233389127428863,
+                "days": 25,
+                "fraction": 0.003949376178080962,
+                "quiet": 11141,
+                "runs": 42,
+                "worst_day": 0.015486725663716814
+              }
+            }
+          },
+          "guarded": {
+            "early": {
+              "available": {
+                "alarms": 134,
+                "daily_p95": 0.0234504810500902,
+                "days": 24,
+                "fraction": 0.012649863117152837,
+                "quiet": 10593,
+                "runs": 125,
+                "worst_day": 0.02534562211981567
+              },
+              "paired": {
+                "alarms": 134,
+                "daily_p95": 0.0234504810500902,
+                "days": 24,
+                "fraction": 0.012649863117152837,
+                "quiet": 10593,
+                "runs": 125,
+                "worst_day": 0.02534562211981567
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 315,
+                "daily_p95": 0.01873536299765808,
+                "days": 74,
+                "fraction": 0.00966524500629008,
+                "quiet": 32591,
+                "runs": 290,
+                "worst_day": 0.02534562211981567
+              },
+              "paired": {
+                "alarms": 315,
+                "daily_p95": 0.01873536299765808,
+                "days": 74,
+                "fraction": 0.00966524500629008,
+                "quiet": 32591,
+                "runs": 290,
+                "worst_day": 0.02534562211981567
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 94,
+                "daily_p95": 0.014666182873730034,
+                "days": 25,
+                "fraction": 0.008658008658008658,
+                "quiet": 10857,
+                "runs": 86,
+                "worst_day": 0.019955654101995565
+              },
+              "paired": {
+                "alarms": 94,
+                "daily_p95": 0.014666182873730034,
+                "days": 25,
+                "fraction": 0.008658008658008658,
+                "quiet": 10857,
+                "runs": 86,
+                "worst_day": 0.019955654101995565
+              }
+            },
+            "max_abs_period_error": 0.0026498631171528366,
+            "summer": {
+              "available": {
+                "alarms": 87,
+                "daily_p95": 0.014723151244890367,
+                "days": 25,
+                "fraction": 0.007808993806660084,
+                "quiet": 11141,
+                "runs": 79,
+                "worst_day": 0.01545253863134658
+              },
+              "paired": {
+                "alarms": 87,
+                "daily_p95": 0.014723151244890367,
+                "days": 25,
+                "fraction": 0.007808993806660084,
+                "quiet": 11141,
+                "runs": 79,
+                "worst_day": 0.01545253863134658
+              }
+            }
+          },
+          "monthly": {
+            "early": {
+              "available": {
+                "alarms": 123,
+                "daily_p95": 0.01517375705483715,
+                "days": 24,
+                "fraction": 0.007643074628720561,
+                "quiet": 16093,
+                "runs": 120,
+                "worst_day": 0.017991004497751123
+              },
+              "paired": {
+                "alarms": 93,
+                "daily_p95": 0.020243850511743343,
+                "days": 24,
+                "fraction": 0.008779382611158312,
+                "quiet": 10593,
+                "runs": 91,
+                "worst_day": 0.02576112412177986
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 446,
+                "daily_p95": 0.019617604617604603,
+                "days": 74,
+                "fraction": 0.008987767768978095,
+                "quiet": 49623,
+                "runs": 418,
+                "worst_day": 0.03318903318903319
+              },
+              "paired": {
+                "alarms": 290,
+                "daily_p95": 0.023396924416074258,
+                "days": 74,
+                "fraction": 0.008898162069282931,
+                "quiet": 32591,
+                "runs": 273,
+                "worst_day": 0.03090507726269316
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 158,
+                "daily_p95": 0.01848044221416146,
+                "days": 25,
+                "fraction": 0.009480948094809481,
+                "quiet": 16665,
+                "runs": 143,
+                "worst_day": 0.021613832853025938
+              },
+              "paired": {
+                "alarms": 101,
+                "daily_p95": 0.018642011462996273,
+                "days": 25,
+                "fraction": 0.009302753983605047,
+                "quiet": 10857,
+                "runs": 93,
+                "worst_day": 0.028634361233480177
+              }
+            },
+            "max_abs_period_error": 0.0013831792478233556,
+            "summer": {
+              "available": {
+                "alarms": 165,
+                "daily_p95": 0.02389560343317568,
+                "days": 25,
+                "fraction": 0.009783575452119775,
+                "quiet": 16865,
+                "runs": 155,
+                "worst_day": 0.03318903318903319
+              },
+              "paired": {
+                "alarms": 96,
+                "daily_p95": 0.027281921618204787,
+                "days": 25,
+                "fraction": 0.008616820752176645,
+                "quiet": 11141,
+                "runs": 89,
+                "worst_day": 0.03090507726269316
+              }
+            }
+          },
+          "rank_limit": {
+            "early": {
+              "available": {
+                "alarms": 90,
+                "daily_p95": 0.011681272191584196,
+                "days": 24,
+                "fraction": 0.008496176720475786,
+                "quiet": 10593,
+                "runs": 86,
+                "worst_day": 0.01639344262295082
+              },
+              "paired": {
+                "alarms": 90,
+                "daily_p95": 0.011681272191584196,
+                "days": 24,
+                "fraction": 0.008496176720475786,
+                "quiet": 10593,
+                "runs": 86,
+                "worst_day": 0.01639344262295082
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 226,
+                "daily_p95": 0.01154880408865889,
+                "days": 74,
+                "fraction": 0.006934429750544629,
+                "quiet": 32591,
+                "runs": 215,
+                "worst_day": 0.01639344262295082
+              },
+              "paired": {
+                "alarms": 226,
+                "daily_p95": 0.01154880408865889,
+                "days": 74,
+                "fraction": 0.006934429750544629,
+                "quiet": 32591,
+                "runs": 215,
+                "worst_day": 0.01639344262295082
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 71,
+                "daily_p95": 0.01149803735961848,
+                "days": 25,
+                "fraction": 0.006539559731049093,
+                "quiet": 10857,
+                "runs": 66,
+                "worst_day": 0.01179245283018868
+              },
+              "paired": {
+                "alarms": 71,
+                "daily_p95": 0.01149803735961848,
+                "days": 25,
+                "fraction": 0.006539559731049093,
+                "quiet": 10857,
+                "runs": 66,
+                "worst_day": 0.01179245283018868
+              }
+            },
+            "max_abs_period_error": 0.004165694282380397,
+            "summer": {
+              "available": {
+                "alarms": 65,
+                "daily_p95": 0.009577043656770536,
+                "days": 25,
+                "fraction": 0.005834305717619603,
+                "quiet": 11141,
+                "runs": 63,
+                "worst_day": 0.011037527593818985
+              },
+              "paired": {
+                "alarms": 65,
+                "daily_p95": 0.009577043656770536,
+                "days": 25,
+                "fraction": 0.005834305717619603,
+                "quiet": 11141,
+                "runs": 63,
+                "worst_day": 0.011037527593818985
+              }
+            }
+          },
+          "two_hours": {
+            "early": {
+              "available": {
+                "alarms": 129,
+                "daily_p95": 0.018690035506534714,
+                "days": 24,
+                "fraction": 0.012177853299348626,
+                "quiet": 10593,
+                "runs": 122,
+                "worst_day": 0.019867549668874173
+              },
+              "paired": {
+                "alarms": 129,
+                "daily_p95": 0.018690035506534714,
+                "days": 24,
+                "fraction": 0.012177853299348626,
+                "quiet": 10593,
+                "runs": 122,
+                "worst_day": 0.019867549668874173
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 324,
+                "daily_p95": 0.017712850499381903,
+                "days": 74,
+                "fraction": 0.009941394863612655,
+                "quiet": 32591,
+                "runs": 304,
+                "worst_day": 0.019867549668874173
+              },
+              "paired": {
+                "alarms": 324,
+                "daily_p95": 0.017712850499381903,
+                "days": 74,
+                "fraction": 0.009941394863612655,
+                "quiet": 32591,
+                "runs": 304,
+                "worst_day": 0.019867549668874173
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 96,
+                "daily_p95": 0.014666182873730034,
+                "days": 25,
+                "fraction": 0.008842221608179055,
+                "quiet": 10857,
+                "runs": 89,
+                "worst_day": 0.017738359201773836
+              },
+              "paired": {
+                "alarms": 96,
+                "daily_p95": 0.014666182873730034,
+                "days": 25,
+                "fraction": 0.008842221608179055,
+                "quiet": 10857,
+                "runs": 89,
+                "worst_day": 0.017738359201773836
+              }
+            },
+            "max_abs_period_error": 0.002177853299348626,
+            "summer": {
+              "available": {
+                "alarms": 99,
+                "daily_p95": 0.01329788277770147,
+                "days": 25,
+                "fraction": 0.008886096400682164,
+                "quiet": 11141,
+                "runs": 93,
+                "worst_day": 0.01545253863134658
+              },
+              "paired": {
+                "alarms": 99,
+                "daily_p95": 0.01329788277770147,
+                "days": 25,
+                "fraction": 0.008886096400682164,
+                "quiet": 11141,
+                "runs": 93,
+                "worst_day": 0.01545253863134658
+              }
+            }
+          }
+        },
+        "numerical_step": {
+          "blocks": 38,
+          "days": [
+            99,
+            102,
+            109,
+            113,
+            123,
+            130,
+            137,
+            151,
+            155,
+            158,
+            169,
+            172,
+            176,
+            186,
+            190,
+            200,
+            204,
+            207,
+            214,
+            221,
+            225,
+            228,
+            232,
+            249,
+            253,
+            256,
+            267,
+            277,
+            281,
+            302,
+            319,
+            337,
+            340,
+            344,
+            347,
+            351,
+            354,
+            361
+          ],
+          "methods": {
+            "centered": {
+              "synthetic": {
+                "first": 30,
+                "first_five_min": 276,
+                "last": 22,
+                "last_five_min": 234,
+                "total": 1519
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 4,
+                "last": 0,
+                "last_five_min": 3,
+                "total": 22
+              }
+            },
+            "fixed": {
+              "synthetic": {
+                "first": 26,
+                "first_five_min": 241,
+                "last": 23,
+                "last_five_min": 247,
+                "total": 1448
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 2,
+                "last": 0,
+                "last_five_min": 1,
+                "total": 12
+              }
+            },
+            "guarded": {
+              "synthetic": {
+                "first": 32,
+                "first_five_min": 275,
+                "last": 26,
+                "last_five_min": 276,
+                "total": 1625
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 6,
+                "last": 0,
+                "last_five_min": 5,
+                "total": 29
+              }
+            },
+            "monthly": {
+              "synthetic": {
+                "first": 30,
+                "first_five_min": 267,
+                "last": 27,
+                "last_five_min": 278,
+                "total": 1658
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 5,
+                "last": 0,
+                "last_five_min": 4,
+                "total": 25
+              }
+            },
+            "rank_limit": {
+              "synthetic": {
+                "first": 29,
+                "first_five_min": 126,
+                "last": 0,
+                "last_five_min": 6,
+                "total": 232
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 4,
+                "last": 0,
+                "last_five_min": 3,
+                "total": 21
+              }
+            },
+            "two_hours": {
+              "synthetic": {
+                "first": 31,
+                "first_five_min": 174,
+                "last": 0,
+                "last_five_min": 8,
+                "total": 336
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 5,
+                "last": 0,
+                "last_five_min": 4,
+                "total": 27
+              }
+            }
+          }
+        },
+        "residual_cutoff": 2.4731327847475155,
+        "scale": 0.2779875
+      },
+      "combined": {
+        "calibration": {
+          "alarms": 166,
+          "daily_p95": 0.01878612716763006,
+          "days": 25,
+          "fraction": 0.00979177726656049,
+          "quiet": 16953,
+          "runs": 154,
+          "worst_day": 0.027377521613832854
+        },
+        "fixed_cutoff": 1.7575672674823004,
+        "methods": {
+          "centered": {
+            "early": {
+              "available": {
+                "alarms": 85,
+                "daily_p95": 0.01913106760788879,
+                "days": 24,
+                "fraction": 0.008024166902671576,
+                "quiet": 10593,
+                "runs": 83,
+                "worst_day": 0.0234192037470726
+              },
+              "paired": {
+                "alarms": 85,
+                "daily_p95": 0.01913106760788879,
+                "days": 24,
+                "fraction": 0.008024166902671576,
+                "quiet": 10593,
+                "runs": 83,
+                "worst_day": 0.0234192037470726
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 238,
+                "daily_p95": 0.015408388520971303,
+                "days": 74,
+                "fraction": 0.00730262956030806,
+                "quiet": 32591,
+                "runs": 225,
+                "worst_day": 0.0273972602739726
+              },
+              "paired": {
+                "alarms": 238,
+                "daily_p95": 0.015408388520971303,
+                "days": 74,
+                "fraction": 0.00730262956030806,
+                "quiet": 32591,
+                "runs": 225,
+                "worst_day": 0.0273972602739726
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 74,
+                "daily_p95": 0.011671375787872201,
+                "days": 25,
+                "fraction": 0.006815879156304688,
+                "quiet": 10857,
+                "runs": 72,
+                "worst_day": 0.012315270935960592
+              },
+              "paired": {
+                "alarms": 74,
+                "daily_p95": 0.011671375787872201,
+                "days": 25,
+                "fraction": 0.006815879156304688,
+                "quiet": 10857,
+                "runs": 72,
+                "worst_day": 0.012315270935960592
+              }
+            },
+            "max_abs_period_error": 0.003184120843695312,
+            "summer": {
+              "available": {
+                "alarms": 79,
+                "daily_p95": 0.01496255956432947,
+                "days": 25,
+                "fraction": 0.007090925410645364,
+                "quiet": 11141,
+                "runs": 70,
+                "worst_day": 0.0273972602739726
+              },
+              "paired": {
+                "alarms": 79,
+                "daily_p95": 0.01496255956432947,
+                "days": 25,
+                "fraction": 0.007090925410645364,
+                "quiet": 11141,
+                "runs": 70,
+                "worst_day": 0.0273972602739726
+              }
+            }
+          },
+          "fixed": {
+            "early": {
+              "available": {
+                "alarms": 101,
+                "daily_p95": 0.012761580209516595,
+                "days": 24,
+                "fraction": 0.006276020630087616,
+                "quiet": 16093,
+                "runs": 99,
+                "worst_day": 0.013910355486862442
+              },
+              "paired": {
+                "alarms": 72,
+                "daily_p95": 0.01506367804381049,
+                "days": 24,
+                "fraction": 0.006796941376380629,
+                "quiet": 10593,
+                "runs": 71,
+                "worst_day": 0.02107728337236534
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 303,
+                "daily_p95": 0.011781443658898489,
+                "days": 74,
+                "fraction": 0.006106039538117405,
+                "quiet": 49623,
+                "runs": 282,
+                "worst_day": 0.021505376344086023
+              },
+              "paired": {
+                "alarms": 209,
+                "daily_p95": 0.01399388690779418,
+                "days": 74,
+                "fraction": 0.006412813353379767,
+                "quiet": 32591,
+                "runs": 198,
+                "worst_day": 0.0273972602739726
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 83,
+                "daily_p95": 0.008955223880597015,
+                "days": 25,
+                "fraction": 0.00498049804980498,
+                "quiet": 16665,
+                "runs": 82,
+                "worst_day": 0.008982035928143712
+              },
+              "paired": {
+                "alarms": 67,
+                "daily_p95": 0.011671375787872201,
+                "days": 25,
+                "fraction": 0.006171133830708299,
+                "quiet": 10857,
+                "runs": 66,
+                "worst_day": 0.012315270935960592
+              }
+            },
+            "max_abs_period_error": 0.0038288661692917015,
+            "summer": {
+              "available": {
+                "alarms": 119,
+                "daily_p95": 0.011864377534293848,
+                "days": 25,
+                "fraction": 0.007056033204862141,
+                "quiet": 16865,
+                "runs": 101,
+                "worst_day": 0.021505376344086023
+              },
+              "paired": {
+                "alarms": 70,
+                "daily_p95": 0.014524987207914026,
+                "days": 25,
+                "fraction": 0.0062830984651288035,
+                "quiet": 11141,
+                "runs": 61,
+                "worst_day": 0.0273972602739726
+              }
+            }
+          },
+          "guarded": {
+            "early": {
+              "available": {
+                "alarms": 117,
+                "daily_p95": 0.021925389415347073,
+                "days": 24,
+                "fraction": 0.011045029736618521,
+                "quiet": 10593,
+                "runs": 105,
+                "worst_day": 0.02207505518763797
+              },
+              "paired": {
+                "alarms": 117,
+                "daily_p95": 0.021925389415347073,
+                "days": 24,
+                "fraction": 0.011045029736618521,
+                "quiet": 10593,
+                "runs": 105,
+                "worst_day": 0.02207505518763797
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 378,
+                "daily_p95": 0.021200234192037468,
+                "days": 74,
+                "fraction": 0.011598294007548096,
+                "quiet": 32591,
+                "runs": 343,
+                "worst_day": 0.02207505518763797
+              },
+              "paired": {
+                "alarms": 378,
+                "daily_p95": 0.021200234192037468,
+                "days": 74,
+                "fraction": 0.011598294007548096,
+                "quiet": 32591,
+                "runs": 343,
+                "worst_day": 0.02207505518763797
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 142,
+                "daily_p95": 0.01954510605673396,
+                "days": 25,
+                "fraction": 0.013079119462098186,
+                "quiet": 10857,
+                "runs": 134,
+                "worst_day": 0.01991150442477876
+              },
+              "paired": {
+                "alarms": 142,
+                "daily_p95": 0.01954510605673396,
+                "days": 25,
+                "fraction": 0.013079119462098186,
+                "quiet": 10857,
+                "runs": 134,
+                "worst_day": 0.01991150442477876
+              }
+            },
+            "max_abs_period_error": 0.003079119462098186,
+            "summer": {
+              "available": {
+                "alarms": 119,
+                "daily_p95": 0.02125244618395303,
+                "days": 25,
+                "fraction": 0.010681267390718965,
+                "quiet": 11141,
+                "runs": 104,
+                "worst_day": 0.02142857142857143
+              },
+              "paired": {
+                "alarms": 119,
+                "daily_p95": 0.02125244618395303,
+                "days": 25,
+                "fraction": 0.010681267390718965,
+                "quiet": 11141,
+                "runs": 104,
+                "worst_day": 0.02142857142857143
+              }
+            }
+          },
+          "monthly": {
+            "early": {
+              "available": {
+                "alarms": 147,
+                "daily_p95": 0.018268802848242092,
+                "days": 24,
+                "fraction": 0.009134406263592866,
+                "quiet": 16093,
+                "runs": 141,
+                "worst_day": 0.023183925811437404
+              },
+              "paired": {
+                "alarms": 108,
+                "daily_p95": 0.023217581463157402,
+                "days": 24,
+                "fraction": 0.010195412064570943,
+                "quiet": 10593,
+                "runs": 103,
+                "worst_day": 0.03044496487119438
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 490,
+                "daily_p95": 0.019484862051597725,
+                "days": 74,
+                "fraction": 0.009874453378473692,
+                "quiet": 49623,
+                "runs": 457,
+                "worst_day": 0.023183925811437404
+              },
+              "paired": {
+                "alarms": 330,
+                "daily_p95": 0.021205531988484343,
+                "days": 74,
+                "fraction": 0.01012549476849437,
+                "quiet": 32591,
+                "runs": 311,
+                "worst_day": 0.03044496487119438
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 183,
+                "daily_p95": 0.017113520744049905,
+                "days": 25,
+                "fraction": 0.010981098109810981,
+                "quiet": 16665,
+                "runs": 179,
+                "worst_day": 0.020958083832335328
+              },
+              "paired": {
+                "alarms": 124,
+                "daily_p95": 0.017691300865420305,
+                "days": 25,
+                "fraction": 0.011421202910564613,
+                "quiet": 10857,
+                "runs": 121,
+                "worst_day": 0.017738359201773836
+              }
+            },
+            "max_abs_period_error": 0.0014212029105646132,
+            "summer": {
+              "available": {
+                "alarms": 160,
+                "daily_p95": 0.02145921259023666,
+                "days": 25,
+                "fraction": 0.009487103468722205,
+                "quiet": 16865,
+                "runs": 137,
+                "worst_day": 0.02304147465437788
+              },
+              "paired": {
+                "alarms": 98,
+                "daily_p95": 0.017730510370268626,
+                "days": 25,
+                "fraction": 0.008796337851180325,
+                "quiet": 11141,
+                "runs": 87,
+                "worst_day": 0.0273972602739726
+              }
+            }
+          },
+          "rank_limit": {
+            "early": {
+              "available": {
+                "alarms": 77,
+                "daily_p95": 0.013014718426725806,
+                "days": 24,
+                "fraction": 0.007268951194184839,
+                "quiet": 10593,
+                "runs": 73,
+                "worst_day": 0.01545253863134658
+              },
+              "paired": {
+                "alarms": 77,
+                "daily_p95": 0.013014718426725806,
+                "days": 24,
+                "fraction": 0.007268951194184839,
+                "quiet": 10593,
+                "runs": 73,
+                "worst_day": 0.01545253863134658
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 260,
+                "daily_p95": 0.014069767441860464,
+                "days": 74,
+                "fraction": 0.007977662544874352,
+                "quiet": 32591,
+                "runs": 247,
+                "worst_day": 0.017699115044247787
+              },
+              "paired": {
+                "alarms": 260,
+                "daily_p95": 0.014069767441860464,
+                "days": 74,
+                "fraction": 0.007977662544874352,
+                "quiet": 32591,
+                "runs": 247,
+                "worst_day": 0.017699115044247787
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 102,
+                "daily_p95": 0.013947013435493445,
+                "days": 25,
+                "fraction": 0.009394860458690245,
+                "quiet": 10857,
+                "runs": 100,
+                "worst_day": 0.017699115044247787
+              },
+              "paired": {
+                "alarms": 102,
+                "daily_p95": 0.013947013435493445,
+                "days": 25,
+                "fraction": 0.009394860458690245,
+                "quiet": 10857,
+                "runs": 100,
+                "worst_day": 0.017699115044247787
+              }
+            },
+            "max_abs_period_error": 0.002731048805815161,
+            "summer": {
+              "available": {
+                "alarms": 81,
+                "daily_p95": 0.014168297455968686,
+                "days": 25,
+                "fraction": 0.007270442509649044,
+                "quiet": 11141,
+                "runs": 74,
+                "worst_day": 0.016908212560386472
+              },
+              "paired": {
+                "alarms": 81,
+                "daily_p95": 0.014168297455968686,
+                "days": 25,
+                "fraction": 0.007270442509649044,
+                "quiet": 11141,
+                "runs": 74,
+                "worst_day": 0.016908212560386472
+              }
+            }
+          },
+          "two_hours": {
+            "early": {
+              "available": {
+                "alarms": 134,
+                "daily_p95": 0.023801769106296295,
+                "days": 24,
+                "fraction": 0.012649863117152837,
+                "quiet": 10593,
+                "runs": 122,
+                "worst_day": 0.024336283185840708
+              },
+              "paired": {
+                "alarms": 134,
+                "daily_p95": 0.023801769106296295,
+                "days": 24,
+                "fraction": 0.012649863117152837,
+                "quiet": 10593,
+                "runs": 122,
+                "worst_day": 0.024336283185840708
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 398,
+                "daily_p95": 0.02073321356388951,
+                "days": 74,
+                "fraction": 0.012211960357153816,
+                "quiet": 32591,
+                "runs": 371,
+                "worst_day": 0.02619047619047619
+              },
+              "paired": {
+                "alarms": 398,
+                "daily_p95": 0.02073321356388951,
+                "days": 74,
+                "fraction": 0.012211960357153816,
+                "quiet": 32591,
+                "runs": 371,
+                "worst_day": 0.02619047619047619
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 141,
+                "daily_p95": 0.019606336718858034,
+                "days": 25,
+                "fraction": 0.012987012987012988,
+                "quiet": 10857,
+                "runs": 136,
+                "worst_day": 0.01991150442477876
+              },
+              "paired": {
+                "alarms": 141,
+                "daily_p95": 0.019606336718858034,
+                "days": 25,
+                "fraction": 0.012987012987012988,
+                "quiet": 10857,
+                "runs": 136,
+                "worst_day": 0.01991150442477876
+              }
+            },
+            "max_abs_period_error": 0.0029870129870129877,
+            "summer": {
+              "available": {
+                "alarms": 123,
+                "daily_p95": 0.019819998676460844,
+                "days": 25,
+                "fraction": 0.011040301588726327,
+                "quiet": 11141,
+                "runs": 113,
+                "worst_day": 0.02619047619047619
+              },
+              "paired": {
+                "alarms": 123,
+                "daily_p95": 0.019819998676460844,
+                "days": 25,
+                "fraction": 0.011040301588726327,
+                "quiet": 11141,
+                "runs": 113,
+                "worst_day": 0.02619047619047619
+              }
+            }
+          }
+        },
+        "numerical_step": {
+          "blocks": 38,
+          "days": [
+            99,
+            102,
+            109,
+            113,
+            123,
+            130,
+            137,
+            151,
+            155,
+            158,
+            169,
+            172,
+            176,
+            186,
+            190,
+            200,
+            204,
+            207,
+            214,
+            221,
+            225,
+            228,
+            232,
+            249,
+            253,
+            256,
+            267,
+            277,
+            281,
+            302,
+            319,
+            337,
+            340,
+            344,
+            347,
+            351,
+            354,
+            361
+          ],
+          "methods": {
+            "centered": {
+              "synthetic": {
+                "first": 37,
+                "first_five_min": 368,
+                "last": 37,
+                "last_five_min": 368,
+                "total": 2219
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 3,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 14
+              }
+            },
+            "fixed": {
+              "synthetic": {
+                "first": 37,
+                "first_five_min": 369,
+                "last": 37,
+                "last_five_min": 372,
+                "total": 2237
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 2,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 13
+              }
+            },
+            "guarded": {
+              "synthetic": {
+                "first": 36,
+                "first_five_min": 368,
+                "last": 36,
+                "last_five_min": 370,
+                "total": 2219
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 4,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 22
+              }
+            },
+            "monthly": {
+              "synthetic": {
+                "first": 37,
+                "first_five_min": 375,
+                "last": 38,
+                "last_five_min": 377,
+                "total": 2260
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 4,
+                "last": 0,
+                "last_five_min": 1,
+                "total": 19
+              }
+            },
+            "rank_limit": {
+              "synthetic": {
+                "first": 36,
+                "first_five_min": 168,
+                "last": 0,
+                "last_five_min": 11,
+                "total": 283
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 3,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 16
+              }
+            },
+            "two_hours": {
+              "synthetic": {
+                "first": 37,
+                "first_five_min": 230,
+                "last": 0,
+                "last_five_min": 19,
+                "total": 401
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 6,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 23
+              }
+            }
+          }
+        },
+        "residual_cutoff": 1.691091014745429
+      }
+    }
+  },
+  "excluded": [
+    {
+      "doy": 32,
+      "reason": "nonstandard RINEX epoch requires explicit interpretation",
+      "site": "WARN00DEU_R",
+      "status": "REJECTED"
+    },
+    {
+      "doy": 218,
+      "reason": "nonstandard RINEX epoch requires explicit interpretation",
+      "site": "WARN00DEU_R",
+      "status": "REJECTED"
+    },
+    {
+      "doy": 288,
+      "reason": "nonstandard RINEX epoch requires explicit interpretation",
+      "site": "WARN00DEU_R",
+      "status": "REJECTED"
+    },
+    {
+      "doy": 326,
+      "reason": "nonstandard RINEX epoch requires explicit interpretation",
+      "site": "WARN00DEU_R",
+      "status": "REJECTED"
+    }
+  ],
+  "hel": {
+    "observed": 118080,
+    "observed_quiet": 108437,
+    "requested": 192960,
+    "requested_quiet": 178638,
+    "scores": {
+      "combined": {
+        "calibration": {
+          "alarms": 588,
+          "daily_p95": 0.032863827012547454,
+          "days": 88,
+          "fraction": 0.009990145774576098,
+          "quiet": 58858,
+          "runs": 290,
+          "worst_day": 0.18326118326118326
+        },
+        "fixed_cutoff": 2.257889121248863,
+        "methods": {
+          "centered": {
+            "early": {
+              "available": {
+                "alarms": 1273,
+                "daily_p95": 0.1915929203539825,
+                "days": 77,
+                "fraction": 0.03828341152411885,
+                "quiet": 33252,
+                "runs": 527,
+                "worst_day": 0.3524229074889868
+              },
+              "paired": {
+                "alarms": 1273,
+                "daily_p95": 0.1915929203539825,
+                "days": 77,
+                "fraction": 0.03828341152411885,
+                "quiet": 33252,
+                "runs": 527,
+                "worst_day": 0.3524229074889868
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 2245,
+                "daily_p95": 0.11700988543976334,
+                "days": 164,
+                "fraction": 0.03144742187171693,
+                "quiet": 71389,
+                "runs": 1016,
+                "worst_day": 0.35476718403547675
+              },
+              "paired": {
+                "alarms": 1925,
+                "daily_p95": 0.10121519721577678,
+                "days": 155,
+                "fraction": 0.02858330734850847,
+                "quiet": 67347,
+                "runs": 893,
+                "worst_day": 0.3524229074889868
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 32,
+                "daily_p95": 0.006553667150514892,
+                "days": 25,
+                "fraction": 0.002971216341689879,
+                "quiet": 10770,
+                "runs": 30,
+                "worst_day": 0.016018306636155607
+              },
+              "paired": {
+                "alarms": 32,
+                "daily_p95": 0.006553667150514892,
+                "days": 25,
+                "fraction": 0.002971216341689879,
+                "quiet": 10770,
+                "runs": 30,
+                "worst_day": 0.016018306636155607
+              }
+            },
+            "max_abs_period_error": 0.028283411524118847,
+            "summer": {
+              "available": {
+                "alarms": 940,
+                "daily_p95": 0.09219389900185297,
+                "days": 62,
+                "fraction": 0.034347937296744256,
+                "quiet": 27367,
+                "runs": 459,
+                "worst_day": 0.35476718403547675
+              },
+              "paired": {
+                "alarms": 620,
+                "daily_p95": 0.07034195949605968,
+                "days": 53,
+                "fraction": 0.02658092175777063,
+                "quiet": 23325,
+                "runs": 336,
+                "worst_day": 0.15164835164835164
+              }
+            }
+          },
+          "fixed": {
+            "early": {
+              "available": {
+                "alarms": 3687,
+                "daily_p95": 0.4357685290371442,
+                "days": 77,
+                "fraction": 0.0732317715057501,
+                "quiet": 50347,
+                "runs": 679,
+                "worst_day": 0.7388167388167388
+              },
+              "paired": {
+                "alarms": 2397,
+                "daily_p95": 0.4706356626798616,
+                "days": 77,
+                "fraction": 0.07208588957055215,
+                "quiet": 33252,
+                "runs": 462,
+                "worst_day": 0.8723897911832946
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 5332,
+                "daily_p95": 0.3826137332770514,
+                "days": 164,
+                "fraction": 0.049171408283150586,
+                "quiet": 108437,
+                "runs": 1139,
+                "worst_day": 0.7388167388167388
+              },
+              "paired": {
+                "alarms": 2937,
+                "daily_p95": 0.30474280973451107,
+                "days": 155,
+                "fraction": 0.0436099603545815,
+                "quiet": 67347,
+                "runs": 709,
+                "worst_day": 0.8723897911832946
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 49,
+                "daily_p95": 0.008551925070269965,
+                "days": 25,
+                "fraction": 0.00300650386550497,
+                "quiet": 16298,
+                "runs": 39,
+                "worst_day": 0.01199400299850075
+              },
+              "paired": {
+                "alarms": 3,
+                "daily_p95": 0.002277092186989212,
+                "days": 25,
+                "fraction": 0.0002785515320334262,
+                "quiet": 10770,
+                "runs": 3,
+                "worst_day": 0.0024630541871921183
+              }
+            },
+            "max_abs_period_error": 0.062085889570552145,
+            "summer": {
+              "available": {
+                "alarms": 1596,
+                "daily_p95": 0.09378213972156024,
+                "days": 62,
+                "fraction": 0.03818912710566616,
+                "quiet": 41792,
+                "runs": 421,
+                "worst_day": 0.5389221556886228
+              },
+              "paired": {
+                "alarms": 537,
+                "daily_p95": 0.1011367730986946,
+                "days": 53,
+                "fraction": 0.02302250803858521,
+                "quiet": 23325,
+                "runs": 244,
+                "worst_day": 0.265625
+              }
+            }
+          },
+          "guarded": {
+            "early": {
+              "available": {
+                "alarms": 1149,
+                "daily_p95": 0.1177728613569322,
+                "days": 77,
+                "fraction": 0.03455431252255504,
+                "quiet": 33252,
+                "runs": 547,
+                "worst_day": 0.22026431718061673
+              },
+              "paired": {
+                "alarms": 1149,
+                "daily_p95": 0.1177728613569322,
+                "days": 77,
+                "fraction": 0.03455431252255504,
+                "quiet": 33252,
+                "runs": 547,
+                "worst_day": 0.22026431718061673
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 2010,
+                "daily_p95": 0.09031284594270808,
+                "days": 164,
+                "fraction": 0.02815559820140358,
+                "quiet": 71389,
+                "runs": 1012,
+                "worst_day": 0.22026431718061673
+              },
+              "paired": {
+                "alarms": 1821,
+                "daily_p95": 0.0896734048092039,
+                "days": 155,
+                "fraction": 0.02703906632812152,
+                "quiet": 67347,
+                "runs": 928,
+                "worst_day": 0.22026431718061673
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 102,
+                "daily_p95": 0.021223344119137642,
+                "days": 25,
+                "fraction": 0.00947075208913649,
+                "quiet": 10770,
+                "runs": 82,
+                "worst_day": 0.032036613272311214
+              },
+              "paired": {
+                "alarms": 102,
+                "daily_p95": 0.021223344119137642,
+                "days": 25,
+                "fraction": 0.00947075208913649,
+                "quiet": 10770,
+                "runs": 82,
+                "worst_day": 0.032036613272311214
+              }
+            },
+            "max_abs_period_error": 0.024554312522555036,
+            "summer": {
+              "available": {
+                "alarms": 759,
+                "daily_p95": 0.06828193832599119,
+                "days": 62,
+                "fraction": 0.02773413234917967,
+                "quiet": 27367,
+                "runs": 383,
+                "worst_day": 0.1662971175166297
+              },
+              "paired": {
+                "alarms": 570,
+                "daily_p95": 0.06689061174200597,
+                "days": 53,
+                "fraction": 0.024437299035369776,
+                "quiet": 23325,
+                "runs": 299,
+                "worst_day": 0.10329670329670329
+              }
+            }
+          },
+          "monthly": {
+            "early": {
+              "available": {
+                "alarms": 555,
+                "daily_p95": 0.03555875760486713,
+                "days": 77,
+                "fraction": 0.0110234969312968,
+                "quiet": 50347,
+                "runs": 147,
+                "worst_day": 0.5157421289355323
+              },
+              "paired": {
+                "alarms": 316,
+                "daily_p95": 0.05356093979441999,
+                "days": 77,
+                "fraction": 0.009503187778178756,
+                "quiet": 33252,
+                "runs": 116,
+                "worst_day": 0.3325526932084309
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 669,
+                "daily_p95": 0.013422976011994001,
+                "days": 155,
+                "fraction": 0.006537736125633985,
+                "quiet": 102329,
+                "runs": 231,
+                "worst_day": 0.5157421289355323
+              },
+              "paired": {
+                "alarms": 331,
+                "daily_p95": 0.011533018867924301,
+                "days": 155,
+                "fraction": 0.004914844016808469,
+                "quiet": 67347,
+                "runs": 130,
+                "worst_day": 0.3325526932084309
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 62,
+                "daily_p95": 0.00982159217737502,
+                "days": 25,
+                "fraction": 0.003804147748189962,
+                "quiet": 16298,
+                "runs": 50,
+                "worst_day": 0.013493253373313344
+              },
+              "paired": {
+                "alarms": 10,
+                "daily_p95": 0.004032433846287976,
+                "days": 25,
+                "fraction": 0.0009285051067780873,
+                "quiet": 10770,
+                "runs": 10,
+                "worst_day": 0.004576659038901602
+              }
+            },
+            "max_abs_period_error": 0.009785637727759915,
+            "summer": {
+              "available": {
+                "alarms": 52,
+                "daily_p95": 0.0075197193849732835,
+                "days": 53,
+                "fraction": 0.0014572357359040466,
+                "quiet": 35684,
+                "runs": 34,
+                "worst_day": 0.009900990099009901
+              },
+              "paired": {
+                "alarms": 5,
+                "daily_p95": 0.002290530125679294,
+                "days": 53,
+                "fraction": 0.00021436227224008573,
+                "quiet": 23325,
+                "runs": 4,
+                "worst_day": 0.007547169811320755
+              }
+            }
+          },
+          "rank_limit": {
+            "early": {
+              "available": {
+                "alarms": 458,
+                "daily_p95": 0.030922659165055023,
+                "days": 77,
+                "fraction": 0.013773607602550222,
+                "quiet": 33252,
+                "runs": 357,
+                "worst_day": 0.06607929515418502
+              },
+              "paired": {
+                "alarms": 458,
+                "daily_p95": 0.030922659165055023,
+                "days": 77,
+                "fraction": 0.013773607602550222,
+                "quiet": 33252,
+                "runs": 357,
+                "worst_day": 0.06607929515418502
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 830,
+                "daily_p95": 0.028515541155186685,
+                "days": 164,
+                "fraction": 0.01162644104834078,
+                "quiet": 71389,
+                "runs": 638,
+                "worst_day": 0.06607929515418502
+              },
+              "paired": {
+                "alarms": 759,
+                "daily_p95": 0.027314293495624104,
+                "days": 155,
+                "fraction": 0.011269989754554769,
+                "quiet": 67347,
+                "runs": 586,
+                "worst_day": 0.06607929515418502
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 71,
+                "daily_p95": 0.012892872839518787,
+                "days": 25,
+                "fraction": 0.00659238625812442,
+                "quiet": 10770,
+                "runs": 60,
+                "worst_day": 0.01327433628318584
+              },
+              "paired": {
+                "alarms": 71,
+                "daily_p95": 0.012892872839518787,
+                "days": 25,
+                "fraction": 0.00659238625812442,
+                "quiet": 10770,
+                "runs": 60,
+                "worst_day": 0.01327433628318584
+              }
+            },
+            "max_abs_period_error": 0.0037736076025502215,
+            "summer": {
+              "available": {
+                "alarms": 301,
+                "daily_p95": 0.02852422907488986,
+                "days": 62,
+                "fraction": 0.010998648006723425,
+                "quiet": 27367,
+                "runs": 221,
+                "worst_day": 0.04434589800443459
+              },
+              "paired": {
+                "alarms": 230,
+                "daily_p95": 0.025110132158590308,
+                "days": 53,
+                "fraction": 0.009860664523043945,
+                "quiet": 23325,
+                "runs": 169,
+                "worst_day": 0.03248259860788863
+              }
+            }
+          },
+          "two_hours": {
+            "early": {
+              "available": {
+                "alarms": 620,
+                "daily_p95": 0.044046025689686186,
+                "days": 77,
+                "fraction": 0.01864549500781908,
+                "quiet": 33252,
+                "runs": 452,
+                "worst_day": 0.07488986784140969
+              },
+              "paired": {
+                "alarms": 620,
+                "daily_p95": 0.044046025689686186,
+                "days": 77,
+                "fraction": 0.01864549500781908,
+                "quiet": 33252,
+                "runs": 452,
+                "worst_day": 0.07488986784140969
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 1165,
+                "daily_p95": 0.037122969837587005,
+                "days": 164,
+                "fraction": 0.01631904074857471,
+                "quiet": 71389,
+                "runs": 837,
+                "worst_day": 0.07488986784140969
+              },
+              "paired": {
+                "alarms": 1066,
+                "daily_p95": 0.03580649447550514,
+                "days": 155,
+                "fraction": 0.01582847045896625,
+                "quiet": 67347,
+                "runs": 775,
+                "worst_day": 0.07488986784140969
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 109,
+                "daily_p95": 0.021160968383298884,
+                "days": 25,
+                "fraction": 0.010120705663881152,
+                "quiet": 10770,
+                "runs": 94,
+                "worst_day": 0.02288329519450801
+              },
+              "paired": {
+                "alarms": 109,
+                "daily_p95": 0.021160968383298884,
+                "days": 25,
+                "fraction": 0.010120705663881152,
+                "quiet": 10770,
+                "runs": 94,
+                "worst_day": 0.02288329519450801
+              }
+            },
+            "max_abs_period_error": 0.00864549500781908,
+            "summer": {
+              "available": {
+                "alarms": 436,
+                "daily_p95": 0.03702893588315258,
+                "days": 62,
+                "fraction": 0.015931596448277123,
+                "quiet": 27367,
+                "runs": 291,
+                "worst_day": 0.057649667405764965
+              },
+              "paired": {
+                "alarms": 337,
+                "daily_p95": 0.033920704845814977,
+                "days": 53,
+                "fraction": 0.014448017148981779,
+                "quiet": 23325,
+                "runs": 229,
+                "worst_day": 0.04185022026431718
+              }
+            }
+          }
+        },
+        "numerical_step": {
+          "blocks": 87,
+          "days": [
+            98,
+            99,
+            100,
+            102,
+            103,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            117,
+            123,
+            125,
+            126,
+            130,
+            131,
+            132,
+            136,
+            137,
+            138,
+            142,
+            143,
+            146,
+            147,
+            150,
+            151,
+            153,
+            155,
+            156,
+            158,
+            159,
+            160,
+            161,
+            168,
+            169,
+            170,
+            171,
+            172,
+            175,
+            176,
+            177,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            234,
+            237,
+            238,
+            241,
+            243,
+            244,
+            245,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            255,
+            256,
+            257,
+            258,
+            261,
+            267,
+            268,
+            273,
+            277,
+            278,
+            279,
+            281,
+            282,
+            286,
+            287,
+            290,
+            292,
+            293
+          ],
+          "methods": {
+            "centered": {
+              "synthetic": {
+                "first": 80,
+                "first_five_min": 787,
+                "last": 71,
+                "last_five_min": 733,
+                "total": 4587
+              },
+              "unmodified": {
+                "first": 2,
+                "first_five_min": 24,
+                "last": 4,
+                "last_five_min": 27,
+                "total": 129
+              }
+            },
+            "fixed": {
+              "synthetic": {
+                "first": 71,
+                "first_five_min": 710,
+                "last": 67,
+                "last_five_min": 699,
+                "total": 4212
+              },
+              "unmodified": {
+                "first": 5,
+                "first_five_min": 40,
+                "last": 4,
+                "last_five_min": 26,
+                "total": 189
+              }
+            },
+            "guarded": {
+              "synthetic": {
+                "first": 76,
+                "first_five_min": 757,
+                "last": 77,
+                "last_five_min": 749,
+                "total": 4551
+              },
+              "unmodified": {
+                "first": 2,
+                "first_five_min": 31,
+                "last": 3,
+                "last_five_min": 34,
+                "total": 195
+              }
+            },
+            "monthly": {
+              "synthetic": {
+                "first": 18,
+                "first_five_min": 171,
+                "last": 16,
+                "last_five_min": 161,
+                "total": 961
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 0,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 0
+              }
+            },
+            "rank_limit": {
+              "synthetic": {
+                "first": 75,
+                "first_five_min": 390,
+                "last": 6,
+                "last_five_min": 50,
+                "total": 788
+              },
+              "unmodified": {
+                "first": 2,
+                "first_five_min": 16,
+                "last": 2,
+                "last_five_min": 14,
+                "total": 86
+              }
+            },
+            "two_hours": {
+              "synthetic": {
+                "first": 77,
+                "first_five_min": 491,
+                "last": 6,
+                "last_five_min": 66,
+                "total": 1029
+              },
+              "unmodified": {
+                "first": 3,
+                "first_five_min": 22,
+                "last": 2,
+                "last_five_min": 20,
+                "total": 122
+              }
+            }
+          }
+        },
+        "residual_cutoff": 1.8722580326670748
+      },
+      "gps1": {
+        "calibration": {
+          "alarms": 588,
+          "daily_p95": 0.021140831783878336,
+          "days": 88,
+          "fraction": 0.009990145774576098,
+          "quiet": 58858,
+          "runs": 313,
+          "worst_day": 0.20923520923520925
+        },
+        "center": -0.005686083698286382,
+        "fixed_cutoff": 2.9617652679296573,
+        "methods": {
+          "centered": {
+            "early": {
+              "available": {
+                "alarms": 1109,
+                "daily_p95": 0.1620206489675518,
+                "days": 77,
+                "fraction": 0.033351377360760256,
+                "quiet": 33252,
+                "runs": 544,
+                "worst_day": 0.3370044052863436
+              },
+              "paired": {
+                "alarms": 1109,
+                "daily_p95": 0.1620206489675518,
+                "days": 77,
+                "fraction": 0.033351377360760256,
+                "quiet": 33252,
+                "runs": 544,
+                "worst_day": 0.3370044052863436
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 1660,
+                "daily_p95": 0.09733333333333324,
+                "days": 164,
+                "fraction": 0.02325288209668156,
+                "quiet": 71389,
+                "runs": 900,
+                "worst_day": 0.3370044052863436
+              },
+              "paired": {
+                "alarms": 1434,
+                "daily_p95": 0.08755555555555526,
+                "days": 155,
+                "fraction": 0.021292707915720077,
+                "quiet": 67347,
+                "runs": 797,
+                "worst_day": 0.3370044052863436
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 25,
+                "daily_p95": 0.004605885984770528,
+                "days": 25,
+                "fraction": 0.002321262766945218,
+                "quiet": 10770,
+                "runs": 23,
+                "worst_day": 0.011441647597254004
+              },
+              "paired": {
+                "alarms": 25,
+                "daily_p95": 0.004605885984770528,
+                "days": 25,
+                "fraction": 0.002321262766945218,
+                "quiet": 10770,
+                "runs": 23,
+                "worst_day": 0.011441647597254004
+              }
+            },
+            "max_abs_period_error": 0.023351377360760255,
+            "summer": {
+              "available": {
+                "alarms": 526,
+                "daily_p95": 0.06453548428987146,
+                "days": 62,
+                "fraction": 0.019220228742646252,
+                "quiet": 27367,
+                "runs": 333,
+                "worst_day": 0.328159645232816
+              },
+              "paired": {
+                "alarms": 300,
+                "daily_p95": 0.048273942416422605,
+                "days": 53,
+                "fraction": 0.012861736334405145,
+                "quiet": 23325,
+                "runs": 230,
+                "worst_day": 0.07912087912087912
+              }
+            }
+          },
+          "fixed": {
+            "early": {
+              "available": {
+                "alarms": 3215,
+                "daily_p95": 0.3774574851302673,
+                "days": 77,
+                "fraction": 0.06385683357498957,
+                "quiet": 50347,
+                "runs": 752,
+                "worst_day": 0.7041847041847041
+              },
+              "paired": {
+                "alarms": 2111,
+                "daily_p95": 0.39990275211514154,
+                "days": 77,
+                "fraction": 0.06348490316371948,
+                "quiet": 33252,
+                "runs": 523,
+                "worst_day": 0.8607888631090487
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 4385,
+                "daily_p95": 0.3381495339674534,
+                "days": 164,
+                "fraction": 0.040438226804504,
+                "quiet": 108437,
+                "runs": 1068,
+                "worst_day": 0.7041847041847041
+              },
+              "paired": {
+                "alarms": 2348,
+                "daily_p95": 0.24378859390363616,
+                "days": 155,
+                "fraction": 0.0348642107295054,
+                "quiet": 67347,
+                "runs": 666,
+                "worst_day": 0.8607888631090487
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 8,
+                "daily_p95": 0.0017241525651508418,
+                "days": 25,
+                "fraction": 0.0004908577739599951,
+                "quiet": 16298,
+                "runs": 8,
+                "worst_day": 0.002881844380403458
+              },
+              "paired": {
+                "alarms": 2,
+                "daily_p95": 0.001762114537444928,
+                "days": 25,
+                "fraction": 0.00018570102135561745,
+                "quiet": 10770,
+                "runs": 2,
+                "worst_day": 0.002288329519450801
+              }
+            },
+            "max_abs_period_error": 0.053484903163719476,
+            "summer": {
+              "available": {
+                "alarms": 1162,
+                "daily_p95": 0.053419764302117215,
+                "days": 62,
+                "fraction": 0.02780436447166922,
+                "quiet": 41792,
+                "runs": 308,
+                "worst_day": 0.5
+              },
+              "paired": {
+                "alarms": 235,
+                "daily_p95": 0.056761388391344314,
+                "days": 53,
+                "fraction": 0.01007502679528403,
+                "quiet": 23325,
+                "runs": 141,
+                "worst_day": 0.18080357142857142
+              }
+            }
+          },
+          "guarded": {
+            "early": {
+              "available": {
+                "alarms": 1067,
+                "daily_p95": 0.11665191740412988,
+                "days": 77,
+                "fraction": 0.032088295440875735,
+                "quiet": 33252,
+                "runs": 587,
+                "worst_day": 0.2703296703296703
+              },
+              "paired": {
+                "alarms": 1067,
+                "daily_p95": 0.11665191740412988,
+                "days": 77,
+                "fraction": 0.032088295440875735,
+                "quiet": 33252,
+                "runs": 587,
+                "worst_day": 0.2703296703296703
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 1668,
+                "daily_p95": 0.07802897402523906,
+                "days": 164,
+                "fraction": 0.023364944179075208,
+                "quiet": 71389,
+                "runs": 1031,
+                "worst_day": 0.2703296703296703
+              },
+              "paired": {
+                "alarms": 1568,
+                "daily_p95": 0.08099134274354271,
+                "days": 155,
+                "fraction": 0.023282403076603262,
+                "quiet": 67347,
+                "runs": 964,
+                "worst_day": 0.2703296703296703
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 167,
+                "daily_p95": 0.03458902813008742,
+                "days": 25,
+                "fraction": 0.015506035283194058,
+                "quiet": 10770,
+                "runs": 142,
+                "worst_day": 0.038901601830663615
+              },
+              "paired": {
+                "alarms": 167,
+                "daily_p95": 0.03458902813008742,
+                "days": 25,
+                "fraction": 0.015506035283194058,
+                "quiet": 10770,
+                "runs": 142,
+                "worst_day": 0.038901601830663615
+              }
+            },
+            "max_abs_period_error": 0.022088295440875733,
+            "summer": {
+              "available": {
+                "alarms": 434,
+                "daily_p95": 0.0552992763077067,
+                "days": 62,
+                "fraction": 0.015858515730624474,
+                "quiet": 27367,
+                "runs": 302,
+                "worst_day": 0.08590308370044053
+              },
+              "paired": {
+                "alarms": 334,
+                "daily_p95": 0.0475582954288058,
+                "days": 53,
+                "fraction": 0.014319399785637729,
+                "quiet": 23325,
+                "runs": 235,
+                "worst_day": 0.08590308370044053
+              }
+            }
+          },
+          "monthly": {
+            "early": {
+              "available": {
+                "alarms": 541,
+                "daily_p95": 0.030580818477072103,
+                "days": 77,
+                "fraction": 0.01074542673843526,
+                "quiet": 50347,
+                "runs": 213,
+                "worst_day": 0.45577211394302847
+              },
+              "paired": {
+                "alarms": 321,
+                "daily_p95": 0.04239386289073458,
+                "days": 77,
+                "fraction": 0.009653554673403104,
+                "quiet": 33252,
+                "runs": 155,
+                "worst_day": 0.30210772833723654
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 621,
+                "daily_p95": 0.017587103484139253,
+                "days": 155,
+                "fraction": 0.006068660887920335,
+                "quiet": 102329,
+                "runs": 285,
+                "worst_day": 0.45577211394302847
+              },
+              "paired": {
+                "alarms": 366,
+                "daily_p95": 0.02601830663615543,
+                "days": 155,
+                "fraction": 0.005434540514054078,
+                "quiet": 67347,
+                "runs": 196,
+                "worst_day": 0.30210772833723654
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 60,
+                "daily_p95": 0.010379469676235237,
+                "days": 25,
+                "fraction": 0.003681433304699963,
+                "quiet": 16298,
+                "runs": 52,
+                "worst_day": 0.015600624024960999
+              },
+              "paired": {
+                "alarms": 39,
+                "daily_p95": 0.011605977078195261,
+                "days": 25,
+                "fraction": 0.0036211699164345403,
+                "quiet": 10770,
+                "runs": 35,
+                "worst_day": 0.02288329519450801
+              }
+            },
+            "max_abs_period_error": 0.009742765273311898,
+            "summer": {
+              "available": {
+                "alarms": 20,
+                "daily_p95": 0.003438872480756575,
+                "days": 53,
+                "fraction": 0.0005604752830400179,
+                "quiet": 35684,
+                "runs": 20,
+                "worst_day": 0.004573170731707317
+              },
+              "paired": {
+                "alarms": 6,
+                "daily_p95": 0.0023137555392422154,
+                "days": 53,
+                "fraction": 0.0002572347266881029,
+                "quiet": 23325,
+                "runs": 6,
+                "worst_day": 0.004651162790697674
+              }
+            }
+          },
+          "rank_limit": {
+            "early": {
+              "available": {
+                "alarms": 441,
+                "daily_p95": 0.03755503755503756,
+                "days": 77,
+                "fraction": 0.01326236015878744,
+                "quiet": 33252,
+                "runs": 370,
+                "worst_day": 0.06373626373626373
+              },
+              "paired": {
+                "alarms": 441,
+                "daily_p95": 0.03755503755503756,
+                "days": 77,
+                "fraction": 0.01326236015878744,
+                "quiet": 33252,
+                "runs": 370,
+                "worst_day": 0.06373626373626373
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 782,
+                "daily_p95": 0.025418340464979858,
+                "days": 164,
+                "fraction": 0.010954068553978904,
+                "quiet": 71389,
+                "runs": 677,
+                "worst_day": 0.06373626373626373
+              },
+              "paired": {
+                "alarms": 735,
+                "daily_p95": 0.026590261449103786,
+                "days": 155,
+                "fraction": 0.01091362644215778,
+                "quiet": 67347,
+                "runs": 635,
+                "worst_day": 0.06373626373626373
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 114,
+                "daily_p95": 0.019870090239330396,
+                "days": 25,
+                "fraction": 0.010584958217270195,
+                "quiet": 10770,
+                "runs": 106,
+                "worst_day": 0.020594965675057208
+              },
+              "paired": {
+                "alarms": 114,
+                "daily_p95": 0.019870090239330396,
+                "days": 25,
+                "fraction": 0.010584958217270195,
+                "quiet": 10770,
+                "runs": 106,
+                "worst_day": 0.020594965675057208
+              }
+            },
+            "max_abs_period_error": 0.0032623601587874404,
+            "summer": {
+              "available": {
+                "alarms": 227,
+                "daily_p95": 0.02187690358422065,
+                "days": 62,
+                "fraction": 0.008294661453575474,
+                "quiet": 27367,
+                "runs": 201,
+                "worst_day": 0.03248259860788863
+              },
+              "paired": {
+                "alarms": 180,
+                "daily_p95": 0.01806273197001673,
+                "days": 53,
+                "fraction": 0.0077170418006430866,
+                "quiet": 23325,
+                "runs": 159,
+                "worst_day": 0.03248259860788863
+              }
+            }
+          },
+          "two_hours": {
+            "early": {
+              "available": {
+                "alarms": 633,
+                "daily_p95": 0.0520875879282959,
+                "days": 77,
+                "fraction": 0.01903644893540238,
+                "quiet": 33252,
+                "runs": 509,
+                "worst_day": 0.0945054945054945
+              },
+              "paired": {
+                "alarms": 633,
+                "daily_p95": 0.0520875879282959,
+                "days": 77,
+                "fraction": 0.01903644893540238,
+                "quiet": 33252,
+                "runs": 509,
+                "worst_day": 0.0945054945054945
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 1121,
+                "daily_p95": 0.03748023862788962,
+                "days": 164,
+                "fraction": 0.015702699295409656,
+                "quiet": 71389,
+                "runs": 932,
+                "worst_day": 0.0945054945054945
+              },
+              "paired": {
+                "alarms": 1055,
+                "daily_p95": 0.03863406069726607,
+                "days": 155,
+                "fraction": 0.01566513727411763,
+                "quiet": 67347,
+                "runs": 877,
+                "worst_day": 0.0945054945054945
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 164,
+                "daily_p95": 0.02429106879188278,
+                "days": 25,
+                "fraction": 0.015227483751160632,
+                "quiet": 10770,
+                "runs": 146,
+                "worst_day": 0.02517162471395881
+              },
+              "paired": {
+                "alarms": 164,
+                "daily_p95": 0.02429106879188278,
+                "days": 25,
+                "fraction": 0.015227483751160632,
+                "quiet": 10770,
+                "runs": 146,
+                "worst_day": 0.02517162471395881
+              }
+            },
+            "max_abs_period_error": 0.009036448935402381,
+            "summer": {
+              "available": {
+                "alarms": 324,
+                "daily_p95": 0.03091859360152042,
+                "days": 62,
+                "fraction": 0.01183907625972887,
+                "quiet": 27367,
+                "runs": 277,
+                "worst_day": 0.048723897911832945
+              },
+              "paired": {
+                "alarms": 258,
+                "daily_p95": 0.024093479080286456,
+                "days": 53,
+                "fraction": 0.011061093247588425,
+                "quiet": 23325,
+                "runs": 222,
+                "worst_day": 0.048723897911832945
+              }
+            }
+          }
+        },
+        "numerical_step": {
+          "blocks": 87,
+          "days": [
+            98,
+            99,
+            100,
+            102,
+            103,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            117,
+            123,
+            125,
+            126,
+            130,
+            131,
+            132,
+            136,
+            137,
+            138,
+            142,
+            143,
+            146,
+            147,
+            150,
+            151,
+            153,
+            155,
+            156,
+            158,
+            159,
+            160,
+            161,
+            168,
+            169,
+            170,
+            171,
+            172,
+            175,
+            176,
+            177,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            234,
+            237,
+            238,
+            241,
+            243,
+            244,
+            245,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            255,
+            256,
+            257,
+            258,
+            261,
+            267,
+            268,
+            273,
+            277,
+            278,
+            279,
+            281,
+            282,
+            286,
+            287,
+            290,
+            292,
+            293
+          ],
+          "methods": {
+            "centered": {
+              "synthetic": {
+                "first": 63,
+                "first_five_min": 652,
+                "last": 55,
+                "last_five_min": 542,
+                "total": 3569
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 16,
+                "last": 1,
+                "last_five_min": 13,
+                "total": 102
+              }
+            },
+            "fixed": {
+              "synthetic": {
+                "first": 46,
+                "first_five_min": 450,
+                "last": 44,
+                "last_five_min": 463,
+                "total": 2727
+              },
+              "unmodified": {
+                "first": 3,
+                "first_five_min": 23,
+                "last": 2,
+                "last_five_min": 14,
+                "total": 135
+              }
+            },
+            "guarded": {
+              "synthetic": {
+                "first": 65,
+                "first_five_min": 664,
+                "last": 62,
+                "last_five_min": 637,
+                "total": 3870
+              },
+              "unmodified": {
+                "first": 2,
+                "first_five_min": 15,
+                "last": 3,
+                "last_five_min": 20,
+                "total": 114
+              }
+            },
+            "monthly": {
+              "synthetic": {
+                "first": 11,
+                "first_five_min": 135,
+                "last": 16,
+                "last_five_min": 137,
+                "total": 800
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 0,
+                "last": 0,
+                "last_five_min": 2,
+                "total": 3
+              }
+            },
+            "rank_limit": {
+              "synthetic": {
+                "first": 57,
+                "first_five_min": 334,
+                "last": 4,
+                "last_five_min": 43,
+                "total": 675
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 5,
+                "last": 1,
+                "last_five_min": 6,
+                "total": 57
+              }
+            },
+            "two_hours": {
+              "synthetic": {
+                "first": 64,
+                "first_five_min": 432,
+                "last": 6,
+                "last_five_min": 59,
+                "total": 943
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 9,
+                "last": 3,
+                "last_five_min": 15,
+                "total": 87
+              }
+            }
+          }
+        },
+        "residual_cutoff": 2.4203455733301658,
+        "scale": 0.855027412377299
+      },
+      "gps2": {
+        "calibration": {
+          "alarms": 588,
+          "daily_p95": 0.027558145903315297,
+          "days": 88,
+          "fraction": 0.009990145774576098,
+          "quiet": 58858,
+          "runs": 434,
+          "worst_day": 0.09090909090909091
+        },
+        "center": -0.0011340024630186463,
+        "fixed_cutoff": 2.8202396539534687,
+        "methods": {
+          "centered": {
+            "early": {
+              "available": {
+                "alarms": 806,
+                "daily_p95": 0.1038888888888889,
+                "days": 77,
+                "fraction": 0.0242391435101648,
+                "quiet": 33252,
+                "runs": 442,
+                "worst_day": 0.19162995594713655
+              },
+              "paired": {
+                "alarms": 806,
+                "daily_p95": 0.1038888888888889,
+                "days": 77,
+                "fraction": 0.0242391435101648,
+                "quiet": 33252,
+                "runs": 442,
+                "worst_day": 0.19162995594713655
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 1741,
+                "daily_p95": 0.07691585071522475,
+                "days": 164,
+                "fraction": 0.024387510680917227,
+                "quiet": 71389,
+                "runs": 903,
+                "worst_day": 0.1973392461197339
+              },
+              "paired": {
+                "alarms": 1485,
+                "daily_p95": 0.07289603235070034,
+                "days": 155,
+                "fraction": 0.02204997995456368,
+                "quiet": 67347,
+                "runs": 803,
+                "worst_day": 0.19162995594713655
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 18,
+                "daily_p95": 0.004578152322978959,
+                "days": 25,
+                "fraction": 0.001671309192200557,
+                "quiet": 10770,
+                "runs": 18,
+                "worst_day": 0.005633802816901409
+              },
+              "paired": {
+                "alarms": 18,
+                "daily_p95": 0.004578152322978959,
+                "days": 25,
+                "fraction": 0.001671309192200557,
+                "quiet": 10770,
+                "runs": 18,
+                "worst_day": 0.005633802816901409
+              }
+            },
+            "max_abs_period_error": 0.018338692390139334,
+            "summer": {
+              "available": {
+                "alarms": 917,
+                "daily_p95": 0.07736743953833275,
+                "days": 62,
+                "fraction": 0.03350750904373881,
+                "quiet": 27367,
+                "runs": 443,
+                "worst_day": 0.1973392461197339
+              },
+              "paired": {
+                "alarms": 661,
+                "daily_p95": 0.07152317880794702,
+                "days": 53,
+                "fraction": 0.028338692390139336,
+                "quiet": 23325,
+                "runs": 343,
+                "worst_day": 0.11208791208791209
+              }
+            }
+          },
+          "fixed": {
+            "early": {
+              "available": {
+                "alarms": 2484,
+                "daily_p95": 0.23107644461563714,
+                "days": 77,
+                "fraction": 0.04933759707629054,
+                "quiet": 50347,
+                "runs": 830,
+                "worst_day": 0.5922038980509745
+              },
+              "paired": {
+                "alarms": 1574,
+                "daily_p95": 0.26663817663817674,
+                "days": 77,
+                "fraction": 0.04733549861662456,
+                "quiet": 33252,
+                "runs": 542,
+                "worst_day": 0.6009280742459396
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 4330,
+                "daily_p95": 0.18804671325051758,
+                "days": 164,
+                "fraction": 0.039931019854846594,
+                "quiet": 108437,
+                "runs": 1606,
+                "worst_day": 0.5922038980509745
+              },
+              "paired": {
+                "alarms": 2341,
+                "daily_p95": 0.15136332417582357,
+                "days": 155,
+                "fraction": 0.03476027143005628,
+                "quiet": 67347,
+                "runs": 913,
+                "worst_day": 0.6009280742459396
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 121,
+                "daily_p95": 0.017331045626426345,
+                "days": 25,
+                "fraction": 0.007424223831144926,
+                "quiet": 16298,
+                "runs": 85,
+                "worst_day": 0.025899280575539568
+              },
+              "paired": {
+                "alarms": 16,
+                "daily_p95": 0.005562451224497379,
+                "days": 25,
+                "fraction": 0.0014856081708449396,
+                "quiet": 10770,
+                "runs": 15,
+                "worst_day": 0.006622516556291391
+              }
+            },
+            "max_abs_period_error": 0.03733549861662456,
+            "summer": {
+              "available": {
+                "alarms": 1725,
+                "daily_p95": 0.09820393829173459,
+                "days": 62,
+                "fraction": 0.041275842266462484,
+                "quiet": 41792,
+                "runs": 691,
+                "worst_day": 0.38368580060422963
+              },
+              "paired": {
+                "alarms": 751,
+                "daily_p95": 0.11831738983878275,
+                "days": 53,
+                "fraction": 0.03219721329046088,
+                "quiet": 23325,
+                "runs": 356,
+                "worst_day": 0.17633928571428573
+              }
+            }
+          },
+          "guarded": {
+            "early": {
+              "available": {
+                "alarms": 1018,
+                "daily_p95": 0.09015467904099003,
+                "days": 77,
+                "fraction": 0.030614699867677134,
+                "quiet": 33252,
+                "runs": 504,
+                "worst_day": 0.16923076923076924
+              },
+              "paired": {
+                "alarms": 1018,
+                "daily_p95": 0.09015467904099003,
+                "days": 77,
+                "fraction": 0.030614699867677134,
+                "quiet": 33252,
+                "runs": 504,
+                "worst_day": 0.16923076923076924
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 1846,
+                "daily_p95": 0.06618150061858671,
+                "days": 164,
+                "fraction": 0.025858325512333833,
+                "quiet": 71389,
+                "runs": 950,
+                "worst_day": 0.16923076923076924
+              },
+              "paired": {
+                "alarms": 1658,
+                "daily_p95": 0.06602139582272032,
+                "days": 155,
+                "fraction": 0.02461876549809197,
+                "quiet": 67347,
+                "runs": 874,
+                "worst_day": 0.16923076923076924
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 60,
+                "daily_p95": 0.010789036544850493,
+                "days": 25,
+                "fraction": 0.005571030640668524,
+                "quiet": 10770,
+                "runs": 52,
+                "worst_day": 0.013215859030837005
+              },
+              "paired": {
+                "alarms": 60,
+                "daily_p95": 0.010789036544850493,
+                "days": 25,
+                "fraction": 0.005571030640668524,
+                "quiet": 10770,
+                "runs": 52,
+                "worst_day": 0.013215859030837005
+              }
+            },
+            "max_abs_period_error": 0.020614699867677132,
+            "summer": {
+              "available": {
+                "alarms": 768,
+                "daily_p95": 0.06207055207216732,
+                "days": 62,
+                "fraction": 0.028062995578616582,
+                "quiet": 27367,
+                "runs": 394,
+                "worst_day": 0.1130820399113082
+              },
+              "paired": {
+                "alarms": 580,
+                "daily_p95": 0.055861397947333725,
+                "days": 53,
+                "fraction": 0.024866023579849947,
+                "quiet": 23325,
+                "runs": 318,
+                "worst_day": 0.06622516556291391
+              }
+            }
+          },
+          "monthly": {
+            "early": {
+              "available": {
+                "alarms": 479,
+                "daily_p95": 0.02892135642135642,
+                "days": 77,
+                "fraction": 0.009513973027191293,
+                "quiet": 50347,
+                "runs": 191,
+                "worst_day": 0.41529235382308843
+              },
+              "paired": {
+                "alarms": 275,
+                "daily_p95": 0.04230408388520972,
+                "days": 77,
+                "fraction": 0.008270179237339107,
+                "quiet": 33252,
+                "runs": 133,
+                "worst_day": 0.2576112412177986
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 590,
+                "daily_p95": 0.01587989723827874,
+                "days": 155,
+                "fraction": 0.005765716463563604,
+                "quiet": 102329,
+                "runs": 282,
+                "worst_day": 0.41529235382308843
+              },
+              "paired": {
+                "alarms": 295,
+                "daily_p95": 0.015044247787610394,
+                "days": 155,
+                "fraction": 0.004380299048212986,
+                "quiet": 67347,
+                "runs": 152,
+                "worst_day": 0.2576112412177986
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 63,
+                "daily_p95": 0.010106874038341582,
+                "days": 25,
+                "fraction": 0.0038655049699349614,
+                "quiet": 16298,
+                "runs": 49,
+                "worst_day": 0.010494752623688156
+              },
+              "paired": {
+                "alarms": 3,
+                "daily_p95": 0.0022900529338429148,
+                "days": 25,
+                "fraction": 0.0002785515320334262,
+                "quiet": 10770,
+                "runs": 3,
+                "worst_day": 0.002325581395348837
+              }
+            },
+            "max_abs_period_error": 0.009721448467966574,
+            "summer": {
+              "available": {
+                "alarms": 48,
+                "daily_p95": 0.006503445845835328,
+                "days": 53,
+                "fraction": 0.0013451406792960431,
+                "quiet": 35684,
+                "runs": 42,
+                "worst_day": 0.011881188118811881
+              },
+              "paired": {
+                "alarms": 17,
+                "daily_p95": 0.003353024960889156,
+                "days": 53,
+                "fraction": 0.0007288317256162915,
+                "quiet": 23325,
+                "runs": 16,
+                "worst_day": 0.011037527593818985
+              }
+            }
+          },
+          "rank_limit": {
+            "early": {
+              "available": {
+                "alarms": 428,
+                "daily_p95": 0.02551506490413243,
+                "days": 77,
+                "fraction": 0.012871406231204138,
+                "quiet": 33252,
+                "runs": 317,
+                "worst_day": 0.046255506607929514
+              },
+              "paired": {
+                "alarms": 428,
+                "daily_p95": 0.02551506490413243,
+                "days": 77,
+                "fraction": 0.012871406231204138,
+                "quiet": 33252,
+                "runs": 317,
+                "worst_day": 0.046255506607929514
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 786,
+                "daily_p95": 0.025302055103884363,
+                "days": 164,
+                "fraction": 0.011010099595175727,
+                "quiet": 71389,
+                "runs": 579,
+                "worst_day": 0.046255506607929514
+              },
+              "paired": {
+                "alarms": 712,
+                "daily_p95": 0.024207845134997453,
+                "days": 155,
+                "fraction": 0.010572111601110665,
+                "quiet": 67347,
+                "runs": 538,
+                "worst_day": 0.046255506607929514
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 49,
+                "daily_p95": 0.008495376371964389,
+                "days": 25,
+                "fraction": 0.0045496750232126276,
+                "quiet": 10770,
+                "runs": 46,
+                "worst_day": 0.00881057268722467
+              },
+              "paired": {
+                "alarms": 49,
+                "daily_p95": 0.008495376371964389,
+                "days": 25,
+                "fraction": 0.0045496750232126276,
+                "quiet": 10770,
+                "runs": 46,
+                "worst_day": 0.00881057268722467
+              }
+            },
+            "max_abs_period_error": 0.005450324976787373,
+            "summer": {
+              "available": {
+                "alarms": 309,
+                "daily_p95": 0.025982545370477395,
+                "days": 62,
+                "fraction": 0.011290970877334015,
+                "quiet": 27367,
+                "runs": 216,
+                "worst_day": 0.03325942350332594
+              },
+              "paired": {
+                "alarms": 235,
+                "daily_p95": 0.020937645393440837,
+                "days": 53,
+                "fraction": 0.01007502679528403,
+                "quiet": 23325,
+                "runs": 175,
+                "worst_day": 0.02810304449648712
+              }
+            }
+          },
+          "two_hours": {
+            "early": {
+              "available": {
+                "alarms": 591,
+                "daily_p95": 0.033486078886310916,
+                "days": 77,
+                "fraction": 0.017773367015517863,
+                "quiet": 33252,
+                "runs": 416,
+                "worst_day": 0.05726872246696035
+              },
+              "paired": {
+                "alarms": 591,
+                "daily_p95": 0.033486078886310916,
+                "days": 77,
+                "fraction": 0.017773367015517863,
+                "quiet": 33252,
+                "runs": 416,
+                "worst_day": 0.05726872246696035
+              }
+            },
+            "evaluation": {
+              "available": {
+                "alarms": 1109,
+                "daily_p95": 0.03247131992781645,
+                "days": 164,
+                "fraction": 0.015534606171819188,
+                "quiet": 71389,
+                "runs": 781,
+                "worst_day": 0.05726872246696035
+              },
+              "paired": {
+                "alarms": 1010,
+                "daily_p95": 0.031355776306107405,
+                "days": 155,
+                "fraction": 0.014996956063373276,
+                "quiet": 67347,
+                "runs": 724,
+                "worst_day": 0.05726872246696035
+              }
+            },
+            "late": {
+              "available": {
+                "alarms": 79,
+                "daily_p95": 0.012084359605911327,
+                "days": 25,
+                "fraction": 0.00733519034354689,
+                "quiet": 10770,
+                "runs": 73,
+                "worst_day": 0.015418502202643172
+              },
+              "paired": {
+                "alarms": 79,
+                "daily_p95": 0.012084359605911327,
+                "days": 25,
+                "fraction": 0.00733519034354689,
+                "quiet": 10770,
+                "runs": 73,
+                "worst_day": 0.015418502202643172
+              }
+            },
+            "max_abs_period_error": 0.007773367015517863,
+            "summer": {
+              "available": {
+                "alarms": 439,
+                "daily_p95": 0.03268939120387087,
+                "days": 62,
+                "fraction": 0.016041217524756093,
+                "quiet": 27367,
+                "runs": 292,
+                "worst_day": 0.04656319290465632
+              },
+              "paired": {
+                "alarms": 340,
+                "daily_p95": 0.03081821408438942,
+                "days": 53,
+                "fraction": 0.01457663451232583,
+                "quiet": 23325,
+                "runs": 235,
+                "worst_day": 0.03296703296703297
+              }
+            }
+          }
+        },
+        "numerical_step": {
+          "blocks": 87,
+          "days": [
+            98,
+            99,
+            100,
+            102,
+            103,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            117,
+            123,
+            125,
+            126,
+            130,
+            131,
+            132,
+            136,
+            137,
+            138,
+            142,
+            143,
+            146,
+            147,
+            150,
+            151,
+            153,
+            155,
+            156,
+            158,
+            159,
+            160,
+            161,
+            168,
+            169,
+            170,
+            171,
+            172,
+            175,
+            176,
+            177,
+            221,
+            222,
+            223,
+            224,
+            225,
+            226,
+            227,
+            228,
+            229,
+            230,
+            231,
+            232,
+            234,
+            237,
+            238,
+            241,
+            243,
+            244,
+            245,
+            247,
+            248,
+            249,
+            250,
+            251,
+            252,
+            253,
+            255,
+            256,
+            257,
+            258,
+            261,
+            267,
+            268,
+            273,
+            277,
+            278,
+            279,
+            281,
+            282,
+            286,
+            287,
+            290,
+            292,
+            293
+          ],
+          "methods": {
+            "centered": {
+              "synthetic": {
+                "first": 53,
+                "first_five_min": 514,
+                "last": 38,
+                "last_five_min": 396,
+                "total": 2713
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 21,
+                "last": 2,
+                "last_five_min": 25,
+                "total": 116
+              }
+            },
+            "fixed": {
+              "synthetic": {
+                "first": 51,
+                "first_five_min": 490,
+                "last": 46,
+                "last_five_min": 498,
+                "total": 2948
+              },
+              "unmodified": {
+                "first": 3,
+                "first_five_min": 33,
+                "last": 3,
+                "last_five_min": 33,
+                "total": 171
+              }
+            },
+            "guarded": {
+              "synthetic": {
+                "first": 46,
+                "first_five_min": 497,
+                "last": 51,
+                "last_five_min": 464,
+                "total": 2884
+              },
+              "unmodified": {
+                "first": 2,
+                "first_five_min": 36,
+                "last": 2,
+                "last_five_min": 38,
+                "total": 201
+              }
+            },
+            "monthly": {
+              "synthetic": {
+                "first": 12,
+                "first_five_min": 108,
+                "last": 9,
+                "last_five_min": 109,
+                "total": 652
+              },
+              "unmodified": {
+                "first": 0,
+                "first_five_min": 3,
+                "last": 0,
+                "last_five_min": 0,
+                "total": 8
+              }
+            },
+            "rank_limit": {
+              "synthetic": {
+                "first": 36,
+                "first_five_min": 262,
+                "last": 5,
+                "last_five_min": 46,
+                "total": 644
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 14,
+                "last": 0,
+                "last_five_min": 11,
+                "total": 87
+              }
+            },
+            "two_hours": {
+              "synthetic": {
+                "first": 48,
+                "first_five_min": 331,
+                "last": 6,
+                "last_five_min": 71,
+                "total": 880
+              },
+              "unmodified": {
+                "first": 1,
+                "first_five_min": 17,
+                "last": 2,
+                "last_five_min": 22,
+                "total": 121
+              }
+            }
+          }
+        },
+        "residual_cutoff": 2.774367616822782,
+        "scale": 0.9662281123973627
+      }
+    }
+  }
+}
