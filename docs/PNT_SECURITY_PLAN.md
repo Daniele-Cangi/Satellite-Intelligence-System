@@ -26,6 +26,12 @@ Le soglie trasferite dal giorno precedente non garantiscono lo stesso tasso di f
 allarmi. L'etichetta esterna riguarda la sorgente solare. Impatto locale,
 spoofing, indipendenza temporale e conferma P3 restano da verificare.
 
+La [verifica con un secondo radiotelescopio e i dati di Hel](../research/exploratory/PNT_HEL_BACKGROUND.md)
+trova 33 intervalli su 80 sopra soglia anche altrove, 35 sotto soglia e 12
+senza confronto. A Hel due ricevitori nello stesso sito producono in media
+un punteggio che supera la soglia nel 4,92% dei campioni di quiete dopo
+una calibrazione all'1%. La stabilita del tasso di allarme resta da provare.
+
 ## P2 e distribuzione spaziale delle anomalie
 
 Il [confronto su SVN63 e JammerTest](../research/exploratory/PNT_SVN63.md)

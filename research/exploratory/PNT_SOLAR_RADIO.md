@@ -15,6 +15,10 @@ It does not validate spoofing detection, an absolute UTC bound, actual
 receiver impairment or safety of a fix. Physical P2 attack qualification
 and prospective P3 remain open.
 
+The [second-telescope and Hel study](PNT_HEL_BACKGROUND.md) corroborates
+33 of 80 high bins at a second instrument. It also finds large changes in
+quiet alarm rates following calibration on a different seasonal background.
+
 [Study code](pnt_solar_radio.py) · [Scores, provenance and decisions](results/pnt_solar_radio_v1.json.gz)
 · [Offline tests](tests/test_pnt_solar_radio.py)
 

@@ -1,0 +1,2263 @@
+{
+  "australia": [
+    {
+      "event": "2025-05-19",
+      "name": "L250519.SRD",
+      "sha256": "0bd9922081bb425548d8a0e973b8df9aa7866aca12b9fb81c2518b74f534c026",
+      "size": 5443200,
+      "url": "https://downloads.sws.bom.gov.au/wdc/wdc_solradio/data/learmonth/SRD/2025/L250519.SRD"
+    },
+    {
+      "event": "2025-05-26",
+      "name": "L250526.SRD",
+      "sha256": "c24fe36aef538e1aa6f7b8182589db6a48149fb679f1396f768d0389a989139d",
+      "size": 2460717,
+      "url": "https://downloads.sws.bom.gov.au/wdc/wdc_solradio/data/learmonth/SRD/2025/L250526.SRD"
+    }
+  ],
+  "hel": {
+    "name": "hel.tar.gz",
+    "sha256": "094ee939172bf462da346895aebdf2de446001f93bb0c824457d17435053a791",
+    "size": 22075680,
+    "url": "https://zenodo.org/api/records/22092085/files/HPO_GNSS_interference_2025.tar.gz/content"
+  },
+  "other": [
+    {
+      "event": "2006-12-06",
+      "name": "06DEC06.PHF.gz",
+      "sha256": "49d251186faf52dfc225b43a1ff0c07f48ec8bef5b6abdd72468e1c8b837b530",
+      "size": 303845,
+      "station": "PHFF",
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/palehua/2006/12/06DEC06.PHF.gz",
+      "width": 6
+    },
+    {
+      "event": "2011-09-24",
+      "name": "24SEP11.LIS.gz",
+      "sha256": "f549016dfff14560ba152250fae4288be03e9e080fe6d4fab0ae1149507c514a",
+      "size": 445780,
+      "station": "LISS",
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2011/09/24SEP11.LIS.gz",
+      "width": 7
+    },
+    {
+      "event": "2012-03-04",
+      "name": "04MAR12.K7O.gz",
+      "sha256": "3e5dbc161d72d1a3eb268ff0f455d23e33fcfb1da25f20410902d6ca26bdc19a",
+      "size": 264186,
+      "station": "K7OL",
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/sagamore-hill/2012/03/04MAR12.K7O.gz",
+      "width": 7
+    },
+    {
+      "event": "2012-03-04",
+      "name": "04MAR12.APL.gz",
+      "sha256": "63a3e01b2f5e0bb5263b89b0faa4da28a87cbc0bea1e20233735faa6a52ecf99",
+      "size": 198767,
+      "station": "APLM",
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/learmonth/2012/03/04MAR12.APL.gz",
+      "width": 7
+    },
+    {
+      "event": "2017-09-06",
+      "name": "06sep17.apl.gz",
+      "sha256": "7c19d6b9d4969ba6f02378426287c0e1aab1bce72c96bdf750e9f2b7240a01e2",
+      "size": 461379,
+      "station": "APLM",
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/learmonth/2017/09/06sep17.apl.gz",
+      "width": 8
+    }
+  ],
+  "san_vito": [
+    {
+      "name": "01jan25.lis.gz",
+      "sha256": "5482a6545747e0c359414989833f726fd5c36e8ccd770c3bade46ae88e1a84d3",
+      "size": 331932,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/01jan25.lis.gz"
+    },
+    {
+      "name": "02jan25.lis.gz",
+      "sha256": "208ccc983f1cb4da7ea277efe5108224b4ef77a1d4e47f654bd7e1ad05168a7a",
+      "size": 360612,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/02jan25.lis.gz"
+    },
+    {
+      "name": "03jan25.lis.gz",
+      "sha256": "90d95d10178f53363b719186f3bedf6838cdbe759bcbde6e4144afd0b7f5e964",
+      "size": 341669,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/03jan25.lis.gz"
+    },
+    {
+      "name": "04jan25.lis.gz",
+      "sha256": "8a0504c96aaa80efbfef69d2353cde07b9ebfe566838cd87772d63e3cd6c196b",
+      "size": 335059,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/04jan25.lis.gz"
+    },
+    {
+      "name": "05jan25.lis.gz",
+      "sha256": "c1e4e0013e307190657c21f9355aa0c02f762f5fb896215a6e848c65faa7feeb",
+      "size": 340818,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/05jan25.lis.gz"
+    },
+    {
+      "name": "06jan25.lis.gz",
+      "sha256": "db93df1b649ca1e177b307eae9dd166aec7e42b7705d5049f9ebae5abeca9a1f",
+      "size": 315090,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/06jan25.lis.gz"
+    },
+    {
+      "name": "07jan25.lis.gz",
+      "sha256": "058fdac6ad8e878345061b4a59f0943e112c57d868992475e41c7e12c94c96be",
+      "size": 335935,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/07jan25.lis.gz"
+    },
+    {
+      "name": "08jan25.lis.gz",
+      "sha256": "88cb3cee18824f4c600d9f8542f3cac2ab26c7cefd026c25457d3f073ddb635b",
+      "size": 307540,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/08jan25.lis.gz"
+    },
+    {
+      "name": "09jan25.lis.gz",
+      "sha256": "4699f4b1f5d317acf56c14fe0e3f8a6de08821480d765e00573b56cf85b60790",
+      "size": 341882,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/09jan25.lis.gz"
+    },
+    {
+      "name": "10jan25.lis.gz",
+      "sha256": "30f88f3b4c38984145cf8d4e296326c6f67854ae3ab30bd0fa397e7979fb48c4",
+      "size": 331069,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/10jan25.lis.gz"
+    },
+    {
+      "name": "11jan25.lis.gz",
+      "sha256": "a582c86ececc4fbefc85940f424de766ebdba1b66f0ace6c7ebce520336217b0",
+      "size": 328901,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/11jan25.lis.gz"
+    },
+    {
+      "name": "12jan25.lis.gz",
+      "sha256": "77e8a55fb16f58329f88d161f915595a396aae0494ab2e94d50944285f471e10",
+      "size": 344327,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/12jan25.lis.gz"
+    },
+    {
+      "name": "13jan25.lis.gz",
+      "sha256": "28d64887334d165be7b19ee897d988bdc2a5e43d973b0a256d0cd055d88dad0c",
+      "size": 363685,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/13jan25.lis.gz"
+    },
+    {
+      "name": "14jan25.lis.gz",
+      "sha256": "f99a1041448fc16eaacec44e19bcc4dc1fc1a682a9d90cc0230471584ea3cfba",
+      "size": 312788,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/14jan25.lis.gz"
+    },
+    {
+      "name": "15jan25.lis.gz",
+      "sha256": "09a41b20f4703bf194389d6a2274fe4469cd1af715cbc0b8bb5c3be736630d83",
+      "size": 325253,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/15jan25.lis.gz"
+    },
+    {
+      "name": "16jan25.lis.gz",
+      "sha256": "8638edaf9b1f1f18040b63f9da3076c1dc96ebe9dd7a2138f9dcdf2bf36534e0",
+      "size": 342348,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/16jan25.lis.gz"
+    },
+    {
+      "name": "17jan25.lis.gz",
+      "sha256": "09555fce074510a1e99b08efc7013750413d31897c6bc88ee1cc9b9aeaeccc39",
+      "size": 358934,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/17jan25.lis.gz"
+    },
+    {
+      "name": "18jan25.lis.gz",
+      "sha256": "5804ef036a0110b4be9aaa73cd21c72a3eb2dc3612357748cc326d76ade8caae",
+      "size": 359646,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/18jan25.lis.gz"
+    },
+    {
+      "name": "19jan25.lis.gz",
+      "sha256": "2731753a6b701b98797ac9bf2e8e09ab351a3401fd484b78551688ad56a02559",
+      "size": 365049,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/19jan25.lis.gz"
+    },
+    {
+      "name": "20jan25.lis.gz",
+      "sha256": "9a964feec9ffa60071ce7427313cf0fffee1cc7c01272e058725fdf2b4dfbe1f",
+      "size": 372988,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/20jan25.lis.gz"
+    },
+    {
+      "name": "21jan25.lis.gz",
+      "sha256": "bbb8daa7f6a2e2bc6b56e7a6158ff7005223edee377971be3e8e42bf0fa24c13",
+      "size": 337880,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/21jan25.lis.gz"
+    },
+    {
+      "name": "22jan25.lis.gz",
+      "sha256": "d46bcc169acbdf7dfb6bc4a7d226c2ebcb3ae91c354e03d04afa0f75f64d4f30",
+      "size": 346224,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/22jan25.lis.gz"
+    },
+    {
+      "name": "23jan25.lis.gz",
+      "sha256": "515d518bff82d38d1711dc2b4d5680712e630d2f264464d209fdf52b424aa30e",
+      "size": 371639,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/23jan25.lis.gz"
+    },
+    {
+      "name": "24jan25.lis.gz",
+      "sha256": "442bf15d6192da747f696f53a23caa4cb67f1ba01218a379e762660d15dd5fe7",
+      "size": 360818,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/24jan25.lis.gz"
+    },
+    {
+      "name": "25jan25.lis.gz",
+      "sha256": "58e0122bab6a089678bf12a396002eedfad17e20baa53da95bed1207e80da3aa",
+      "size": 358681,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/25jan25.lis.gz"
+    },
+    {
+      "name": "26jan25.lis.gz",
+      "sha256": "0c44e3a4fa22373b0b810505c840b59521844f26d2d9fe4774d50b77a3073eb3",
+      "size": 366488,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/26jan25.lis.gz"
+    },
+    {
+      "name": "27jan25.lis.gz",
+      "sha256": "09efaf4c003724587cb88e342204bcf08daae7e063aa989474256e2e9d878b82",
+      "size": 332849,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/27jan25.lis.gz"
+    },
+    {
+      "name": "28jan25.lis.gz",
+      "sha256": "d442b9216758e38e71a1189ab1ee63ce64dc0c621f05f511159afbf383de885f",
+      "size": 347566,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/28jan25.lis.gz"
+    },
+    {
+      "name": "29jan25.lis.gz",
+      "sha256": "eba5299c44a9f4f448ffe2ff755dac1f47c8a2b12fd40f83084f699948024318",
+      "size": 344900,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/29jan25.lis.gz"
+    },
+    {
+      "name": "30jan25.lis.gz",
+      "sha256": "5486060bc78f06c5bed56fe3900e966017d36aeab30483fe4a302b0a9505ec1a",
+      "size": 301543,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/30jan25.lis.gz"
+    },
+    {
+      "name": "31jan25.lis.gz",
+      "sha256": "e09760cada9c5e222754317546163f6adf1e080398e94982202d55d83a881aab",
+      "size": 352672,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/01/31jan25.lis.gz"
+    },
+    {
+      "name": "01feb25.lis.gz",
+      "sha256": "7aaf2b13c57c7f51b58909fb2edd84b0fad2b79fb4ae10ccf30f9f9994b5c9c1",
+      "size": 341091,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/01feb25.lis.gz"
+    },
+    {
+      "name": "02feb25.lis.gz",
+      "sha256": "b6b3cab665f0b96f50e3247a2cedc84d1bd195cbc9666460171968ea2ed01f38",
+      "size": 359354,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/02feb25.lis.gz"
+    },
+    {
+      "name": "03feb25.lis.gz",
+      "sha256": "b6ff315fb65369b0b0d6702b79219a1ccaf98b5f7c6f1c18d887d17ccf556c49",
+      "size": 379587,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/03feb25.lis.gz"
+    },
+    {
+      "name": "04feb25.lis.gz",
+      "sha256": "7548b59a9dae68394ec25a474e3ae94fb601a60203ae22e8b961c4f2354b754b",
+      "size": 368833,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/04feb25.lis.gz"
+    },
+    {
+      "name": "05feb25.lis.gz",
+      "sha256": "694be6aa70dd6b35f57c188da79cf429ff20217e75239ead3341117447e48280",
+      "size": 355852,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/05feb25.lis.gz"
+    },
+    {
+      "name": "06feb25.lis.gz",
+      "sha256": "557bb679310afdbd2723302bc316ac9182fa84397e1fbbc9190a129efd010842",
+      "size": 361620,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/06feb25.lis.gz"
+    },
+    {
+      "name": "07feb25.lis.gz",
+      "sha256": "534e923d128cd703bede786a6cd2d8903bd954b9a2041e3fb84e4a1192681755",
+      "size": 378756,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/07feb25.lis.gz"
+    },
+    {
+      "name": "08feb25.lis.gz",
+      "sha256": "858780b16e688cbef6a1d086a666ef864f93286d27a749734c4402feb61aff64",
+      "size": 370942,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/08feb25.lis.gz"
+    },
+    {
+      "name": "09feb25.lis.gz",
+      "sha256": "c891acddd7ca54c9666eb94bf05a5561785daf9a71c07f6a23722c920d7870e2",
+      "size": 348332,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/09feb25.lis.gz"
+    },
+    {
+      "name": "10feb25.lis.gz",
+      "sha256": "4f63a376fe97bd1c3209e9454cc3d172fde424f04c60891b271330c97e8a5d7a",
+      "size": 362152,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/10feb25.lis.gz"
+    },
+    {
+      "name": "11feb25.lis.gz",
+      "sha256": "6c18b86d8a0d671d28bf72c97a9a6543bbb3d851e0d2cbcbf7eb77c43739cb13",
+      "size": 360525,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/11feb25.lis.gz"
+    },
+    {
+      "name": "12feb25.lis.gz",
+      "sha256": "2e2d1efd69ce76ada7c9aacf7bd7d66cb61af2d3454c28ec003443a830e8b5bf",
+      "size": 342181,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/12feb25.lis.gz"
+    },
+    {
+      "name": "13feb25.lis.gz",
+      "sha256": "8f09929c6bdd9089a89cc33faa308d9ae43bc093dd160218a28df227e6057dbd",
+      "size": 380702,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/13feb25.lis.gz"
+    },
+    {
+      "name": "14feb25.lis.gz",
+      "sha256": "6fc91aadd419b95c2445bde54bf27de4244380f0dae376e5fa52c9e77c5e5a4a",
+      "size": 379359,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/14feb25.lis.gz"
+    },
+    {
+      "name": "15feb25.lis.gz",
+      "sha256": "3f6456cc5de1242bc7e38e04aa0fbf725c722ddccb011589bce8b5c8da616065",
+      "size": 370821,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/15feb25.lis.gz"
+    },
+    {
+      "name": "16feb25.lis.gz",
+      "sha256": "1ca459e0be7cd0172025fee0bb2b3b7e54442b90e264e8effde717c2bc777a9f",
+      "size": 363522,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/16feb25.lis.gz"
+    },
+    {
+      "name": "17feb25.lis.gz",
+      "sha256": "13c622576e36c6a92ecd2f337878a0d4a4f4d643a9630cb3a605493de5c1cab4",
+      "size": 376834,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/17feb25.lis.gz"
+    },
+    {
+      "name": "18feb25.lis.gz",
+      "sha256": "c5d11c169690a35e1f9b3885bffb93ed0a73a8a27373000dafe043c84f6643d5",
+      "size": 352303,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/18feb25.lis.gz"
+    },
+    {
+      "name": "19feb25.lis.gz",
+      "sha256": "e43b40271f1bc5e0e2bbd5afdf2c6918dbcf0b22f8ff4f4c7d7d305007dd5dc8",
+      "size": 379609,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/19feb25.lis.gz"
+    },
+    {
+      "name": "20feb25.lis.gz",
+      "sha256": "411e12a4205f8d8cb373e5c78c4504a66c0650d70ba57f587b796b377fdd6517",
+      "size": 382981,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/20feb25.lis.gz"
+    },
+    {
+      "name": "21feb25.lis.gz",
+      "sha256": "cb6214373fc819a71395cc3e073c2b347382a22e5031748d864975ab24037d09",
+      "size": 394941,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/21feb25.lis.gz"
+    },
+    {
+      "name": "22feb25.lis.gz",
+      "sha256": "9ecfc2e22dae28bfcc719c52710db6427bf324ca52a07417ef7d8180691c2aa4",
+      "size": 403462,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/22feb25.lis.gz"
+    },
+    {
+      "name": "23feb25.lis.gz",
+      "sha256": "89d2f65c279d9638e01f0a414cf9e9149525397598e261696c4fa588bbcdd66d",
+      "size": 385203,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/23feb25.lis.gz"
+    },
+    {
+      "name": "24feb25.lis.gz",
+      "sha256": "4ccaaaeba499774b23701f4507f5e0dfcf87ed26dd3dce255318ca44378e5e61",
+      "size": 389002,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/24feb25.lis.gz"
+    },
+    {
+      "name": "25feb25.lis.gz",
+      "sha256": "9817d607cfcd66c63ca72ae5ef72d5f2c716ab0f0f18330c4aa7c0fd01d21fa1",
+      "size": 403454,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/25feb25.lis.gz"
+    },
+    {
+      "name": "26feb25.lis.gz",
+      "sha256": "9dda7b1d1c526f287c2c0e7a6d60da791d8f838cfc73e4910d0fc603ed922bf3",
+      "size": 411631,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/26feb25.lis.gz"
+    },
+    {
+      "name": "27feb25.lis.gz",
+      "sha256": "41d1fae7060d5eb93f20cad80d670dc9265cff49612e0b16c9e010ae88d15d9b",
+      "size": 369381,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/27feb25.lis.gz"
+    },
+    {
+      "name": "28feb25.lis.gz",
+      "sha256": "8f9a235fed59d9372f0bf8fe82b39796d7957ba6babbea5dbe173f7da3e07ab8",
+      "size": 375123,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/02/28feb25.lis.gz"
+    },
+    {
+      "name": "01mar25.lis.gz",
+      "sha256": "ccf3683a227400e55c5bd4845c2af2afbbad25f1d13b382dd3941890fce09219",
+      "size": 363242,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/01mar25.lis.gz"
+    },
+    {
+      "name": "02mar25.lis.gz",
+      "sha256": "9cdbbb0867b3f802bb6f1caff0d3d111974ba809e131aeec2b22809fb015bfb5",
+      "size": 377988,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/02mar25.lis.gz"
+    },
+    {
+      "name": "03mar25.lis.gz",
+      "sha256": "e3b7fb0cb0cc0be5680791b3cbee00cb07ec471e22db555e2c9410a761524fbd",
+      "size": 385554,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/03mar25.lis.gz"
+    },
+    {
+      "name": "04mar25.lis.gz",
+      "sha256": "21630f35c6e2a54f9a8a712ee607e14732a6cf9dbe8912fcc49836db6d4a0f13",
+      "size": 388957,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/04mar25.lis.gz"
+    },
+    {
+      "name": "05mar25.lis.gz",
+      "sha256": "b98879610fe489cc4578594b33ac64a626729e42f291add390477e7da9fe5d96",
+      "size": 392496,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/05mar25.lis.gz"
+    },
+    {
+      "name": "06mar25.lis.gz",
+      "sha256": "4d848afc937a2a5acfaab147d626ce64174c6ba0d84521c87e960190a8889ee0",
+      "size": 406530,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/06mar25.lis.gz"
+    },
+    {
+      "name": "07mar25.lis.gz",
+      "sha256": "450470310b50261d361f16f7c9c47f229ba2e89c8875b63bfdd37fd87f5cbf3d",
+      "size": 421082,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/07mar25.lis.gz"
+    },
+    {
+      "name": "08mar25.lis.gz",
+      "sha256": "b5d36501ce3b9bcd0ffda2fdd81be421142b50c7c76849160425b5f7f2160da2",
+      "size": 416589,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/08mar25.lis.gz"
+    },
+    {
+      "name": "09mar25.lis.gz",
+      "sha256": "5d8cc1a327a57cef071f526b36402f024c58c6ce8bf853db0afdd91ea7229065",
+      "size": 427820,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/09mar25.lis.gz"
+    },
+    {
+      "name": "10mar25.lis.gz",
+      "sha256": "5352efb6846dc0e9205b0f0b9d30bf6d6947f7f71e45df44b68c8b7114637efe",
+      "size": 411237,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/10mar25.lis.gz"
+    },
+    {
+      "name": "11mar25.lis.gz",
+      "sha256": "c8de9f6f818d12d6e2187e538eb75f89ded2ecae6eb84630db79666f9ee99b20",
+      "size": 390830,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/11mar25.lis.gz"
+    },
+    {
+      "name": "12mar25.lis.gz",
+      "sha256": "b054cd54d33ae76948f0c7a1e62f379c3e7b61eb5b1896d2da2062dba03d4e7e",
+      "size": 410266,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/12mar25.lis.gz"
+    },
+    {
+      "name": "13mar25.lis.gz",
+      "sha256": "2708f85384c4284b46fec0a9e14edb4d21bf8749a5636db73b4706aa8b56a1d4",
+      "size": 404692,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/13mar25.lis.gz"
+    },
+    {
+      "name": "14mar25.lis.gz",
+      "sha256": "d1232745d65dd9f362dbd3d61b81ffb459b9a58819fa4c3cbe9d0f211bb94390",
+      "size": 433819,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/14mar25.lis.gz"
+    },
+    {
+      "name": "15mar25.lis.gz",
+      "sha256": "9e0745d35252cfedc35c1eb4d31701f008cf6751ad81ffbd4b28ec6443c558a7",
+      "size": 433824,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/15mar25.lis.gz"
+    },
+    {
+      "name": "16mar25.lis.gz",
+      "sha256": "ae4b2abd77350b0d65d53a225dcc906be5fe44a1592c7803a08dc85cf7c65652",
+      "size": 443356,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/16mar25.lis.gz"
+    },
+    {
+      "name": "17mar25.lis.gz",
+      "sha256": "fc0847656a955dceb23df832848eefea7fbb49e8c67c1e30cd74bbb6343f0439",
+      "size": 415623,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/17mar25.lis.gz"
+    },
+    {
+      "name": "18mar25.lis.gz",
+      "sha256": "0ee2bfdc0407a5decdb07d4c9bf396201c0ae152f71167fee43f8feed754b899",
+      "size": 419483,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/18mar25.lis.gz"
+    },
+    {
+      "name": "19mar25.lis.gz",
+      "sha256": "d2b03a60925b8ec57297fd2492317e94e8f38abfed22d6137a1b68aff2f5812d",
+      "size": 404714,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/19mar25.lis.gz"
+    },
+    {
+      "name": "20mar25.lis.gz",
+      "sha256": "013f33e8b085279a24d03375183e857448b43187244a1594d91d0d583ed2cb58",
+      "size": 403390,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/20mar25.lis.gz"
+    },
+    {
+      "name": "21mar25.lis.gz",
+      "sha256": "b7b996031cc735a3866cd4e8dab17a05a412cd5600ae583ecf6c629bb752490c",
+      "size": 430657,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/21mar25.lis.gz"
+    },
+    {
+      "name": "22mar25.lis.gz",
+      "sha256": "3760b7002897baba8b0b50a499ae13435e23a420e08f0345c5e0c33f8c9839f0",
+      "size": 425080,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/22mar25.lis.gz"
+    },
+    {
+      "name": "23mar25.lis.gz",
+      "sha256": "884517a8e9bed01d16e5a6d6b2fb059be779b788c1a62a1b0430e9663ed2bf8a",
+      "size": 438001,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/23mar25.lis.gz"
+    },
+    {
+      "name": "24mar25.lis.gz",
+      "sha256": "a977be5a8b9756104132eb83aae44d7723036149d811c529e4aa47bfa3061b0a",
+      "size": 413988,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/24mar25.lis.gz"
+    },
+    {
+      "name": "25mar25.lis.gz",
+      "sha256": "84150133eb27b628f80430a759722edbe9ea57074e684f77cd1f0875b7b59343",
+      "size": 404963,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/25mar25.lis.gz"
+    },
+    {
+      "name": "26mar25.lis.gz",
+      "sha256": "3b1f020f8f606fa288b1225f5a08f1a0850688c621e7f30aa0a6fc0147d17b40",
+      "size": 425218,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/26mar25.lis.gz"
+    },
+    {
+      "name": "27mar25.lis.gz",
+      "sha256": "3bb25266c013bcba01bc8225a1668643f7cdc93bd6049f6dab1bb66d9cbeb1d6",
+      "size": 422619,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/27mar25.lis.gz"
+    },
+    {
+      "name": "28mar25.lis.gz",
+      "sha256": "9cf1dedd8c146c674eb5159de4cb64fde5436eb7a2cd374b3adb02c381299e3a",
+      "size": 374756,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/28mar25.lis.gz"
+    },
+    {
+      "name": "29mar25.lis.gz",
+      "sha256": "35096d948cf1b019103192bac0a4d2bbdd75e3f470ed62d3d8779bb4405abde4",
+      "size": 409553,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/29mar25.lis.gz"
+    },
+    {
+      "name": "30mar25.lis.gz",
+      "sha256": "950cbcb3146bc824da37d73ae0b64b875fa160af499009731bfd431707eb4f27",
+      "size": 432128,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/30mar25.lis.gz"
+    },
+    {
+      "name": "31mar25.lis.gz",
+      "sha256": "7405a5ec8ae9375855c4aba44cefdd547637e8e62b140d7581ee236e66690fa2",
+      "size": 441789,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/03/31mar25.lis.gz"
+    },
+    {
+      "name": "01apr25.lis.gz",
+      "sha256": "4f67c5e9372026d54dc58000af51bcbc1e2a901e03314fce4520bc85fc4bb052",
+      "size": 447014,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/01apr25.lis.gz"
+    },
+    {
+      "name": "02apr25.lis.gz",
+      "sha256": "bcbb89246fa1f135fbd4430ea7f66dc2cd4569905294d09c735765e6ad89caef",
+      "size": 464842,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/02apr25.lis.gz"
+    },
+    {
+      "name": "03apr25.lis.gz",
+      "sha256": "128faf6f93fb7ab8492713670bfb49b1ea2f4e55df2fc084daa5ff7c720afe9b",
+      "size": 466412,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/03apr25.lis.gz"
+    },
+    {
+      "name": "04apr25.lis.gz",
+      "sha256": "ca97cb9f815373636d4fe8cb18a7bffc2a8e1fd5da4f9c9f48954b328b6de9b8",
+      "size": 468578,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/04apr25.lis.gz"
+    },
+    {
+      "name": "05apr25.lis.gz",
+      "sha256": "e8f6b52448153bbc179b357e647fc33a12652e7d423d460a700f0810660c3043",
+      "size": 446789,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/05apr25.lis.gz"
+    },
+    {
+      "name": "06apr25.lis.gz",
+      "sha256": "7a792deead32270009bb3357b942f7433c2b385df6d2947c6836bc0295576e92",
+      "size": 474744,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/06apr25.lis.gz"
+    },
+    {
+      "name": "07apr25.lis.gz",
+      "sha256": "ef5c2eb0f0e29da3108e019730a02ef55ed01821bf368eb0df750c2c6cac18e4",
+      "size": 457867,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/07apr25.lis.gz"
+    },
+    {
+      "name": "08apr25.lis.gz",
+      "sha256": "7b0fd8224cf8ced195852f8f91ac66fc41f5eaebb02482d8eea0c2ba45758002",
+      "size": 447838,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/08apr25.lis.gz"
+    },
+    {
+      "name": "09apr25.lis.gz",
+      "sha256": "d94073f10cea75d34bf98bc82a443f35f3a33fae7b3f757340cf89f206ccd00e",
+      "size": 432439,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/09apr25.lis.gz"
+    },
+    {
+      "name": "10apr25.lis.gz",
+      "sha256": "0413070dde0eb2be2be81edaba61dcb7e84f59a5b8afaef2311e6c8f2aff5e6a",
+      "size": 435859,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/10apr25.lis.gz"
+    },
+    {
+      "name": "11apr25.lis.gz",
+      "sha256": "2d5613395e83a3fdd6d95052e26bf28bdf46ebfe3395bd2f479f5c360962ace5",
+      "size": 473541,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/11apr25.lis.gz"
+    },
+    {
+      "name": "12apr25.lis.gz",
+      "sha256": "e6a02f10599ee4ccd275a77e94a17414720319ad267464df096c1da3cd0b9085",
+      "size": 509942,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/12apr25.lis.gz"
+    },
+    {
+      "name": "13apr25.lis.gz",
+      "sha256": "21e865119a08facdceea3ab954f4d4c87002d9f8730338d9e9accd7ff9dfd2ac",
+      "size": 494503,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/13apr25.lis.gz"
+    },
+    {
+      "name": "14apr25.lis.gz",
+      "sha256": "a838e4fae7a0881c1dd14b7daf9a187a8db67bfd6c5413e2f7ad0ba475d019fe",
+      "size": 504349,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/14apr25.lis.gz"
+    },
+    {
+      "name": "15apr25.lis.gz",
+      "sha256": "3caa9fa921c60d8a6ad1923061666a9f561e7e8f643581ca5f1753f8a444bcd1",
+      "size": 380867,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/15apr25.lis.gz"
+    },
+    {
+      "name": "16apr25.lis.gz",
+      "sha256": "36ba601767d6e5d7eb58531d3c56948724060c2012b9071e630a929e9670bf8d",
+      "size": 517147,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/16apr25.lis.gz"
+    },
+    {
+      "name": "17apr25.lis.gz",
+      "sha256": "01abee6b19aa762f48aadb94bdf65bea6e44de81c46bce1176fef5f3e517636b",
+      "size": 493532,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/17apr25.lis.gz"
+    },
+    {
+      "name": "18apr25.lis.gz",
+      "sha256": "dab6bee1738360ae564cf0aa00303ba5d0e9eb83a0c79c3203b49a7b29ba7ddb",
+      "size": 457626,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/18apr25.lis.gz"
+    },
+    {
+      "name": "19apr25.lis.gz",
+      "sha256": "3ae22f9dc3d5ed5079191b570c05fa5f54b87461636b076c4a47e6c2e4d038a7",
+      "size": 447505,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/19apr25.lis.gz"
+    },
+    {
+      "name": "20apr25.lis.gz",
+      "sha256": "bb3404d52e11c4d3e9e6a23955292fae4d1da9975377830c017c34cfdbe21d25",
+      "size": 485166,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/20apr25.lis.gz"
+    },
+    {
+      "name": "21apr25.lis.gz",
+      "sha256": "013b5215c59572597748f5fd95cc7c5549d0210459c7a6631be5ab67e5142b8f",
+      "size": 476458,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/21apr25.lis.gz"
+    },
+    {
+      "name": "22apr25.lis.gz",
+      "sha256": "49e9c40dc723aecb29577c66a31033909bcbe6ed74a93b479fadab6f8b45275c",
+      "size": 507583,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/22apr25.lis.gz"
+    },
+    {
+      "name": "23apr25.lis.gz",
+      "sha256": "091c94b06f0e4c193f02bbc4c8fcba97eb5a219a50bb822b45ecf274f9128c84",
+      "size": 477417,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/23apr25.lis.gz"
+    },
+    {
+      "name": "24apr25.lis.gz",
+      "sha256": "400826f9a44058ca3cece9ab90d156ae6a069dc7b3bd7f004bf5f31f4d548a65",
+      "size": 444334,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/24apr25.lis.gz"
+    },
+    {
+      "name": "25apr25.lis.gz",
+      "sha256": "72c067cb579eae9d01e66d2387b6ccadff0c1001eb6a6d283f13c0db25e06fe3",
+      "size": 463380,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/25apr25.lis.gz"
+    },
+    {
+      "name": "26apr25.lis.gz",
+      "sha256": "3407c7abc40e9745853d78da6d0d2184dd3e78e1f9f999866cf7947d6ef2705e",
+      "size": 461576,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/26apr25.lis.gz"
+    },
+    {
+      "name": "27apr25.lis.gz",
+      "sha256": "57e5844727bf9af3ff2af9f1991184c2bf6e716891e329331c0495787f4ce98d",
+      "size": 467537,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/27apr25.lis.gz"
+    },
+    {
+      "name": "28apr25.lis.gz",
+      "sha256": "84d8d5ccca4a75070787391b107b4d810472c4ab3690c07c26c999067d349992",
+      "size": 502058,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/28apr25.lis.gz"
+    },
+    {
+      "name": "29apr25.lis.gz",
+      "sha256": "1445f4609377a8d945c5f0eb90e5818fd114f84293261dab2a56f0949d59813a",
+      "size": 498728,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/29apr25.lis.gz"
+    },
+    {
+      "name": "30apr25.lis.gz",
+      "sha256": "a34da7811d516545e2d2596105a7ca0be1fc4721be3f6b6bb91d73f46ba0bb59",
+      "size": 520189,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/04/30apr25.lis.gz"
+    },
+    {
+      "name": "01may25.lis.gz",
+      "sha256": "beb9c57ed29d518691ea2917afd06bbf22c6a2d38e0c6871fd9c3150dc89f868",
+      "size": 523465,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/01may25.lis.gz"
+    },
+    {
+      "name": "02may25.lis.gz",
+      "sha256": "d4ed9c39e67c7041fc6b9005a88382eeac559af88fb4df1a6dedd7419f6af26c",
+      "size": 506181,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/02may25.lis.gz"
+    },
+    {
+      "name": "03may25.lis.gz",
+      "sha256": "d12a3a50f5473a685dcd7e6fa7210ec3ad22d0d8cbf77d5e06736b390958ad10",
+      "size": 517463,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/03may25.lis.gz"
+    },
+    {
+      "name": "04may25.lis.gz",
+      "sha256": "f3ceaa87f19d528357f64257156f35d6f4cf35c0bf364c125f2d6b82b4ccf02b",
+      "size": 529344,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/04may25.lis.gz"
+    },
+    {
+      "name": "05may25.lis.gz",
+      "sha256": "cc1760bff09bcb1e4b39b7b8a2e0b8c90df642ff428fc2414596eca755e75689",
+      "size": 541062,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/05may25.lis.gz"
+    },
+    {
+      "name": "06may25.lis.gz",
+      "sha256": "4ce5b784401d00260f21aa72f51d704b308ff0df1cd4ec1594dc98b3301dc327",
+      "size": 506440,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/06may25.lis.gz"
+    },
+    {
+      "name": "07may25.lis.gz",
+      "sha256": "6779919286ca5b9b8876db1b460034eb418b012f7cbe86f006df7aac4bb44efb",
+      "size": 529062,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/07may25.lis.gz"
+    },
+    {
+      "name": "08may25.lis.gz",
+      "sha256": "dc1a1b4ab99956b25b56e872bdeab5e348c8ec4b6fe6675200ca0ffe26b9aaa2",
+      "size": 502733,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/08may25.lis.gz"
+    },
+    {
+      "name": "09may25.lis.gz",
+      "sha256": "6a5a3d36badc10920442ff86ea416fd44cdb7e31d7111d4d144112966424e135",
+      "size": 526309,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/09may25.lis.gz"
+    },
+    {
+      "name": "10may25.lis.gz",
+      "sha256": "e6859d0edb12b26aa96f1f11af7b08b53a66b34bc79c733952c260e2d463cb7a",
+      "size": 512682,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/10may25.lis.gz"
+    },
+    {
+      "name": "11may25.lis.gz",
+      "sha256": "5a67ba8f2607599e61633ea51d33671b97cd674ca95d21d0164d8174cf8d4b03",
+      "size": 516858,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/11may25.lis.gz"
+    },
+    {
+      "name": "12may25.lis.gz",
+      "sha256": "5e51e27630cf5e94cff936000152a68d33a94cf73d38151983042baaafb3c08a",
+      "size": 496347,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/12may25.lis.gz"
+    },
+    {
+      "name": "13may25.lis.gz",
+      "sha256": "e2900a27f514ae26859569f327df3c6e585db04bf7df8f03c891c2a74a32c381",
+      "size": 501389,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/13may25.lis.gz"
+    },
+    {
+      "name": "14may25.lis.gz",
+      "sha256": "ebf78c0901ff82ee1ea1dd23891385849b647bd8ecfbfb9ba6f114974d3e8ecc",
+      "size": 513434,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/14may25.lis.gz"
+    },
+    {
+      "name": "15may25.lis.gz",
+      "sha256": "2e71a2386cd5deb05b8d81c602c5a419ec96b59074c18bd7a3fafd479fed1164",
+      "size": 514507,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/15may25.lis.gz"
+    },
+    {
+      "name": "16may25.lis.gz",
+      "sha256": "85bf59d65afe16c9e518ad537abb99a92b9e35cb6879c33e9fb7e7ef593c4811",
+      "size": 477507,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/16may25.lis.gz"
+    },
+    {
+      "name": "17may25.lis.gz",
+      "sha256": "8d2a1184c46bfe43d29c3678ecfcc75354529e2ff97ef30cd0355b85fd1533a4",
+      "size": 477891,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/17may25.lis.gz"
+    },
+    {
+      "name": "18may25.lis.gz",
+      "sha256": "a91f75b07c95da5c777b697b71927b6b59ba1e71597f97d4cdbcc087b0373aba",
+      "size": 492768,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/18may25.lis.gz"
+    },
+    {
+      "name": "19may25.lis.gz",
+      "sha256": "b52aa09b33f496f0be5284bec4ad18d48895aa10d73b17f05d2a2b0bcc26798c",
+      "size": 540360,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/19may25.lis.gz"
+    },
+    {
+      "name": "20may25.lis.gz",
+      "sha256": "2219b79f5b3cb7c7cd389ec1607d395a063761f90a0794ee71143135a62a1e97",
+      "size": 510986,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/20may25.lis.gz"
+    },
+    {
+      "name": "21may25.lis.gz",
+      "sha256": "03159c6aa173df7034d13b7c7689b38843115dbbb16267d2438f389e702d5b79",
+      "size": 434631,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/21may25.lis.gz"
+    },
+    {
+      "name": "22may25.lis.gz",
+      "sha256": "79080e27bf73da67636dbc97c3bde160aa2c48d3bace87ef27c09f359a2d6691",
+      "size": 511726,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/22may25.lis.gz"
+    },
+    {
+      "name": "23may25.lis.gz",
+      "sha256": "4c0927bbd3f051a5befb6122c794b98679f4d32f79c7a640c4e613d4bd0867dd",
+      "size": 502393,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/23may25.lis.gz"
+    },
+    {
+      "name": "24may25.lis.gz",
+      "sha256": "794f686369559036120ffe3fcbca9d67ce637d925a4fb08aeab423ca4f73c395",
+      "size": 504600,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/24may25.lis.gz"
+    },
+    {
+      "name": "25may25.lis.gz",
+      "sha256": "7dc9bc4af695a792f56c5297fd495f77eae04660ead53a6b244743e35e545ffb",
+      "size": 507093,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/25may25.lis.gz"
+    },
+    {
+      "name": "26may25.lis.gz",
+      "sha256": "a4a3250865a38ded1cb1686548e7c91dc6e86dafe17fe354d9c429aeddf5dc22",
+      "size": 486365,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/26may25.lis.gz"
+    },
+    {
+      "name": "27may25.lis.gz",
+      "sha256": "ebadd08b822f944f308f8c6b74adb5a711a242853dcbfa644cefb6226a21f471",
+      "size": 487907,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/27may25.lis.gz"
+    },
+    {
+      "name": "28may25.lis.gz",
+      "sha256": "8b6f432507e40063bf0dc236682509c7260c9b3beb1b3c3d16fc8a78fc3fb90a",
+      "size": 517561,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/28may25.lis.gz"
+    },
+    {
+      "name": "29may25.lis.gz",
+      "sha256": "331702aef1c7d8c4695f9e99930fffa3b9341541514dcc33da3b453e9471775f",
+      "size": 501920,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/29may25.lis.gz"
+    },
+    {
+      "name": "30may25.lis.gz",
+      "sha256": "3b2e33bad5df19e16f46bc2f3d738663a19fad910b099c454cc88267dfd6c88d",
+      "size": 546877,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/30may25.lis.gz"
+    },
+    {
+      "name": "31may25.lis.gz",
+      "sha256": "e1713d242948608256480b2e997c34b6f09dc28f5e56676914dd7dd217004e8a",
+      "size": 588379,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/05/31may25.lis.gz"
+    },
+    {
+      "name": "01jun25.lis.gz",
+      "sha256": "9930269f1dd461176d16aab4dda2aa9e3d3e8de1814130490641e3819d5cf487",
+      "size": 539427,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/01jun25.lis.gz"
+    },
+    {
+      "name": "02jun25.lis.gz",
+      "sha256": "727ff49fef0d6485618022b2b2370d18758dac8924ac0edb0c6ab8c14b7a49c4",
+      "size": 515543,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/02jun25.lis.gz"
+    },
+    {
+      "name": "03jun25.lis.gz",
+      "sha256": "3cf2ae9a56a5d00a28ad38388bb52ff9d0bf54beb6a6f3bd7490c20173b796b7",
+      "size": 551881,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/03jun25.lis.gz"
+    },
+    {
+      "name": "04jun25.lis.gz",
+      "sha256": "09290cc7ff299592ef3e3b1473d888415e6a3b3d12908a915be147833c75e821",
+      "size": 568182,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/04jun25.lis.gz"
+    },
+    {
+      "name": "05jun25.lis.gz",
+      "sha256": "2f5f3838117b77d210b01734ace09e1c5e58f7285097739f260a04b78ab86172",
+      "size": 576635,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/05jun25.lis.gz"
+    },
+    {
+      "name": "06jun25.lis.gz",
+      "sha256": "ba9f46270222720b086646131b3bef68a41eaa947da37b683e1ac40169271afd",
+      "size": 518169,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/06jun25.lis.gz"
+    },
+    {
+      "name": "07jun25.lis.gz",
+      "sha256": "d490f359d0febfc1ca59b6d716dfcd30ee0d15d1ae46abc6363e7b6a243320f6",
+      "size": 524535,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/07jun25.lis.gz"
+    },
+    {
+      "name": "08jun25.lis.gz",
+      "sha256": "a1860d9dda35b5d37e9bc644555e34dee2b5c5a4d679ceea02d151cdce0b6bdf",
+      "size": 526655,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/08jun25.lis.gz"
+    },
+    {
+      "name": "09jun25.lis.gz",
+      "sha256": "b752dd6da80f023da89c96655c807b864bc2a47bff41677aa348531d6950ad5c",
+      "size": 503846,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/09jun25.lis.gz"
+    },
+    {
+      "name": "10jun25.lis.gz",
+      "sha256": "7225073a6bd5d461c4a3c58c1565dd72ff54847215671ced0ef497883cf3bd69",
+      "size": 552629,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/10jun25.lis.gz"
+    },
+    {
+      "name": "11jun25.lis.gz",
+      "sha256": "9e0bbc230ca90cb97e8ec9c698e519dac4139e0da2bbf266714334c73ce658b8",
+      "size": 559991,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/11jun25.lis.gz"
+    },
+    {
+      "name": "12jun25.lis.gz",
+      "sha256": "821db1098b142776b25f33a000832e07e1314f6738ff9705fb5622e045b0ee4c",
+      "size": 545822,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/12jun25.lis.gz"
+    },
+    {
+      "name": "13jun25.lis.gz",
+      "sha256": "06d3d23b248feb4d8d66b4491a615f848e8c13be7579bc05a10c7efddd27dd31",
+      "size": 538769,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/13jun25.lis.gz"
+    },
+    {
+      "name": "14jun25.lis.gz",
+      "sha256": "3edbd5ad412132cabbab14b3a500e80d5ebbc257223cbddc5d8f14df01b846d7",
+      "size": 532210,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/14jun25.lis.gz"
+    },
+    {
+      "name": "15jun25.lis.gz",
+      "sha256": "88e6067cfa56d4c54063240b13bf94f5b6b49804eb345eeb7791f9d4bdfc24ff",
+      "size": 604367,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/15jun25.lis.gz"
+    },
+    {
+      "name": "16jun25.lis.gz",
+      "sha256": "c49144a2dae76c9deec1eef01184e6c2d289f603ed72ab0afa1ea58747902b97",
+      "size": 585446,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/16jun25.lis.gz"
+    },
+    {
+      "name": "17jun25.lis.gz",
+      "sha256": "50dc03f7a1d1a7f87a73eeca80785a150fe2ab0f499db0d43b44dc482206eabf",
+      "size": 601786,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/17jun25.lis.gz"
+    },
+    {
+      "name": "18jun25.lis.gz",
+      "sha256": "ba44d06aee72c256ee1a07688eb0ecb7dec49cd7448467866b1bd6823cf8a159",
+      "size": 601981,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/18jun25.lis.gz"
+    },
+    {
+      "name": "19jun25.lis.gz",
+      "sha256": "84829e4dc9757ed02af4816824e5a819c11d3f84cb8e38cdf71f35a7554a3f3e",
+      "size": 584534,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/19jun25.lis.gz"
+    },
+    {
+      "name": "20jun25.lis.gz",
+      "sha256": "dff545422be711bdf71513978c6a5cbb66d9d046ea8e275a93e87e622bd2a42e",
+      "size": 568474,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/20jun25.lis.gz"
+    },
+    {
+      "name": "21jun25.lis.gz",
+      "sha256": "36ee3720eba1954c758909afed2083a9bbf88d75da6aaad5e5257066242890c1",
+      "size": 508065,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/21jun25.lis.gz"
+    },
+    {
+      "name": "22jun25.lis.gz",
+      "sha256": "f841b462fe218ab7498add150233479362f1a9564441bbd5d313214fb1bd189c",
+      "size": 523208,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/22jun25.lis.gz"
+    },
+    {
+      "name": "23jun25.lis.gz",
+      "sha256": "8e66372bd2bc4ccfb27e7dfe4124638791467d52b8d1b68eab624007e94d47fe",
+      "size": 588717,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/23jun25.lis.gz"
+    },
+    {
+      "name": "24jun25.lis.gz",
+      "sha256": "48716c01422a693fa840b3082b6f60557218819a6a7c4e46b3b3a0c8c4250937",
+      "size": 531392,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/24jun25.lis.gz"
+    },
+    {
+      "name": "25jun25.lis.gz",
+      "sha256": "5ef560c36f23259cf36eceb523b5b057e010ec6ad28599fe1b1c0244d61b6917",
+      "size": 539521,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/25jun25.lis.gz"
+    },
+    {
+      "name": "26jun25.lis.gz",
+      "sha256": "e62a3ae1c0972e895781f135145501029e8568bbf9f6a72afee597d2ed8c7fbf",
+      "size": 507640,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/26jun25.lis.gz"
+    },
+    {
+      "name": "27jun25.lis.gz",
+      "sha256": "ffdaff9c5e3f1173c5eaf6e6ccdced8d5ad78c233649e298aad4e36a83b081eb",
+      "size": 516203,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/27jun25.lis.gz"
+    },
+    {
+      "name": "28jun25.lis.gz",
+      "sha256": "3d2dd6eaa01ff3bdeae0504b7103b05cf24e2e41186629c8f337e32c1f61f530",
+      "size": 551675,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/28jun25.lis.gz"
+    },
+    {
+      "name": "29jun25.lis.gz",
+      "sha256": "e7571c5fa8f850b7d12b7a2fd290bceac96a782df31c105ff869cc292dde4792",
+      "size": 535307,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/29jun25.lis.gz"
+    },
+    {
+      "name": "30jun25.lis.gz",
+      "sha256": "385032f5f26ba185b573111006476cb35d25d9a957ba9ca77e31afbe1d0dc49f",
+      "size": 513934,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/06/30jun25.lis.gz"
+    },
+    {
+      "name": "01jul25.lis.gz",
+      "sha256": "9de356e2f78f02776d9235b52f2b2a887936296af858932db83dc4cfdb238669",
+      "size": 522381,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/01jul25.lis.gz"
+    },
+    {
+      "name": "02jul25.lis.gz",
+      "sha256": "028af0e11b36474a19fd46f6e757c3e29d361413d5942076c22a31e4b67403a8",
+      "size": 558063,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/02jul25.lis.gz"
+    },
+    {
+      "name": "03jul25.lis.gz",
+      "sha256": "9ab4a987b6b850565c600503aaebcd51938a915706fe3f29e51f60beedec6173",
+      "size": 603680,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/03jul25.lis.gz"
+    },
+    {
+      "name": "04jul25.lis.gz",
+      "sha256": "f1f8c84885cc2679a7aecd7723b651c169d0d118553c8f5a26d024b0daaa18ab",
+      "size": 526657,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/04jul25.lis.gz"
+    },
+    {
+      "name": "05jul25.lis.gz",
+      "sha256": "d8b45e5deb85bcbc9ba3c8405c1147f1719e07dfbe6bebfc902cc70847afcd76",
+      "size": 518944,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/05jul25.lis.gz"
+    },
+    {
+      "name": "06jul25.lis.gz",
+      "sha256": "7cbe799d37e7dad8bf7741b005c74254c10ed6e4a9ae2d38d3709b960cd6dbac",
+      "size": 556668,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/06jul25.lis.gz"
+    },
+    {
+      "name": "07jul25.lis.gz",
+      "sha256": "9669a4071b647770ed7d9fce4124d9404b02d745eabb1841863bb3964adc647c",
+      "size": 510428,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/07jul25.lis.gz"
+    },
+    {
+      "name": "08jul25.lis.gz",
+      "sha256": "e39a7d9cdf6cb23b45040f87bf390e68891c9f7aa93a0ab7fdd88222fb46a751",
+      "size": 486026,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/08jul25.lis.gz"
+    },
+    {
+      "name": "09jul25.lis.gz",
+      "sha256": "2a1aa9a803212987c5fc395bac3b805a5d953503f51c7ebebf8ff27da9cb63aa",
+      "size": 508037,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/09jul25.lis.gz"
+    },
+    {
+      "name": "10jul25.lis.gz",
+      "sha256": "a67d7e4c9fdf9439a73120656842508c8efb423af4fb856a033263827ff84dc0",
+      "size": 494199,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/10jul25.lis.gz"
+    },
+    {
+      "name": "11jul25.lis.gz",
+      "sha256": "53a2bc0da3e42180089524b9f6c3e8ed7f6e20f80111174340d4b83ddc50a761",
+      "size": 521514,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/11jul25.lis.gz"
+    },
+    {
+      "name": "12jul25.lis.gz",
+      "sha256": "badb2897e7b1e6a053f27fdc5adf68f91e24eefae43fae7434a88887578ec167",
+      "size": 560526,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/12jul25.lis.gz"
+    },
+    {
+      "name": "13jul25.lis.gz",
+      "sha256": "d11291123df54e1d0187579d9747a6700cd8ed8b2c16a7ce8e800537e807f60e",
+      "size": 525511,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/13jul25.lis.gz"
+    },
+    {
+      "name": "14jul25.lis.gz",
+      "sha256": "9fd88c986ef671b2ed1021fd35e2df15a74bafaedc80fcee46cdab850bb9acd4",
+      "size": 552310,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/14jul25.lis.gz"
+    },
+    {
+      "name": "15jul25.lis.gz",
+      "sha256": "c419417b7e2ffab37dd8d1db8dd5bbbbafbe2c831db7444faf6a1b4d25f0afa5",
+      "size": 566095,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/15jul25.lis.gz"
+    },
+    {
+      "name": "16jul25.lis.gz",
+      "sha256": "07355a017aa19cb69e3631f66492be805aab3a8d85e83c062c735143147120aa",
+      "size": 550195,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/16jul25.lis.gz"
+    },
+    {
+      "name": "17jul25.lis.gz",
+      "sha256": "bf91f18ce99df564d59061864e9268347b4796eb359f4212e2b581fa7e8cff65",
+      "size": 567184,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/17jul25.lis.gz"
+    },
+    {
+      "name": "18jul25.lis.gz",
+      "sha256": "0e06be9bfb5f1698892d2afeb0b95a3093eaea57df2f17ff6c1b2f6fd11543eb",
+      "size": 550017,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/18jul25.lis.gz"
+    },
+    {
+      "name": "19jul25.lis.gz",
+      "sha256": "84dd45d4a5b88633e278d65f8cda98abd502604caf31685a01381eb27e089b26",
+      "size": 590979,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/19jul25.lis.gz"
+    },
+    {
+      "name": "20jul25.lis.gz",
+      "sha256": "3bd79b604850803aeaa25260214659d002cfb80fb32aba341ac8d85c8a867467",
+      "size": 536087,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/20jul25.lis.gz"
+    },
+    {
+      "name": "21jul25.lis.gz",
+      "sha256": "e42df25431a32989eaf94026cfe158bd215e7de3c1af6672fec3d57f58ba11ea",
+      "size": 534219,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/21jul25.lis.gz"
+    },
+    {
+      "name": "22jul25.lis.gz",
+      "sha256": "f9e132bc42d3b2d0b12d11690e64b505b9472f7aa46a9c2a2922a32da62d18da",
+      "size": 529645,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/22jul25.lis.gz"
+    },
+    {
+      "name": "23jul25.lis.gz",
+      "sha256": "2f7b39e8b4d913fe1997faf15442e60f6d1bf1cfac37d25c2cc134f32b6ed611",
+      "size": 579190,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/23jul25.lis.gz"
+    },
+    {
+      "name": "24jul25.lis.gz",
+      "sha256": "196fcc14d5420c07c3a4f29d815a5509689a8aba3a0bed6450f7214041db4824",
+      "size": 586044,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/24jul25.lis.gz"
+    },
+    {
+      "name": "25jul25.lis.gz",
+      "sha256": "6aadb98c4f89454fedaa321cda5036805482c8e83e3593d0b025328b15fd8075",
+      "size": 506379,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/25jul25.lis.gz"
+    },
+    {
+      "name": "26jul25.lis.gz",
+      "sha256": "fb9481d8c178d5171a0c3e00d5d039d90f9be4982d8d99adcd2694e55b2621fb",
+      "size": 561964,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/26jul25.lis.gz"
+    },
+    {
+      "name": "27jul25.lis.gz",
+      "sha256": "855ed64f8d48dafcbfec9617618ff8ee373a850714780f2886e0694b2694fb72",
+      "size": 494794,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/27jul25.lis.gz"
+    },
+    {
+      "name": "28jul25.lis.gz",
+      "sha256": "22127eb80798f22cfe8ebb3fd39c3b197d1debfaa7636eaf4ef1fb9d7c364977",
+      "size": 499317,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/28jul25.lis.gz"
+    },
+    {
+      "name": "29jul25.lis.gz",
+      "sha256": "e47aaa9e85bfb6a66bc07d7e009bb9de9fbecd454d81e77779fca8958ace351f",
+      "size": 469355,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/29jul25.lis.gz"
+    },
+    {
+      "name": "30jul25.lis.gz",
+      "sha256": "b44bee95f27a3853147e7f9fc5a2a07a68793c8287a91f4357212856b2d13af3",
+      "size": 495884,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/30jul25.lis.gz"
+    },
+    {
+      "name": "31jul25.lis.gz",
+      "sha256": "e3518d9def07124185658f5a993d8db29741cdb794567926a1e022abd4a90713",
+      "size": 510331,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/07/31jul25.lis.gz"
+    },
+    {
+      "name": "01aug25.lis.gz",
+      "sha256": "db748bff565a7ab7bd52b86ec35c767bd78c58a92c6f041338cdab14c2e3bd8b",
+      "size": 522840,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/01aug25.lis.gz"
+    },
+    {
+      "name": "02aug25.lis.gz",
+      "sha256": "cebcbaac6f8e0fb8753bd185cb748d60ae74a08c6fae6c9cbacd6e7277bfa1b8",
+      "size": 525104,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/02aug25.lis.gz"
+    },
+    {
+      "name": "03aug25.lis.gz",
+      "sha256": "87581e7cc3b7674e08a85c1ac5d8d80daa8f9dfd41a166ced871a38f9a9e1709",
+      "size": 542027,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/03aug25.lis.gz"
+    },
+    {
+      "name": "04aug25.lis.gz",
+      "sha256": "3d5eeca14bc308067f55b9d9e30f60bc0c6c03f628009ed1884592d39f053cc5",
+      "size": 481715,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/04aug25.lis.gz"
+    },
+    {
+      "name": "05aug25.lis.gz",
+      "sha256": "055d92b8b80fe952fbf72d5e4f8b1b5c56cb3eb7bdae61235b82e1ca7e123927",
+      "size": 503022,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/05aug25.lis.gz"
+    },
+    {
+      "name": "06aug25.lis.gz",
+      "sha256": "0e25c5ac0cae210ab6cfe1f038e2b350d0e4493a310ecaabd9dfa3337a8f2869",
+      "size": 560423,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/06aug25.lis.gz"
+    },
+    {
+      "name": "07aug25.lis.gz",
+      "sha256": "642ef7a918addbe163748b18f2cf48805bd69954f5be897cb9738b9fe9974e16",
+      "size": 573443,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/07aug25.lis.gz"
+    },
+    {
+      "name": "08aug25.lis.gz",
+      "sha256": "31795015ab83ae8aae41a49de720129d61338819cd7d40bafb4e7b4235bdad5a",
+      "size": 555270,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/08aug25.lis.gz"
+    },
+    {
+      "name": "09aug25.lis.gz",
+      "sha256": "94a6de2a1b12a864a9fd1bf3ff3d376f7cd58a11fea11a2a8dbd1ed4aecbe5c1",
+      "size": 556544,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/09aug25.lis.gz"
+    },
+    {
+      "name": "10aug25.lis.gz",
+      "sha256": "e106863e33527e47a86891e11da4edcb233ee85d3ea4016d3b2b1bed53a3653f",
+      "size": 535757,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/10aug25.lis.gz"
+    },
+    {
+      "name": "11aug25.lis.gz",
+      "sha256": "0e256080d37872f4a66e67d88d7257df3fdc979b5c00275835839cbcba277ed5",
+      "size": 534270,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/11aug25.lis.gz"
+    },
+    {
+      "name": "12aug25.lis.gz",
+      "sha256": "413382dec95a8b5a1d72baa4a05f485a5860a191000760099fc52896f41cd81d",
+      "size": 496603,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/12aug25.lis.gz"
+    },
+    {
+      "name": "13aug25.lis.gz",
+      "sha256": "d39441756ca94dc3d884b7541d8bd070b6afd262042ea11a1ed25cca05265a3b",
+      "size": 501340,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/13aug25.lis.gz"
+    },
+    {
+      "name": "14aug25.lis.gz",
+      "sha256": "6737554a0494d7eaecceb7358fff34dd5f23d6f88b2a17fc68dc53150d491831",
+      "size": 489651,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/14aug25.lis.gz"
+    },
+    {
+      "name": "15aug25.lis.gz",
+      "sha256": "2a3ef211ae184f3497ddede4ec24e5fadcd00a237d93390550f629222781b07a",
+      "size": 530396,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/15aug25.lis.gz"
+    },
+    {
+      "name": "16aug25.lis.gz",
+      "sha256": "31bf09ba5e9be00b87d32c93c4ee298bdf586513fd01f7c9baace84a44cfe28a",
+      "size": 491631,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/16aug25.lis.gz"
+    },
+    {
+      "name": "17aug25.lis.gz",
+      "sha256": "1eaeb005e74913264e7be78ede33b69862b914440042c4bdef3eccc67e227e1c",
+      "size": 502687,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/17aug25.lis.gz"
+    },
+    {
+      "name": "18aug25.lis.gz",
+      "sha256": "db36f18353fbf51862d86d617e763debc97eac05bc7e9fd58ef97ed4a7ee9efd",
+      "size": 618380,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/18aug25.lis.gz"
+    },
+    {
+      "name": "19aug25.lis.gz",
+      "sha256": "d736a2854ac6f1222c74ce78e8ccc84766e8f81038cd418144e13a4e537dee1c",
+      "size": 694220,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/19aug25.lis.gz"
+    },
+    {
+      "name": "20aug25.lis.gz",
+      "sha256": "a7d319c4fe86e933aab196b19d23f5344643c54a0fdeb197deac4cb1126ab837",
+      "size": 513866,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/20aug25.lis.gz"
+    },
+    {
+      "name": "21aug25.lis.gz",
+      "sha256": "1dadd209d15224f39fb6da166b2d140f9ca89058f22e4338d2bdd7656c5bfa38",
+      "size": 517012,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/21aug25.lis.gz"
+    },
+    {
+      "name": "22aug25.lis.gz",
+      "sha256": "b1e7b7593648c39263b71d6be1356b87b80ec3ad13b4de5b2fa1b478875e30d3",
+      "size": 473058,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/22aug25.lis.gz"
+    },
+    {
+      "name": "23aug25.lis.gz",
+      "sha256": "e4a4bdc1111c840582e9a5a58b8ae7c07c6c77a9ece0d905b5f61b752d285273",
+      "size": 485789,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/23aug25.lis.gz"
+    },
+    {
+      "name": "24aug25.lis.gz",
+      "sha256": "6a98925b9bb472235f357150a98062450824bce31c691a4689e77d158b7b04bf",
+      "size": 506876,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/24aug25.lis.gz"
+    },
+    {
+      "name": "25aug25.lis.gz",
+      "sha256": "39110955c47417a5ff4ce60c9895fe992764fcdf3f3b702a33ce3e1923c5c96f",
+      "size": 605211,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/25aug25.lis.gz"
+    },
+    {
+      "name": "26aug25.lis.gz",
+      "sha256": "1b0e4fb3cdec0dce7fd844bdbc25594ccc696769a89460137c0cd3a9092bbdfe",
+      "size": 676728,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/26aug25.lis.gz"
+    },
+    {
+      "name": "27aug25.lis.gz",
+      "sha256": "e2a31ea442a57f63ba9f44c394a01e3a743a7306e5d5af2db0be7ba4b0e3857e",
+      "size": 526754,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/27aug25.lis.gz"
+    },
+    {
+      "name": "28aug25.lis.gz",
+      "sha256": "1d4939066d0a170072c6938367e962ae098a7db05c81533f5715a64766568352",
+      "size": 565724,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/28aug25.lis.gz"
+    },
+    {
+      "name": "29aug25.lis.gz",
+      "sha256": "de485958f097d330e7c601c482e4300ab9688a0d504d8a59429e66125d8708f8",
+      "size": 522224,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/29aug25.lis.gz"
+    },
+    {
+      "name": "30aug25.lis.gz",
+      "sha256": "e23619816cc62d9dfcf34a2d4b97df421c83826c5ca3ab5f0cb07ff6d1b44ce7",
+      "size": 536958,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/30aug25.lis.gz"
+    },
+    {
+      "name": "31aug25.lis.gz",
+      "sha256": "68861b20d96785ffe4c53cf3482683f4278f1f744fe39b8332cb43bfbf9b9ae4",
+      "size": 473224,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/08/31aug25.lis.gz"
+    },
+    {
+      "name": "01sep25.lis.gz",
+      "sha256": "a4490110b81fd745d8e22159df18d1cd5ff02d4659dc6ed033e915059b961f75",
+      "size": 465367,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/01sep25.lis.gz"
+    },
+    {
+      "name": "02sep25.lis.gz",
+      "sha256": "1bd2aaa109ae0446cddd5f5e1035dc686e1db53e13b6cfa6436c645a9ab7608d",
+      "size": 494902,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/02sep25.lis.gz"
+    },
+    {
+      "name": "03sep25.lis.gz",
+      "sha256": "d97e1d8d8a09ffc217f5a85b2371942ffd6149d533a3ec767ead1b1dc2e3cfdc",
+      "size": 484212,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/03sep25.lis.gz"
+    },
+    {
+      "name": "04sep25.lis.gz",
+      "sha256": "7d983a6d324e0ede58e72200d8a6eaae98bd5b8c6ced0fe6134bcfa53d493055",
+      "size": 466998,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/04sep25.lis.gz"
+    },
+    {
+      "name": "05sep25.lis.gz",
+      "sha256": "00a3a7266a11ab269a4c50ad4d101eb726103ac062e824c39291a196858970af",
+      "size": 491098,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/05sep25.lis.gz"
+    },
+    {
+      "name": "06sep25.lis.gz",
+      "sha256": "2a124e036d9d73eb6e7566a20ebc1c8ad1e3c1ba3631407a824c15fa3a4e2e3d",
+      "size": 466616,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/06sep25.lis.gz"
+    },
+    {
+      "name": "07sep25.lis.gz",
+      "sha256": "bbdac49dc4e9721c5e11e186675a614b583efa6b0d116fb546ef7905425054d2",
+      "size": 486886,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/07sep25.lis.gz"
+    },
+    {
+      "name": "08sep25.lis.gz",
+      "sha256": "3c426d2fb871b228789c9038647b40b462efc7d1b0cb7e25b9a07153a7cd88bb",
+      "size": 498702,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/08sep25.lis.gz"
+    },
+    {
+      "name": "09sep25.lis.gz",
+      "sha256": "93cc1cc8a5f596f5ea0bcc55f94008c86b4d60af157bc0bd4b98b272afa1c7d7",
+      "size": 502308,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/09sep25.lis.gz"
+    },
+    {
+      "name": "10sep25.lis.gz",
+      "sha256": "9b57cb47eae1b3c1c2b64c98bf44bfc724426c19324133ee97a64ae9eae5c537",
+      "size": 457776,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/10sep25.lis.gz"
+    },
+    {
+      "name": "11sep25.lis.gz",
+      "sha256": "0a3164ccfa6d66cb289ada31d7cc659c2adeaa8163fc92d769d9d6068fedfb58",
+      "size": 469391,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/11sep25.lis.gz"
+    },
+    {
+      "name": "12sep25.lis.gz",
+      "sha256": "a970023d4cf9035a0e27a4ee7334ef5de6f317387e4263ea6f8dabc706ab5377",
+      "size": 444559,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/12sep25.lis.gz"
+    },
+    {
+      "name": "13sep25.lis.gz",
+      "sha256": "21e7a91142bd1b8334363dea898d0508d8aeca9ef02e73ed68f3449b1e1298d0",
+      "size": 454237,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/13sep25.lis.gz"
+    },
+    {
+      "name": "14sep25.lis.gz",
+      "sha256": "d6853e64e784ec5c88d7bbc091dd4ed65f5700b7542137cda83d30888421eea4",
+      "size": 459984,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/14sep25.lis.gz"
+    },
+    {
+      "name": "15sep25.lis.gz",
+      "sha256": "d72bd5cbd7316dcc0f9378b4a3ca52ea92c227a649811053bc789ddbb9704ac7",
+      "size": 443477,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/15sep25.lis.gz"
+    },
+    {
+      "name": "16sep25.lis.gz",
+      "sha256": "c3069926b2136016058d5b025d09391d684389f0d449192fa541135da973c793",
+      "size": 463643,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/16sep25.lis.gz"
+    },
+    {
+      "name": "17sep25.lis.gz",
+      "sha256": "521ef6c3f7361ce0b28bd8189caee4be059c01cd12a3fc0a3986f5d940929044",
+      "size": 453506,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/17sep25.lis.gz"
+    },
+    {
+      "name": "18sep25.lis.gz",
+      "sha256": "baa3b94c38ce4bd303ff28d07190becb0cc44bb6abbd8fe2b934df7a9503031c",
+      "size": 404593,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/18sep25.lis.gz"
+    },
+    {
+      "name": "19sep25.lis.gz",
+      "sha256": "1cae682fad09207796ee6214487e0caf31619382429f3c04d92599bd0551e510",
+      "size": 436993,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/19sep25.lis.gz"
+    },
+    {
+      "name": "20sep25.lis.gz",
+      "sha256": "6ae4eb1c8c547911ad5c09be31d1a729304df38b477f2d743ca3e4c03cc0fa65",
+      "size": 481400,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/20sep25.lis.gz"
+    },
+    {
+      "name": "21sep25.lis.gz",
+      "sha256": "d780ee186da68c0f9d9510bba56cb8876232e6955a4e30114010c786de78701e",
+      "size": 487086,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/21sep25.lis.gz"
+    },
+    {
+      "name": "22sep25.lis.gz",
+      "sha256": "b1c4100c2aaa3cce00a1498c50221575ce55947213cb71adf940a536f362025d",
+      "size": 480950,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/22sep25.lis.gz"
+    },
+    {
+      "name": "23sep25.lis.gz",
+      "sha256": "01a24964b7eca74fa2cd6c835049e7d6dbfcdb7f1163567d36793604f512e576",
+      "size": 467513,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/23sep25.lis.gz"
+    },
+    {
+      "name": "24sep25.lis.gz",
+      "sha256": "955938d2afbcf9f675cd119efe1a1bee7bea020b40f0df8326753902b8722b31",
+      "size": 442612,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/24sep25.lis.gz"
+    },
+    {
+      "name": "25sep25.lis.gz",
+      "sha256": "e93cecad0cdc3cfe2d33df00279f952ee289cd598561ade9ecc99bdb00d27ed6",
+      "size": 415648,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/25sep25.lis.gz"
+    },
+    {
+      "name": "26sep25.lis.gz",
+      "sha256": "ef3326c74da6fb0397a3c37b8e9dc05b67cc0ed0a976e6bb5b7f8a2fdda46801",
+      "size": 412157,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/26sep25.lis.gz"
+    },
+    {
+      "name": "27sep25.lis.gz",
+      "sha256": "6c4aee3f487f3e1643daf000fc07865cbb2c0bba63cdb222b3ab41e8b8d48b81",
+      "size": 400591,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/27sep25.lis.gz"
+    },
+    {
+      "name": "28sep25.lis.gz",
+      "sha256": "ceb94aa6328463b0690658fa961da8e101388ced3ff415c9c68eb83349da3a22",
+      "size": 342403,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/28sep25.lis.gz"
+    },
+    {
+      "name": "29sep25.lis.gz",
+      "sha256": "5e3cc6103b85c80d349c631a0398519a2592f2e1c87354eeed9629cc7267cb49",
+      "size": 395202,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/29sep25.lis.gz"
+    },
+    {
+      "name": "30sep25.lis.gz",
+      "sha256": "f59728f1879ad1b304153869d39466b74c66be72ec76c33982cf039cb3069c94",
+      "size": 400153,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/09/30sep25.lis.gz"
+    },
+    {
+      "name": "01oct25.lis.gz",
+      "sha256": "3a6bf14805fd16ee9ac8ddb0c0d0d2b559c57aba4585b562c6d47b425f51b5b6",
+      "size": 362385,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/01oct25.lis.gz"
+    },
+    {
+      "name": "02oct25.lis.gz",
+      "sha256": "f6c7a39f91be23155be9694cc49e72bdd10893215ee9409e1ed6acfbd643d1e7",
+      "size": 394416,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/02oct25.lis.gz"
+    },
+    {
+      "name": "03oct25.lis.gz",
+      "sha256": "2fdd59e2629e9abc6cf2bf0947c935b3ab58a63604a20cfa4018a19cd9f351de",
+      "size": 635777,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/03oct25.lis.gz"
+    },
+    {
+      "name": "04oct25.lis.gz",
+      "sha256": "6938a5e6881aac72bcd89e8c69a593c5c59e787798c81dd41bf6bdee33f8f942",
+      "size": 569829,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/04oct25.lis.gz"
+    },
+    {
+      "name": "05oct25.lis.gz",
+      "sha256": "1c3c18f47a1e6076ddd9a7cde8278ae34f9db31438184156241266e75a8c7ed6",
+      "size": 412804,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/05oct25.lis.gz"
+    },
+    {
+      "name": "06oct25.lis.gz",
+      "sha256": "31d07dc9f86bd09f37ad576e2792d64f88035dbf301ee6561e9c347a41ddaa86",
+      "size": 411933,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/06oct25.lis.gz"
+    },
+    {
+      "name": "07oct25.lis.gz",
+      "sha256": "37757d4916f02a475534277268a4fa8ffa10ec95602fbf43639095df76832330",
+      "size": 418865,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/07oct25.lis.gz"
+    },
+    {
+      "name": "08oct25.lis.gz",
+      "sha256": "63bb33255ececa05e6b0de77f59486a5eb9ff4d4f32388a8e3ddcfa1797161dd",
+      "size": 384193,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/08oct25.lis.gz"
+    },
+    {
+      "name": "09oct25.lis.gz",
+      "sha256": "8ee6c3f735d2558cfbf6bf2376312dad5d9f23ae53522366a016ac3ff4c877f7",
+      "size": 369090,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/09oct25.lis.gz"
+    },
+    {
+      "name": "10oct25.lis.gz",
+      "sha256": "451b3520cb50ab4db705abe9395e00e4a47f1e9459fa05be0326dd5b9b636399",
+      "size": 367639,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/10oct25.lis.gz"
+    },
+    {
+      "name": "11oct25.lis.gz",
+      "sha256": "8166c118afec31125bf41d83c7972a8a1d376679010ca386d8ee3a5e9600c967",
+      "size": 370257,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/11oct25.lis.gz"
+    },
+    {
+      "name": "12oct25.lis.gz",
+      "sha256": "88399cc22ddb19a5146576e3a390230281b1c1956062cf3e19bdfc1f12e58a34",
+      "size": 402509,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/12oct25.lis.gz"
+    },
+    {
+      "name": "13oct25.lis.gz",
+      "sha256": "640568e503e038f3e58d4be3e5b33ad59a0438527c2662b7fa786f4e3513002c",
+      "size": 590165,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/13oct25.lis.gz"
+    },
+    {
+      "name": "14oct25.lis.gz",
+      "sha256": "b7830701d92b3fdc127969ed3c62e6d06e963edeac2197c9e8408e5400ff31fa",
+      "size": 583186,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/14oct25.lis.gz"
+    },
+    {
+      "name": "15oct25.lis.gz",
+      "sha256": "3042aef7b41825b2cd049acbc9131609cb8caed1508d1563071146fb9e4f1645",
+      "size": 394659,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/15oct25.lis.gz"
+    },
+    {
+      "name": "16oct25.lis.gz",
+      "sha256": "a968d83e53f4f60ed8ff7d608d0aa0dc09b938c4fda277f5268c38e8e27f7ec4",
+      "size": 396912,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/16oct25.lis.gz"
+    },
+    {
+      "name": "17oct25.lis.gz",
+      "sha256": "2f22d79346e3b7ec832cc94d0bc5d330f38d98b007ab59edfc3fe76a6cb67ba1",
+      "size": 428433,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/17oct25.lis.gz"
+    },
+    {
+      "name": "18oct25.lis.gz",
+      "sha256": "960aeb82d0ff6a994133bfd72625deeb5017077d2c63bb887600dc1847b6ab76",
+      "size": 416884,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/18oct25.lis.gz"
+    },
+    {
+      "name": "19oct25.lis.gz",
+      "sha256": "1ca0c29e82cda43961ce8f543079c0f64754018b71cba899e2969769b82dc56b",
+      "size": 403573,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/19oct25.lis.gz"
+    },
+    {
+      "name": "20oct25.lis.gz",
+      "sha256": "cfe842d3cc45fb11af55a268a2287ea7f1fbae603d0cd8b08ce6dbb97a838175",
+      "size": 403619,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/20oct25.lis.gz"
+    },
+    {
+      "name": "21oct25.lis.gz",
+      "sha256": "b220c637687918bc5429ace2f033e0f494b8bdfbf7d2419d39b8f18eb2aed7c2",
+      "size": 377954,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/21oct25.lis.gz"
+    },
+    {
+      "name": "22oct25.lis.gz",
+      "sha256": "32e7a7d06a1a85e351595a2f3677a7dd033f27044824ece73c411f10a7ed6053",
+      "size": 378315,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/22oct25.lis.gz"
+    },
+    {
+      "name": "23oct25.lis.gz",
+      "sha256": "31c4296844d631ddba1d5bb589a840f973fc7ea598225606a4483b1c0d595774",
+      "size": 398867,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/23oct25.lis.gz"
+    },
+    {
+      "name": "24oct25.lis.gz",
+      "sha256": "88f32365c9c4331f6395f4b879847f2010df3704d580e084b4b147889bd28b4e",
+      "size": 337259,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/24oct25.lis.gz"
+    },
+    {
+      "name": "25oct25.lis.gz",
+      "sha256": "d302c7a563fef060072a350d2dd6ccab35d5dda29f12a6771aa7dc52e47ee287",
+      "size": 347791,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/25oct25.lis.gz"
+    },
+    {
+      "name": "26oct25.lis.gz",
+      "sha256": "e564785e7bc586ab70c022aab025cd567b476f8db59cd7c91b1950beda1f5f0a",
+      "size": 352203,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/26oct25.lis.gz"
+    },
+    {
+      "name": "27oct25.lis.gz",
+      "sha256": "80bb2f5729168c61117e419f1e5b48dc71fcb8180a9189a289efe878d5f4a990",
+      "size": 352013,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/27oct25.lis.gz"
+    },
+    {
+      "name": "28oct25.lis.gz",
+      "sha256": "5012fa37aee7a5feaca473564495e844e59d942addce1255994fa3792cb069fc",
+      "size": 340266,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/28oct25.lis.gz"
+    },
+    {
+      "name": "29oct25.lis.gz",
+      "sha256": "becb4bb02f7832cfd948f8dcd1b69be56d85f6202c01f50b41c687f5b9353b95",
+      "size": 374289,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/29oct25.lis.gz"
+    },
+    {
+      "name": "30oct25.lis.gz",
+      "sha256": "e5e630551f9ee24a8e6cc72bda5927d8aa94c8edd61c8e058a1160f075e63d2e",
+      "size": 370709,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/30oct25.lis.gz"
+    },
+    {
+      "name": "31oct25.lis.gz",
+      "sha256": "b9b94fd8e62de816efd62467df52b26208f28b4302689eba3cbc91b4e4429ac2",
+      "size": 370913,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/10/31oct25.lis.gz"
+    },
+    {
+      "name": "01nov25.lis.gz",
+      "sha256": "c2f534b68708905f15371bdbada16738ce2dd1cce724b1ee5b7163c793f741e6",
+      "size": 343274,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/01nov25.lis.gz"
+    },
+    {
+      "name": "02nov25.lis.gz",
+      "sha256": "095d8368b7d10616c8f17dbe3dab12059980cabc2400e16c53219c7977e0e1c1",
+      "size": 362437,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/02nov25.lis.gz"
+    },
+    {
+      "name": "03nov25.lis.gz",
+      "sha256": "7b982ca6cb31e84701a1ddde809ac246144d2142a36726d27378e3ea393d6594",
+      "size": 405000,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/03nov25.lis.gz"
+    },
+    {
+      "name": "04nov25.lis.gz",
+      "sha256": "b5a7d20de6a816068df984f855c88b4ef2706bdee498b5653d31ff1d0b9be1a8",
+      "size": 368285,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/04nov25.lis.gz"
+    },
+    {
+      "name": "05nov25.lis.gz",
+      "sha256": "a9f0e8ef13c63752bf8ca66678e72ed3262f50a5cefa7f0525555178280990e4",
+      "size": 414828,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/05nov25.lis.gz"
+    },
+    {
+      "name": "06nov25.lis.gz",
+      "sha256": "69378014e132e2198c7cb57920bfb31e5d801fb2cec433c3101407d6b3069413",
+      "size": 421355,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/06nov25.lis.gz"
+    },
+    {
+      "name": "07nov25.lis.gz",
+      "sha256": "0592a0bb4bdd29134f05b241f245e5fdc4d69361c545e079f474d9da6216769b",
+      "size": 409801,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/07nov25.lis.gz"
+    },
+    {
+      "name": "08nov25.lis.gz",
+      "sha256": "115e32d2370cc9d612039eaa71fe352a076686be671d22a90caf6920f2c8887b",
+      "size": 464079,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/08nov25.lis.gz"
+    },
+    {
+      "name": "09nov25.lis.gz",
+      "sha256": "3d46bec801cb4b681498f86dcfc37f691cec59b964a46556559bcc3e17c79931",
+      "size": 428802,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/09nov25.lis.gz"
+    },
+    {
+      "name": "10nov25.lis.gz",
+      "sha256": "46006a9a07bd8ec09697c945e905dfad8f836ea21ca6bb5f57cf249d8b7a7e3e",
+      "size": 429114,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/10nov25.lis.gz"
+    },
+    {
+      "name": "11nov25.lis.gz",
+      "sha256": "6f7137bb4a65850dde9d6fcae95f9c2907c087a2f93e5360fb044b11ba9d7410",
+      "size": 463709,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/11nov25.lis.gz"
+    },
+    {
+      "name": "12nov25.lis.gz",
+      "sha256": "454a897a912a98fdbbdf1a0b41f926a3477a1682a05027dea0517dac6b0e8cdd",
+      "size": 369975,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/12nov25.lis.gz"
+    },
+    {
+      "name": "13nov25.lis.gz",
+      "sha256": "937f150ca2ce4ac73139439b153640a2b1586974af8452d2bc17046f6eb04245",
+      "size": 345733,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/13nov25.lis.gz"
+    },
+    {
+      "name": "14nov25.lis.gz",
+      "sha256": "a07c195ceb16a52c1f14a0e766b1f22c87ada5ca4de3d4e71df0c367db2c9294",
+      "size": 371754,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/14nov25.lis.gz"
+    },
+    {
+      "name": "15nov25.lis.gz",
+      "sha256": "02b0b896ba33cf0bb19c844b2143adf7da268d51bbc3c9db8d6c6db878d37d07",
+      "size": 326711,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/15nov25.lis.gz"
+    },
+    {
+      "name": "16nov25.lis.gz",
+      "sha256": "e3a42a78145be58e37ea8189f1054da01877b876ef81c3011c75d6aa37d9a054",
+      "size": 348152,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/16nov25.lis.gz"
+    },
+    {
+      "name": "17nov25.lis.gz",
+      "sha256": "c9275ea7b9bc6076d8a74e78f1474efef2b9fb6ef8b2780f4394bf1195b6776d",
+      "size": 340236,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/17nov25.lis.gz"
+    },
+    {
+      "name": "18nov25.lis.gz",
+      "sha256": "1f8af2b957c9ad6184fef4afee3862aa5b57b2f02aa792dd7d4baa9ee01a6a80",
+      "size": 370754,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/18nov25.lis.gz"
+    },
+    {
+      "name": "19nov25.lis.gz",
+      "sha256": "2acb1bf43ad4fdfac802250925837f1edc06e6020f230e86b688b3ee310aa2a1",
+      "size": 339518,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/19nov25.lis.gz"
+    },
+    {
+      "name": "20nov25.lis.gz",
+      "sha256": "339d128e8df583b31addf47892adef136fcac89d1e91564cfc0e2fd3f5407d97",
+      "size": 324720,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/20nov25.lis.gz"
+    },
+    {
+      "name": "21nov25.lis.gz",
+      "sha256": "5bad78cee22462c6f7c983ba2912828ad9ef41d53efd4872ee55c9686b846b6c",
+      "size": 328590,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/21nov25.lis.gz"
+    },
+    {
+      "name": "22nov25.lis.gz",
+      "sha256": "c66ea26e14912dd896ffded1bd14ea550017313b7e4412fecfd80fb962370662",
+      "size": 306551,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/22nov25.lis.gz"
+    },
+    {
+      "name": "23nov25.lis.gz",
+      "sha256": "0c73bd017d428b7509bd3d1e71abbaaa029363147a1c0b6e15367c44f76f5a78",
+      "size": 315155,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/23nov25.lis.gz"
+    },
+    {
+      "name": "24nov25.lis.gz",
+      "sha256": "80db2e0fcfd8940415500a2a1be3fd72554f13b596f757d152ba23e0404dec76",
+      "size": 302718,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/24nov25.lis.gz"
+    },
+    {
+      "name": "25nov25.lis.gz",
+      "sha256": "0b8131d6c07614f1daf37e42e425b264d1b923a12a2cb6eaf1db21705db63979",
+      "size": 328764,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/25nov25.lis.gz"
+    },
+    {
+      "name": "26nov25.lis.gz",
+      "sha256": "370a99186169182db156937835dc680a51ce010cb62e296775eecc3a777a8bfa",
+      "size": 333679,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/26nov25.lis.gz"
+    },
+    {
+      "name": "27nov25.lis.gz",
+      "sha256": "cdcc9a87a01b28084cd4320c3b2b26f30c869775bbb58b3bc27579413ebd5c10",
+      "size": 303182,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/27nov25.lis.gz"
+    },
+    {
+      "name": "28nov25.lis.gz",
+      "sha256": "e2032ccb3795b4d8179abba84e3a02c24d012820fe2540356ae4930540f7b032",
+      "size": 312517,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/28nov25.lis.gz"
+    },
+    {
+      "name": "29nov25.lis.gz",
+      "sha256": "e7a119f998de7d625db9441ea450350ffc1f56948dba76d1830411d4b9dbf801",
+      "size": 316992,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/29nov25.lis.gz"
+    },
+    {
+      "name": "30nov25.lis.gz",
+      "sha256": "becea95db757385c354940721ece30c01a768aa5f9d89c7513c98639c3806ca5",
+      "size": 325129,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/11/30nov25.lis.gz"
+    },
+    {
+      "name": "01dec25.lis.gz",
+      "sha256": "1ee96306028ee363e88b0c4fc2ea4d2ab04c930d454fbe71643210158ffd1447",
+      "size": 343534,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/01dec25.lis.gz"
+    },
+    {
+      "name": "02dec25.lis.gz",
+      "sha256": "0fb33398fecde2a8f7fd9d19c4f51134efe12a625f54d79606fcf2b6369e8824",
+      "size": 337501,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/02dec25.lis.gz"
+    },
+    {
+      "name": "03dec25.lis.gz",
+      "sha256": "a781820ade2057a2f2e0250eb7295957297434bef9f2546961213f62a58dc0b3",
+      "size": 343328,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/03dec25.lis.gz"
+    },
+    {
+      "name": "04dec25.lis.gz",
+      "sha256": "64b48f19cd4abf2bfb99c450252cf036da821f26fe707f0603d6c874cc61f0a2",
+      "size": 380926,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/04dec25.lis.gz"
+    },
+    {
+      "name": "05dec25.lis.gz",
+      "sha256": "86a26d9605ceaf2dae54ac712d916d704aef2d29e88889bfef369883673661c8",
+      "size": 334954,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/05dec25.lis.gz"
+    },
+    {
+      "name": "06dec25.lis.gz",
+      "sha256": "0998ad49f0b4662d93b399c988b5e223d4c6b510c05b046f42d438f8576fcb35",
+      "size": 322123,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/06dec25.lis.gz"
+    },
+    {
+      "name": "07dec25.lis.gz",
+      "sha256": "aaa0046306e86d6c4c41ba7c1690fb49bca3b51bbedaa7786a83e13fd4e17e85",
+      "size": 353393,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/07dec25.lis.gz"
+    },
+    {
+      "name": "08dec25.lis.gz",
+      "sha256": "510402553162c2c8ac6ba7489bb1ff80fce238e4bb3842aaf2c01f254b40b1d4",
+      "size": 343003,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/08dec25.lis.gz"
+    },
+    {
+      "name": "09dec25.lis.gz",
+      "sha256": "235c4072a0532d234a98603d6fb82f794f50885b4de0bcd723da79865ec82a50",
+      "size": 326247,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/09dec25.lis.gz"
+    },
+    {
+      "name": "10dec25.lis.gz",
+      "sha256": "eff048c6e16e9054e05a4195390ba3a876c15f181b4e8ce54c3ac6a30010ade7",
+      "size": 332866,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/10dec25.lis.gz"
+    },
+    {
+      "name": "11dec25.lis.gz",
+      "sha256": "e8060dee8df3c1170be36fdea3457f97d8383768c1a8c294e4286ad0a71efa3b",
+      "size": 311275,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/11dec25.lis.gz"
+    },
+    {
+      "name": "12dec25.lis.gz",
+      "sha256": "b9d6efce5234b416a5b659538637727c2327e945fa9d687836b0de4169d73f00",
+      "size": 315606,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/12dec25.lis.gz"
+    },
+    {
+      "name": "13dec25.lis.gz",
+      "sha256": "c2c35cdc5e06cb6befc1c0ef9cb62304a655f4ed90d2a765af2c2acd04fafc24",
+      "size": 315319,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/13dec25.lis.gz"
+    },
+    {
+      "name": "14dec25.lis.gz",
+      "sha256": "97d8a63440412c339b07de9d705b1eebe522bd9c2abc8b3f4e50a98270f01803",
+      "size": 313434,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/14dec25.lis.gz"
+    },
+    {
+      "name": "15dec25.lis.gz",
+      "sha256": "230a4f7a9a6d2704b8cc64f2d9a0c8b04311d9f5975daa9e3e26ee6e0bf8d265",
+      "size": 301671,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/15dec25.lis.gz"
+    },
+    {
+      "name": "16dec25.lis.gz",
+      "sha256": "7ff885b58da7a57e59d7bd6e7e13fcfb2430fef9c6f27a003a52d63e4e03c18b",
+      "size": 294093,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/16dec25.lis.gz"
+    },
+    {
+      "name": "17dec25.lis.gz",
+      "sha256": "a13c6299163836848ac88d68dc1a3298365e4a3cf37bdf2141e92d08d996baac",
+      "size": 305447,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/17dec25.lis.gz"
+    },
+    {
+      "name": "18dec25.lis.gz",
+      "sha256": "1fed3f20ccb0e0986fba0f226a555f6939d4b0fbd408cf5b7072129e84ac2606",
+      "size": 303449,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/18dec25.lis.gz"
+    },
+    {
+      "name": "19dec25.lis.gz",
+      "sha256": "2be9d1fd66e17bb42f04bd28935e2ec93076f42959f57e6d508c854d28cd8a24",
+      "size": 294964,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/19dec25.lis.gz"
+    },
+    {
+      "name": "20dec25.lis.gz",
+      "sha256": "81256ef1357f4040e465fca4493daf70e3b1321f9e2e23ce5684fab65bb0d19d",
+      "size": 291186,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/20dec25.lis.gz"
+    },
+    {
+      "name": "21dec25.lis.gz",
+      "sha256": "8a61c54b63bc286e4eebcf9221f81328cc3e2edca7e920d2457b7584bf54719d",
+      "size": 295667,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/21dec25.lis.gz"
+    },
+    {
+      "name": "22dec25.lis.gz",
+      "sha256": "847db1c6675f2ad7c43b8a69f3d8bb2f21152a266731e4ce067c4af5f317949d",
+      "size": 295431,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/22dec25.lis.gz"
+    },
+    {
+      "name": "23dec25.lis.gz",
+      "sha256": "cb3b3f7fec66ac322209fe999e7162e06c44fbe413165526c4b6a3b8af7c1c27",
+      "size": 319340,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/23dec25.lis.gz"
+    },
+    {
+      "name": "24dec25.lis.gz",
+      "sha256": "d1f4059944a39d66afba63bb916beb919b0b3c692665ffb610700f1206aca066",
+      "size": 307823,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/24dec25.lis.gz"
+    },
+    {
+      "name": "25dec25.lis.gz",
+      "sha256": "fea7133da3f66f15f4ae13283b4fbdc794431b5f30b041d579206f9581c09dbc",
+      "size": 302165,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/25dec25.lis.gz"
+    },
+    {
+      "name": "26dec25.lis.gz",
+      "sha256": "68301121e15d1347fd1d4495b6c447136d3b6ed0bfea51e81f85661e1a1100b0",
+      "size": 501661,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/26dec25.lis.gz"
+    },
+    {
+      "name": "27dec25.lis.gz",
+      "sha256": "717ddb872cff5270c8da3c62591c36f39522398ff40357ad7492ad9266a1b924",
+      "size": 485210,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/27dec25.lis.gz"
+    },
+    {
+      "name": "28dec25.lis.gz",
+      "sha256": "931033900b74960d4dfa043ee068e90874fd4dd6ff6cdd0bc4738fdbfa51ed70",
+      "size": 342273,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/28dec25.lis.gz"
+    },
+    {
+      "name": "29dec25.lis.gz",
+      "sha256": "5a5d428b601bd7a712e86efef9f6ef9118a7c66f9aae9c7c9a96f9985bfb9a90",
+      "size": 318419,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/29dec25.lis.gz"
+    },
+    {
+      "name": "30dec25.lis.gz",
+      "sha256": "086ee6f9aeb87523ff9a21b300d33c429c813b692caf7bddc7ba61a1404cc269",
+      "size": 314108,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/30dec25.lis.gz"
+    },
+    {
+      "name": "31dec25.lis.gz",
+      "sha256": "e1afa4b82950c8bc3f82b743b2ad3d31cbd08e7e148362ab98b120172829dba3",
+      "size": 347832,
+      "url": "https://www.ngdc.noaa.gov/stp/space-weather/solar-data/solar-features/solar-radio/rstn-1-second/san-vito/2025/12/31dec25.lis.gz"
+    }
+  ]
+}
