@@ -11,6 +11,16 @@ storici conservano il loro significato originale.
 
 ## P2 e persistenza delle anomalie locali
 
+La [verifica in movimento con il dataset NCLT](../research/exploratory/PNT_MOTION.md)
+usa odometria, ruote e giroscopio come riferimenti per lo spostamento
+e il tempo relativo del computer di bordo. Con Garmin come ricevitore
+in esame e all'1% di allarmi attesi sui movimenti coerenti, la coppia
+individua 8 casi su 9 contro 6 per il controllo locale nel primo gruppo
+e 39 su 57 contro 43 nel secondo. La copertura e la sensibilità alle
+ipotesi temporali impediscono di concludere che il vantaggio sia stabile.
+Restano aperte la verifica assoluta di posizione e tempo e l'attribuzione
+degli errori locali.
+
 Il [confronto fra due moduli sullo stesso nodo](../research/exploratory/PNT_LOCAL_TIMING.md)
 trova 18 minuti consecutivi di separazione superiore a 100 m nella prova
 2.5.26 di JammerTest 2025. A 125 m ne restano due. Il registro degli

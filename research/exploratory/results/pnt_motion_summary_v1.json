@@ -1,0 +1,6316 @@
+{
+  "gps": {
+    "nominal": {
+      "A": {
+        "anomaly_days": 5,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 31,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 15,
+            "total": 31
+          },
+          "intermediate_anomaly": {
+            "local_available": 12,
+            "local_hits": 1,
+            "over100": 1,
+            "pair_hits": 2,
+            "paired": 2,
+            "total": 12
+          },
+          "intermediate_consistent": {
+            "local_available": 79,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 56,
+            "total": 79
+          },
+          "moving_ambiguous": {
+            "local_available": 291,
+            "local_hits": 20,
+            "over100": 1,
+            "pair_hits": 9,
+            "paired": 239,
+            "total": 291
+          },
+          "moving_anomaly": {
+            "local_available": 41,
+            "local_hits": 11,
+            "over100": 6,
+            "pair_hits": 8,
+            "paired": 16,
+            "total": 42
+          },
+          "moving_consistent": {
+            "local_available": 1939,
+            "local_hits": 4,
+            "over100": 1,
+            "pair_hits": 4,
+            "paired": 1877,
+            "total": 1939
+          },
+          "no_fix_endpoints": {
+            "local_available": 11,
+            "local_hits": 3,
+            "over100": 1,
+            "pair_hits": 4,
+            "paired": 5,
+            "total": 274
+          },
+          "no_reference": {
+            "local_available": 1,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 1,
+            "total": 1
+          },
+          "short_ambiguous": {
+            "local_available": 3,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 3,
+            "total": 3
+          },
+          "short_anomaly": {
+            "local_available": 3,
+            "total": 3
+          },
+          "short_consistent": {
+            "local_available": 71,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 69,
+            "total": 71
+          }
+        },
+        "criteria": {
+          "control": true,
+          "coverage": false,
+          "frozen_gain": false,
+          "matched_gain": false,
+          "sample": false
+        },
+        "daily": {
+          "2012-03-17": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "intermediate_anomaly": {
+              "local_available": 3,
+              "total": 3
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 27,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 18,
+              "total": 27
+            },
+            "moving_anomaly": {
+              "local_available": 5,
+              "local_hits": 3,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 3,
+              "total": 5
+            },
+            "moving_consistent": {
+              "local_available": 237,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 221,
+              "total": 237
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "total": 35
+            },
+            "short_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 11,
+              "total": 11
+            }
+          },
+          "2012-03-25": {
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 10
+            },
+            "moving_ambiguous": {
+              "local_available": 36,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 5,
+              "paired": 26,
+              "total": 36
+            },
+            "moving_anomaly": {
+              "local_available": 5,
+              "total": 5
+            },
+            "moving_consistent": {
+              "local_available": 233,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 227,
+              "total": 233
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 29
+            },
+            "no_reference": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 7
+            }
+          },
+          "2012-03-31": {
+            "intermediate_ambiguous": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 6
+            },
+            "intermediate_anomaly": {
+              "local_available": 3,
+              "total": 3
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 10,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 49,
+              "local_hits": 3,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 41,
+              "total": 49
+            },
+            "moving_anomaly": {
+              "local_available": 10,
+              "local_hits": 4,
+              "over100": 3,
+              "pair_hits": 3,
+              "paired": 4,
+              "total": 10
+            },
+            "moving_consistent": {
+              "local_available": 223,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 216,
+              "total": 223
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 36
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 12,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 12,
+              "total": 12
+            }
+          },
+          "2012-04-29": {
+            "intermediate_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 4
+            },
+            "moving_ambiguous": {
+              "local_available": 20,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 20,
+              "total": 20
+            },
+            "moving_consistent": {
+              "local_available": 141,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 137,
+              "total": 141
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          },
+          "2012-05-11": {
+            "intermediate_ambiguous": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 9
+            },
+            "intermediate_consistent": {
+              "local_available": 12,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 12
+            },
+            "moving_ambiguous": {
+              "local_available": 30,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 19,
+              "total": 30
+            },
+            "moving_anomaly": {
+              "local_available": 4,
+              "total": 4
+            },
+            "moving_consistent": {
+              "local_available": 256,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 243,
+              "total": 256
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "total": 22
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 6
+            }
+          },
+          "2012-05-26": {
+            "intermediate_ambiguous": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 6
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 10
+            },
+            "moving_ambiguous": {
+              "local_available": 35,
+              "local_hits": 4,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 32,
+              "total": 35
+            },
+            "moving_anomaly": {
+              "local_available": 5,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 5
+            },
+            "moving_consistent": {
+              "local_available": 268,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 264,
+              "total": 268
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 18
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 9,
+              "total": 9
+            }
+          },
+          "2012-06-15": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 4
+            },
+            "moving_ambiguous": {
+              "local_available": 26,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 22,
+              "total": 26
+            },
+            "moving_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "moving_consistent": {
+              "local_available": 151,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 147,
+              "total": 151
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 30
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            }
+          },
+          "2012-08-04": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 3
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 6
+            },
+            "moving_ambiguous": {
+              "local_available": 30,
+              "local_hits": 4,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 27,
+              "total": 30
+            },
+            "moving_anomaly": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 2
+            },
+            "moving_consistent": {
+              "local_available": 199,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 196,
+              "total": 199
+            },
+            "no_fix_endpoints": {
+              "total": 71
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          },
+          "2012-08-20": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 2
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 38,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 34,
+              "total": 38
+            },
+            "moving_anomaly": {
+              "local_available": 9,
+              "local_hits": 3,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 5,
+              "total": 10
+            },
+            "moving_consistent": {
+              "local_available": 231,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 226,
+              "total": 231
+            },
+            "no_fix_endpoints": {
+              "local_available": 3,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 33
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 2.8765,
+            "expected": 11.0,
+            "weight": 0.7699999999999996
+          },
+          "pair": {
+            "cut": 18.7759,
+            "expected": 11.0,
+            "weight": 0.7699999999999996
+          }
+        },
+        "omit_one": {
+          "2012-03-17": {
+            "control": 0.0024154589371980675,
+            "gain": -0.23076923076923078,
+            "matched_gain": 0.0
+          },
+          "2012-03-25": {
+            "control": 0.0024242424242424242,
+            "gain": -0.1875,
+            "matched_gain": 0.0
+          },
+          "2012-03-31": {
+            "control": 0.002408187838651415,
+            "gain": -0.16666666666666666,
+            "matched_gain": 0.0
+          },
+          "2012-04-29": {
+            "control": 0.0022988505747126436,
+            "gain": -0.1875,
+            "matched_gain": 0.0
+          },
+          "2012-05-11": {
+            "control": 0.0018359853121175031,
+            "gain": -0.1875,
+            "matched_gain": 0.0
+          },
+          "2012-05-26": {
+            "control": 0.0006199628022318661,
+            "gain": -0.15384615384615385,
+            "matched_gain": 0.07692307692307693
+          },
+          "2012-06-15": {
+            "control": 0.0023121387283236996,
+            "gain": -0.1875,
+            "matched_gain": 0.0
+          },
+          "2012-08-04": {
+            "control": 0.002379535990481856,
+            "gain": -0.2,
+            "matched_gain": -0.06666666666666667
+          },
+          "2012-08-20": {
+            "control": 0.0024227740763173833,
+            "gain": -0.18181818181818182,
+            "matched_gain": 0.0
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "B": {
+        "anomaly_days": 8,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 43,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 5,
+            "paired": 39,
+            "total": 43
+          },
+          "intermediate_anomaly": {
+            "local_available": 31,
+            "local_hits": 18,
+            "over100": 10,
+            "pair_hits": 17,
+            "paired": 23,
+            "total": 31
+          },
+          "intermediate_consistent": {
+            "local_available": 123,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 5,
+            "paired": 116,
+            "total": 123
+          },
+          "moving_ambiguous": {
+            "local_available": 360,
+            "local_hits": 40,
+            "over100": 12,
+            "pair_hits": 39,
+            "paired": 346,
+            "total": 360
+          },
+          "moving_anomaly": {
+            "local_available": 94,
+            "local_hits": 51,
+            "over100": 32,
+            "pair_hits": 52,
+            "paired": 83,
+            "total": 94
+          },
+          "moving_consistent": {
+            "local_available": 1560,
+            "local_hits": 14,
+            "over100": 5,
+            "pair_hits": 29,
+            "paired": 1526,
+            "total": 1561
+          },
+          "no_fix_endpoints": {
+            "local_available": 10,
+            "local_hits": 6,
+            "over100": 2,
+            "pair_hits": 4,
+            "paired": 7,
+            "total": 277
+          },
+          "short_ambiguous": {
+            "local_available": 5,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 2,
+            "paired": 3,
+            "total": 5
+          },
+          "short_anomaly": {
+            "local_available": 7,
+            "local_hits": 3,
+            "over100": 1,
+            "pair_hits": 2,
+            "paired": 5,
+            "total": 7
+          },
+          "short_consistent": {
+            "local_available": 133,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 10,
+            "paired": 132,
+            "total": 133
+          }
+        },
+        "criteria": {
+          "control": false,
+          "coverage": true,
+          "frozen_gain": true,
+          "matched_gain": false,
+          "sample": true
+        },
+        "daily": {
+          "2012-09-28": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "intermediate_anomaly": {
+              "local_available": 3,
+              "local_hits": 3,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 3,
+              "total": 3
+            },
+            "intermediate_consistent": {
+              "local_available": 16,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 14,
+              "total": 16
+            },
+            "moving_ambiguous": {
+              "local_available": 40,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 37,
+              "total": 40
+            },
+            "moving_anomaly": {
+              "local_available": 14,
+              "local_hits": 9,
+              "over100": 6,
+              "pair_hits": 6,
+              "paired": 13,
+              "total": 14
+            },
+            "moving_consistent": {
+              "local_available": 208,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 206,
+              "total": 208
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 24
+            },
+            "short_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            }
+          },
+          "2012-10-28": {
+            "intermediate_ambiguous": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 4
+            },
+            "intermediate_anomaly": {
+              "local_available": 5,
+              "local_hits": 4,
+              "over100": 2,
+              "pair_hits": 4,
+              "paired": 4,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 17,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 16,
+              "total": 17
+            },
+            "moving_ambiguous": {
+              "local_available": 37,
+              "local_hits": 4,
+              "over100": 0,
+              "pair_hits": 3,
+              "paired": 37,
+              "total": 37
+            },
+            "moving_anomaly": {
+              "local_available": 7,
+              "local_hits": 4,
+              "over100": 2,
+              "pair_hits": 2,
+              "paired": 5,
+              "total": 7
+            },
+            "moving_consistent": {
+              "local_available": 230,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 6,
+              "paired": 224,
+              "total": 230
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 33
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 10,
+              "total": 10
+            }
+          },
+          "2012-11-04": {
+            "intermediate_ambiguous": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 10,
+              "total": 10
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 15,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 14,
+              "total": 15
+            },
+            "moving_ambiguous": {
+              "local_available": 65,
+              "local_hits": 9,
+              "over100": 1,
+              "pair_hits": 6,
+              "paired": 64,
+              "total": 65
+            },
+            "moving_anomaly": {
+              "local_available": 19,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 8,
+              "paired": 17,
+              "total": 19
+            },
+            "moving_consistent": {
+              "local_available": 133,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 131,
+              "total": 133
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 56
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 5,
+              "paired": 20,
+              "total": 20
+            }
+          },
+          "2012-11-16": {
+            "intermediate_ambiguous": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 10
+            },
+            "intermediate_anomaly": {
+              "local_available": 5,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 4,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 21,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 21,
+              "total": 21
+            },
+            "moving_ambiguous": {
+              "local_available": 39,
+              "local_hits": 4,
+              "over100": 2,
+              "pair_hits": 6,
+              "paired": 37,
+              "total": 39
+            },
+            "moving_anomaly": {
+              "local_available": 11,
+              "local_hits": 6,
+              "over100": 3,
+              "pair_hits": 7,
+              "paired": 11,
+              "total": 11
+            },
+            "moving_consistent": {
+              "local_available": 181,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 4,
+              "paired": 178,
+              "total": 181
+            },
+            "no_fix_endpoints": {
+              "total": 35
+            },
+            "short_anomaly": {
+              "local_available": 3,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 3
+            },
+            "short_consistent": {
+              "local_available": 22,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 22,
+              "total": 22
+            }
+          },
+          "2012-11-17": {
+            "intermediate_ambiguous": {
+              "local_available": 5,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 4,
+              "total": 5
+            },
+            "intermediate_anomaly": {
+              "local_available": 4,
+              "local_hits": 4,
+              "over100": 3,
+              "pair_hits": 3,
+              "paired": 4,
+              "total": 4
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 11,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 39,
+              "local_hits": 6,
+              "over100": 3,
+              "pair_hits": 8,
+              "paired": 36,
+              "total": 39
+            },
+            "moving_anomaly": {
+              "local_available": 8,
+              "local_hits": 5,
+              "over100": 5,
+              "pair_hits": 6,
+              "paired": 7,
+              "total": 8
+            },
+            "moving_consistent": {
+              "local_available": 234,
+              "local_hits": 3,
+              "over100": 1,
+              "pair_hits": 4,
+              "paired": 231,
+              "total": 234
+            },
+            "no_fix_endpoints": {
+              "total": 29
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 26,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 26,
+              "total": 26
+            }
+          },
+          "2012-12-01": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 3,
+              "total": 3
+            },
+            "intermediate_anomaly": {
+              "local_available": 5,
+              "local_hits": 2,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 4,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 9,
+              "total": 9
+            },
+            "moving_ambiguous": {
+              "local_available": 60,
+              "local_hits": 10,
+              "over100": 3,
+              "pair_hits": 9,
+              "paired": 59,
+              "total": 60
+            },
+            "moving_anomaly": {
+              "local_available": 16,
+              "local_hits": 12,
+              "over100": 8,
+              "pair_hits": 11,
+              "paired": 15,
+              "total": 16
+            },
+            "moving_consistent": {
+              "local_available": 160,
+              "local_hits": 4,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 156,
+              "total": 161
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 2,
+              "total": 29
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 23,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 23,
+              "total": 23
+            }
+          },
+          "2013-01-10": {
+            "intermediate_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 4
+            },
+            "moving_ambiguous": {
+              "local_available": 8,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 8,
+              "total": 8
+            },
+            "moving_consistent": {
+              "local_available": 48,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 48,
+              "total": 48
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            }
+          },
+          "2013-02-23": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 3
+            },
+            "intermediate_anomaly": {
+              "local_available": 3,
+              "total": 3
+            },
+            "intermediate_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 18,
+              "total": 20
+            },
+            "moving_ambiguous": {
+              "local_available": 43,
+              "local_hits": 0,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 41,
+              "total": 43
+            },
+            "moving_anomaly": {
+              "local_available": 9,
+              "local_hits": 6,
+              "over100": 2,
+              "pair_hits": 4,
+              "paired": 6,
+              "total": 9
+            },
+            "moving_consistent": {
+              "local_available": 197,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 191,
+              "total": 197
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 33
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 11,
+              "total": 11
+            }
+          },
+          "2013-04-05": {
+            "intermediate_ambiguous": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 5,
+              "total": 5
+            },
+            "intermediate_anomaly": {
+              "local_available": 4,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 4,
+              "total": 4
+            },
+            "intermediate_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 9,
+              "total": 10
+            },
+            "moving_ambiguous": {
+              "local_available": 29,
+              "local_hits": 3,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 27,
+              "total": 29
+            },
+            "moving_anomaly": {
+              "local_available": 10,
+              "local_hits": 6,
+              "over100": 6,
+              "pair_hits": 8,
+              "paired": 9,
+              "total": 10
+            },
+            "moving_consistent": {
+              "local_available": 169,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 161,
+              "total": 169
+            },
+            "no_fix_endpoints": {
+              "local_available": 3,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 35
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 14,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 13,
+              "total": 14
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 3.1789,
+            "expected": 51.0,
+            "weight": 0.2599999999999998
+          },
+          "pair": {
+            "cut": 60.5999,
+            "expected": 42.0,
+            "weight": 0.2599999999999998
+          }
+        },
+        "omit_one": {
+          "2012-09-28": {
+            "control": 0.020454545454545454,
+            "gain": 0.05714285714285714,
+            "matched_gain": -0.08571428571428572
+          },
+          "2012-10-28": {
+            "control": 0.017665130568356373,
+            "gain": 0.038461538461538464,
+            "matched_gain": -0.08974358974358974
+          },
+          "2012-11-04": {
+            "control": 0.017921146953405017,
+            "gain": -0.06060606060606061,
+            "matched_gain": -0.13636363636363635
+          },
+          "2012-11-16": {
+            "control": 0.018545994065281898,
+            "gain": 0.0,
+            "matched_gain": -0.125
+          },
+          "2012-11-17": {
+            "control": 0.019305019305019305,
+            "gain": 0.0,
+            "matched_gain": -0.13157894736842105
+          },
+          "2012-12-01": {
+            "control": 0.01897810218978102,
+            "gain": 0.029411764705882353,
+            "matched_gain": -0.1323529411764706
+          },
+          "2013-01-10": {
+            "control": 0.01962110960757781,
+            "gain": 0.012048192771084338,
+            "matched_gain": -0.10843373493975904
+          },
+          "2013-02-23": {
+            "control": 0.018726591760299626,
+            "gain": 0.03896103896103896,
+            "matched_gain": -0.07792207792207792
+          },
+          "2013-04-05": {
+            "control": 0.01978021978021978,
+            "gain": -0.013513513513513514,
+            "matched_gain": -0.12162162162162163
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "cuts": {
+        "local": 3.2135,
+        "pair": 35.3516
+      },
+      "training": {
+        "intermediate_ambiguous": {
+          "local_available": 55,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 1,
+          "paired": 33,
+          "total": 55
+        },
+        "intermediate_anomaly": {
+          "local_available": 30,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 1,
+          "paired": 1,
+          "total": 30
+        },
+        "intermediate_consistent": {
+          "local_available": 102,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 2,
+          "paired": 84,
+          "total": 102
+        },
+        "moving_ambiguous": {
+          "local_available": 442,
+          "local_hits": 41,
+          "over100": 3,
+          "pair_hits": 7,
+          "paired": 384,
+          "total": 442
+        },
+        "moving_anomaly": {
+          "local_available": 83,
+          "local_hits": 32,
+          "over100": 16,
+          "pair_hits": 24,
+          "paired": 43,
+          "total": 83
+        },
+        "moving_consistent": {
+          "local_available": 2118,
+          "local_hits": 20,
+          "over100": 3,
+          "pair_hits": 20,
+          "paired": 2052,
+          "total": 2118
+        },
+        "no_fix_endpoints": {
+          "local_available": 11,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 1,
+          "total": 359
+        },
+        "no_reference": {
+          "local_available": 1,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 1,
+          "total": 1
+        },
+        "short_ambiguous": {
+          "local_available": 12,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 9,
+          "total": 12
+        },
+        "short_anomaly": {
+          "local_available": 6,
+          "local_hits": 2,
+          "over100": 1,
+          "pair_hits": 1,
+          "paired": 4,
+          "total": 6
+        },
+        "short_consistent": {
+          "local_available": 104,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 99,
+          "total": 104
+        }
+      }
+    },
+    "stress": {
+      "A": {
+        "anomaly_days": 5,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 74,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 50,
+            "total": 74
+          },
+          "intermediate_anomaly": {
+            "local_available": 16,
+            "local_hits": 3,
+            "over100": 1,
+            "pair_hits": 3,
+            "paired": 4,
+            "total": 16
+          },
+          "intermediate_consistent": {
+            "local_available": 97,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 74,
+            "total": 97
+          },
+          "moving_ambiguous": {
+            "local_available": 1932,
+            "local_hits": 29,
+            "over100": 3,
+            "pair_hits": 15,
+            "paired": 1826,
+            "total": 1932
+          },
+          "moving_anomaly": {
+            "local_available": 27,
+            "local_hits": 6,
+            "over100": 5,
+            "pair_hits": 6,
+            "paired": 9,
+            "total": 28
+          },
+          "moving_consistent": {
+            "local_available": 257,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 250,
+            "total": 257
+          },
+          "no_fix_endpoints": {
+            "local_available": 11,
+            "local_hits": 3,
+            "over100": 1,
+            "pair_hits": 4,
+            "paired": 5,
+            "total": 274
+          },
+          "no_reference": {
+            "local_available": 2,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 2,
+            "total": 2
+          },
+          "short_ambiguous": {
+            "local_available": 3,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 3,
+            "total": 3
+          },
+          "short_anomaly": {
+            "local_available": 2,
+            "total": 2
+          },
+          "short_consistent": {
+            "local_available": 61,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 60,
+            "total": 61
+          }
+        },
+        "criteria": {
+          "control": true,
+          "coverage": false,
+          "frozen_gain": false,
+          "matched_gain": true,
+          "sample": false
+        },
+        "daily": {
+          "2012-03-17": {
+            "intermediate_ambiguous": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 8
+            },
+            "intermediate_anomaly": {
+              "local_available": 4,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 4
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 231,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 209,
+              "total": 231
+            },
+            "moving_anomaly": {
+              "local_available": 4,
+              "local_hits": 2,
+              "over100": 2,
+              "pair_hits": 2,
+              "paired": 2,
+              "total": 4
+            },
+            "moving_consistent": {
+              "local_available": 28,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 26,
+              "total": 28
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "total": 35
+            },
+            "short_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 10,
+              "total": 10
+            }
+          },
+          "2012-03-25": {
+            "intermediate_ambiguous": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 5,
+              "total": 7
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 9,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 225,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 5,
+              "paired": 210,
+              "total": 225
+            },
+            "moving_anomaly": {
+              "local_available": 4,
+              "total": 4
+            },
+            "moving_consistent": {
+              "local_available": 38,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 37,
+              "total": 38
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 29
+            },
+            "no_reference": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 6
+            }
+          },
+          "2012-03-31": {
+            "intermediate_ambiguous": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 10
+            },
+            "intermediate_anomaly": {
+              "local_available": 4,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 4
+            },
+            "intermediate_consistent": {
+              "local_available": 19,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 18,
+              "total": 19
+            },
+            "moving_ambiguous": {
+              "local_available": 241,
+              "local_hits": 3,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 226,
+              "total": 241
+            },
+            "moving_anomaly": {
+              "local_available": 6,
+              "local_hits": 3,
+              "over100": 3,
+              "pair_hits": 3,
+              "paired": 3,
+              "total": 6
+            },
+            "moving_consistent": {
+              "local_available": 25,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 24,
+              "total": 25
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 36
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 9,
+              "total": 9
+            }
+          },
+          "2012-04-29": {
+            "intermediate_ambiguous": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            },
+            "intermediate_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 4
+            },
+            "moving_ambiguous": {
+              "local_available": 137,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 133,
+              "total": 137
+            },
+            "moving_consistent": {
+              "local_available": 18,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 18,
+              "total": 18
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          },
+          "2012-05-11": {
+            "intermediate_ambiguous": {
+              "local_available": 15,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 15
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 12,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 12
+            },
+            "moving_ambiguous": {
+              "local_available": 250,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 226,
+              "total": 250
+            },
+            "moving_anomaly": {
+              "local_available": 2,
+              "total": 2
+            },
+            "moving_consistent": {
+              "local_available": 33,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 32,
+              "total": 33
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "total": 22
+            },
+            "short_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            }
+          },
+          "2012-05-26": {
+            "intermediate_ambiguous": {
+              "local_available": 11,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 11
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 15,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 13,
+              "total": 15
+            },
+            "moving_ambiguous": {
+              "local_available": 258,
+              "local_hits": 6,
+              "over100": 1,
+              "pair_hits": 4,
+              "paired": 253,
+              "total": 258
+            },
+            "moving_anomaly": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 3
+            },
+            "moving_consistent": {
+              "local_available": 39,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 38,
+              "total": 39
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 18
+            },
+            "no_reference": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 6
+            }
+          },
+          "2012-06-15": {
+            "intermediate_ambiguous": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 5
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            },
+            "moving_ambiguous": {
+              "local_available": 159,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 151,
+              "total": 159
+            },
+            "moving_consistent": {
+              "local_available": 14,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 14,
+              "total": 14
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 30
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            }
+          },
+          "2012-08-04": {
+            "intermediate_ambiguous": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 5
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 7
+            },
+            "moving_ambiguous": {
+              "local_available": 184,
+              "local_hits": 6,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 180,
+              "total": 184
+            },
+            "moving_anomaly": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 2
+            },
+            "moving_consistent": {
+              "local_available": 42,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 41,
+              "total": 42
+            },
+            "no_fix_endpoints": {
+              "total": 71
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          },
+          "2012-08-20": {
+            "intermediate_ambiguous": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 6
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 10,
+              "total": 13
+            },
+            "moving_ambiguous": {
+              "local_available": 247,
+              "local_hits": 7,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 238,
+              "total": 247
+            },
+            "moving_anomaly": {
+              "local_available": 6,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 7
+            },
+            "moving_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 20,
+              "total": 20
+            },
+            "no_fix_endpoints": {
+              "local_available": 3,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 33
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 6
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 2.9346,
+            "expected": 6.0,
+            "weight": 0.5
+          },
+          "pair": {
+            "cut": 15.2734,
+            "expected": 8.0,
+            "weight": 0.5
+          }
+        },
+        "omit_one": {
+          "2012-03-17": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.2857142857142857
+          },
+          "2012-03-25": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.2222222222222222
+          },
+          "2012-03-31": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.3333333333333333
+          },
+          "2012-04-29": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.2222222222222222
+          },
+          "2012-05-11": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.2222222222222222
+          },
+          "2012-05-26": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.25
+          },
+          "2012-06-15": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.2222222222222222
+          },
+          "2012-08-04": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.125
+          },
+          "2012-08-20": {
+            "control": 0.0,
+            "gain": 0.0,
+            "matched_gain": 0.14285714285714285
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "B": {
+        "anomaly_days": 8,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 96,
+            "local_hits": 2,
+            "over100": 1,
+            "pair_hits": 9,
+            "paired": 89,
+            "total": 96
+          },
+          "intermediate_anomaly": {
+            "local_available": 34,
+            "local_hits": 19,
+            "over100": 10,
+            "pair_hits": 17,
+            "paired": 24,
+            "total": 34
+          },
+          "intermediate_consistent": {
+            "local_available": 146,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 6,
+            "paired": 138,
+            "total": 146
+          },
+          "moving_ambiguous": {
+            "local_available": 1724,
+            "local_hits": 66,
+            "over100": 18,
+            "pair_hits": 71,
+            "paired": 1678,
+            "total": 1724
+          },
+          "moving_anomaly": {
+            "local_available": 64,
+            "local_hits": 42,
+            "over100": 30,
+            "pair_hits": 45,
+            "paired": 57,
+            "total": 64
+          },
+          "moving_consistent": {
+            "local_available": 158,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 2,
+            "paired": 157,
+            "total": 159
+          },
+          "no_fix_endpoints": {
+            "local_available": 10,
+            "local_hits": 6,
+            "over100": 2,
+            "pair_hits": 4,
+            "paired": 7,
+            "total": 277
+          },
+          "no_reference": {
+            "local_available": 1,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 1,
+            "total": 1
+          },
+          "short_ambiguous": {
+            "local_available": 6,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 2,
+            "paired": 4,
+            "total": 6
+          },
+          "short_anomaly": {
+            "local_available": 5,
+            "local_hits": 3,
+            "over100": 1,
+            "pair_hits": 2,
+            "paired": 4,
+            "total": 5
+          },
+          "short_consistent": {
+            "local_available": 122,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 11,
+            "paired": 121,
+            "total": 122
+          }
+        },
+        "criteria": {
+          "control": true,
+          "coverage": true,
+          "frozen_gain": true,
+          "matched_gain": false,
+          "sample": false
+        },
+        "daily": {
+          "2012-09-28": {
+            "intermediate_ambiguous": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            },
+            "intermediate_anomaly": {
+              "local_available": 3,
+              "local_hits": 3,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 3,
+              "total": 3
+            },
+            "intermediate_consistent": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 11,
+              "total": 13
+            },
+            "moving_ambiguous": {
+              "local_available": 231,
+              "local_hits": 5,
+              "over100": 0,
+              "pair_hits": 3,
+              "paired": 225,
+              "total": 231
+            },
+            "moving_anomaly": {
+              "local_available": 8,
+              "local_hits": 8,
+              "over100": 6,
+              "pair_hits": 6,
+              "paired": 8,
+              "total": 8
+            },
+            "moving_consistent": {
+              "local_available": 21,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 21,
+              "total": 21
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 24
+            },
+            "short_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            }
+          },
+          "2012-10-28": {
+            "intermediate_ambiguous": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 12,
+              "total": 13
+            },
+            "intermediate_anomaly": {
+              "local_available": 5,
+              "local_hits": 4,
+              "over100": 2,
+              "pair_hits": 4,
+              "paired": 4,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 19,
+              "total": 20
+            },
+            "moving_ambiguous": {
+              "local_available": 237,
+              "local_hits": 8,
+              "over100": 1,
+              "pair_hits": 8,
+              "paired": 231,
+              "total": 237
+            },
+            "moving_anomaly": {
+              "local_available": 6,
+              "local_hits": 3,
+              "over100": 2,
+              "pair_hits": 2,
+              "paired": 4,
+              "total": 6
+            },
+            "moving_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 20,
+              "total": 20
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 33
+            },
+            "short_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 8
+            }
+          },
+          "2012-11-04": {
+            "intermediate_ambiguous": {
+              "local_available": 18,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 17,
+              "total": 18
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 19,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 18,
+              "total": 19
+            },
+            "moving_ambiguous": {
+              "local_available": 181,
+              "local_hits": 10,
+              "over100": 1,
+              "pair_hits": 11,
+              "paired": 179,
+              "total": 181
+            },
+            "moving_anomaly": {
+              "local_available": 12,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 6,
+              "paired": 10,
+              "total": 12
+            },
+            "moving_consistent": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 13,
+              "total": 13
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 56
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 19,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 6,
+              "paired": 19,
+              "total": 19
+            }
+          },
+          "2012-11-16": {
+            "intermediate_ambiguous": {
+              "local_available": 17,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 15,
+              "total": 17
+            },
+            "intermediate_anomaly": {
+              "local_available": 6,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 4,
+              "total": 6
+            },
+            "intermediate_consistent": {
+              "local_available": 25,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 25,
+              "total": 25
+            },
+            "moving_ambiguous": {
+              "local_available": 191,
+              "local_hits": 8,
+              "over100": 3,
+              "pair_hits": 11,
+              "paired": 186,
+              "total": 191
+            },
+            "moving_anomaly": {
+              "local_available": 8,
+              "local_hits": 5,
+              "over100": 3,
+              "pair_hits": 6,
+              "paired": 8,
+              "total": 8
+            },
+            "moving_consistent": {
+              "local_available": 22,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 22,
+              "total": 22
+            },
+            "no_fix_endpoints": {
+              "total": 35
+            },
+            "short_anomaly": {
+              "local_available": 2,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 21,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 21,
+              "total": 21
+            }
+          },
+          "2012-11-17": {
+            "intermediate_ambiguous": {
+              "local_available": 10,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 8,
+              "total": 10
+            },
+            "intermediate_anomaly": {
+              "local_available": 5,
+              "local_hits": 5,
+              "over100": 4,
+              "pair_hits": 4,
+              "paired": 5,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 18,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 18,
+              "total": 18
+            },
+            "moving_ambiguous": {
+              "local_available": 240,
+              "local_hits": 11,
+              "over100": 5,
+              "pair_hits": 14,
+              "paired": 235,
+              "total": 240
+            },
+            "moving_anomaly": {
+              "local_available": 4,
+              "local_hits": 2,
+              "over100": 3,
+              "pair_hits": 3,
+              "paired": 3,
+              "total": 4
+            },
+            "moving_consistent": {
+              "local_available": 26,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 26,
+              "total": 26
+            },
+            "no_fix_endpoints": {
+              "total": 29
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 24,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 24,
+              "total": 24
+            }
+          },
+          "2012-12-01": {
+            "intermediate_ambiguous": {
+              "local_available": 10,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 10,
+              "total": 10
+            },
+            "intermediate_anomaly": {
+              "local_available": 4,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 3,
+              "total": 4
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 3,
+              "paired": 11,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 204,
+              "local_hits": 15,
+              "over100": 5,
+              "pair_hits": 11,
+              "paired": 198,
+              "total": 204
+            },
+            "moving_anomaly": {
+              "local_available": 13,
+              "local_hits": 11,
+              "over100": 8,
+              "pair_hits": 11,
+              "paired": 13,
+              "total": 13
+            },
+            "moving_consistent": {
+              "local_available": 14,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 14,
+              "total": 15
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 2,
+              "total": 29
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 20,
+              "total": 20
+            }
+          },
+          "2013-01-10": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 3
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            },
+            "moving_ambiguous": {
+              "local_available": 52,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 52,
+              "total": 52
+            },
+            "moving_consistent": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "short_consistent": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            }
+          },
+          "2013-02-23": {
+            "intermediate_ambiguous": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 10,
+              "total": 10
+            },
+            "intermediate_anomaly": {
+              "local_available": 3,
+              "total": 3
+            },
+            "intermediate_consistent": {
+              "local_available": 21,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 19,
+              "total": 21
+            },
+            "moving_ambiguous": {
+              "local_available": 209,
+              "local_hits": 3,
+              "over100": 1,
+              "pair_hits": 5,
+              "paired": 201,
+              "total": 209
+            },
+            "moving_anomaly": {
+              "local_available": 6,
+              "local_hits": 4,
+              "over100": 2,
+              "pair_hits": 4,
+              "paired": 4,
+              "total": 6
+            },
+            "moving_consistent": {
+              "local_available": 26,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 25,
+              "total": 26
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 33
+            },
+            "no_reference": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 10,
+              "total": 10
+            }
+          },
+          "2013-04-05": {
+            "intermediate_ambiguous": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 7,
+              "total": 8
+            },
+            "intermediate_anomaly": {
+              "local_available": 5,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 4,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 14,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 12,
+              "total": 14
+            },
+            "moving_ambiguous": {
+              "local_available": 179,
+              "local_hits": 5,
+              "over100": 2,
+              "pair_hits": 6,
+              "paired": 171,
+              "total": 179
+            },
+            "moving_anomaly": {
+              "local_available": 7,
+              "local_hits": 6,
+              "over100": 6,
+              "pair_hits": 7,
+              "paired": 7,
+              "total": 7
+            },
+            "moving_consistent": {
+              "local_available": 15,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 15,
+              "total": 15
+            },
+            "no_fix_endpoints": {
+              "local_available": 3,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 35
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 12,
+              "total": 13
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 2.994,
+            "expected": 43.0,
+            "weight": 0.5700000000000001
+          },
+          "pair": {
+            "cut": 45.1319,
+            "expected": 39.0,
+            "weight": 0.5700000000000001
+          }
+        },
+        "omit_one": {
+          "2012-09-28": {
+            "control": 0.014705882352941176,
+            "gain": 0.10204081632653061,
+            "matched_gain": -0.04081632653061224
+          },
+          "2012-10-28": {
+            "control": 0.0072992700729927005,
+            "gain": 0.07547169811320754,
+            "matched_gain": 0.05660377358490566
+          },
+          "2012-11-04": {
+            "control": 0.006944444444444444,
+            "gain": 0.0,
+            "matched_gain": 0.0425531914893617
+          },
+          "2012-11-16": {
+            "control": 0.014814814814814815,
+            "gain": 0.04081632653061224,
+            "matched_gain": -0.10204081632653061
+          },
+          "2012-11-17": {
+            "control": 0.015267175572519083,
+            "gain": 0.037037037037037035,
+            "matched_gain": -0.09259259259259259
+          },
+          "2012-12-01": {
+            "control": 0.013986013986013986,
+            "gain": 0.06818181818181818,
+            "matched_gain": -0.06818181818181818
+          },
+          "2013-01-10": {
+            "control": 0.01282051282051282,
+            "gain": 0.05263157894736842,
+            "matched_gain": -0.07017543859649122
+          },
+          "2013-02-23": {
+            "control": 0.015151515151515152,
+            "gain": 0.05660377358490566,
+            "matched_gain": -0.05660377358490566
+          },
+          "2013-04-05": {
+            "control": 0.014084507042253521,
+            "gain": 0.04,
+            "matched_gain": -0.08
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "cuts": {
+        "local": 3.1698,
+        "pair": 33.4237
+      },
+      "training": {
+        "intermediate_ambiguous": {
+          "local_available": 125,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 2,
+          "paired": 91,
+          "total": 125
+        },
+        "intermediate_anomaly": {
+          "local_available": 35,
+          "local_hits": 2,
+          "over100": 2,
+          "pair_hits": 3,
+          "paired": 4,
+          "total": 35
+        },
+        "intermediate_consistent": {
+          "local_available": 98,
+          "local_hits": 2,
+          "over100": 0,
+          "pair_hits": 3,
+          "paired": 79,
+          "total": 98
+        },
+        "moving_ambiguous": {
+          "local_available": 2265,
+          "local_hits": 71,
+          "over100": 7,
+          "pair_hits": 35,
+          "paired": 2156,
+          "total": 2265
+        },
+        "moving_anomaly": {
+          "local_available": 61,
+          "local_hits": 23,
+          "over100": 13,
+          "pair_hits": 20,
+          "paired": 29,
+          "total": 61
+        },
+        "moving_consistent": {
+          "local_available": 259,
+          "local_hits": 2,
+          "over100": 0,
+          "pair_hits": 2,
+          "paired": 247,
+          "total": 259
+        },
+        "no_fix_endpoints": {
+          "local_available": 11,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 1,
+          "total": 359
+        },
+        "no_reference": {
+          "local_available": 2,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 2,
+          "total": 2
+        },
+        "short_ambiguous": {
+          "local_available": 9,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 7,
+          "total": 9
+        },
+        "short_anomaly": {
+          "local_available": 4,
+          "local_hits": 2,
+          "over100": 1,
+          "pair_hits": 1,
+          "paired": 3,
+          "total": 4
+        },
+        "short_consistent": {
+          "local_available": 95,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 92,
+          "total": 95
+        }
+      }
+    }
+  },
+  "gps_rtk": {
+    "nominal": {
+      "A": {
+        "anomaly_days": 8,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 14,
+            "local_hits": 1,
+            "over100": 1,
+            "pair_hits": 3,
+            "paired": 11,
+            "total": 54
+          },
+          "intermediate_anomaly": {
+            "local_available": 4,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 3,
+            "total": 5
+          },
+          "intermediate_consistent": {
+            "local_available": 68,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 60,
+            "total": 112
+          },
+          "moving_ambiguous": {
+            "local_available": 147,
+            "local_hits": 22,
+            "over100": 0,
+            "pair_hits": 5,
+            "paired": 137,
+            "total": 210
+          },
+          "moving_anomaly": {
+            "local_available": 52,
+            "local_hits": 16,
+            "over100": 7,
+            "pair_hits": 16,
+            "paired": 35,
+            "total": 208
+          },
+          "moving_consistent": {
+            "local_available": 2002,
+            "local_hits": 30,
+            "over100": 2,
+            "pair_hits": 13,
+            "paired": 1952,
+            "total": 2029
+          },
+          "no_fix_endpoints": {
+            "local_available": 12,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 12,
+            "total": 33
+          },
+          "short_ambiguous": {
+            "local_available": 9,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 9,
+            "total": 9
+          },
+          "short_anomaly": {
+            "local_available": 1,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 1,
+            "total": 3
+          },
+          "short_consistent": {
+            "local_available": 70,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 63,
+            "total": 83
+          }
+        },
+        "criteria": {
+          "control": true,
+          "coverage": false,
+          "frozen_gain": false,
+          "matched_gain": true,
+          "sample": true
+        },
+        "daily": {
+          "2012-03-17": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 11
+            },
+            "intermediate_consistent": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 12
+            },
+            "moving_ambiguous": {
+              "local_available": 14,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 14,
+              "total": 28
+            },
+            "moving_anomaly": {
+              "local_available": 9,
+              "local_hits": 1,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 6,
+              "total": 39
+            },
+            "moving_consistent": {
+              "local_available": 222,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 222,
+              "total": 226
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 10,
+              "total": 11
+            }
+          },
+          "2012-03-25": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 5
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 12
+            },
+            "moving_ambiguous": {
+              "local_available": 34,
+              "local_hits": 7,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 29,
+              "total": 43
+            },
+            "moving_anomaly": {
+              "local_available": 11,
+              "local_hits": 4,
+              "over100": 0,
+              "pair_hits": 5,
+              "paired": 9,
+              "total": 30
+            },
+            "moving_consistent": {
+              "local_available": 217,
+              "local_hits": 6,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 214,
+              "total": 219
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 7
+            }
+          },
+          "2012-03-31": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 9
+            },
+            "intermediate_consistent": {
+              "local_available": 15,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 12,
+              "total": 20
+            },
+            "moving_ambiguous": {
+              "local_available": 34,
+              "local_hits": 6,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 34,
+              "total": 42
+            },
+            "moving_anomaly": {
+              "local_available": 10,
+              "local_hits": 5,
+              "over100": 4,
+              "pair_hits": 5,
+              "paired": 8,
+              "total": 30
+            },
+            "moving_consistent": {
+              "local_available": 223,
+              "local_hits": 4,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 219,
+              "total": 230
+            },
+            "short_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 3
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 12,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 9,
+              "total": 16
+            }
+          },
+          "2012-04-29": {
+            "intermediate_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 5
+            },
+            "moving_ambiguous": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 9,
+              "total": 9
+            },
+            "moving_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 5
+            },
+            "moving_consistent": {
+              "local_available": 145,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 145,
+              "total": 145
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          },
+          "2012-05-11": {
+            "intermediate_ambiguous": {
+              "total": 6
+            },
+            "intermediate_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 10,
+              "total": 21
+            },
+            "moving_ambiguous": {
+              "local_available": 12,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 12,
+              "total": 16
+            },
+            "moving_anomaly": {
+              "local_available": 5,
+              "local_hits": 5,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 35
+            },
+            "moving_consistent": {
+              "local_available": 244,
+              "local_hits": 9,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 244,
+              "total": 251
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 10
+            }
+          },
+          "2012-05-26": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 7
+            },
+            "intermediate_anomaly": {
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 10,
+              "total": 14
+            },
+            "moving_ambiguous": {
+              "local_available": 24,
+              "local_hits": 4,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 23,
+              "total": 28
+            },
+            "moving_anomaly": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 3,
+              "total": 16
+            },
+            "moving_consistent": {
+              "local_available": 274,
+              "local_hits": 3,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 274,
+              "total": 275
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 10
+            }
+          },
+          "2012-06-15": {
+            "intermediate_ambiguous": {
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 5
+            },
+            "moving_ambiguous": {
+              "local_available": 7,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 13
+            },
+            "moving_anomaly": {
+              "local_available": 1,
+              "total": 11
+            },
+            "moving_consistent": {
+              "local_available": 181,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 167,
+              "total": 183
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 6
+            }
+          },
+          "2012-08-04": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 9
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 15
+            },
+            "moving_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 12
+            },
+            "moving_anomaly": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 23
+            },
+            "moving_consistent": {
+              "local_available": 245,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 220,
+              "total": 247
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 9
+            }
+          },
+          "2012-08-20": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 3,
+              "total": 5
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 8
+            },
+            "moving_ambiguous": {
+              "local_available": 10,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 10,
+              "total": 19
+            },
+            "moving_anomaly": {
+              "local_available": 4,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 19
+            },
+            "moving_consistent": {
+              "local_available": 251,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 247,
+              "total": 253
+            },
+            "no_fix_endpoints": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 14.3759,
+            "expected": 13.0,
+            "weight": 0.5199999999999996
+          },
+          "pair": {
+            "cut": 20.2568,
+            "expected": 18.0,
+            "weight": 0.5199999999999996
+          }
+        },
+        "omit_one": {
+          "2012-03-17": {
+            "control": 0.007514450867052023,
+            "gain": -0.06896551724137931,
+            "matched_gain": 0.06896551724137931
+          },
+          "2012-03-25": {
+            "control": 0.006904487917146145,
+            "gain": -0.038461538461538464,
+            "matched_gain": 0.11538461538461539
+          },
+          "2012-03-31": {
+            "control": 0.005770340450086555,
+            "gain": 0.0,
+            "matched_gain": 0.1111111111111111
+          },
+          "2012-04-29": {
+            "control": 0.006640841173215274,
+            "gain": 0.0,
+            "matched_gain": 0.14705882352941177
+          },
+          "2012-05-11": {
+            "control": 0.006440281030444965,
+            "gain": 0.16666666666666666,
+            "matched_gain": 0.26666666666666666
+          },
+          "2012-05-26": {
+            "control": 0.0059594755661501785,
+            "gain": -0.0625,
+            "matched_gain": 0.09375
+          },
+          "2012-06-15": {
+            "control": 0.0067226890756302525,
+            "gain": 0.0,
+            "matched_gain": 0.14285714285714285
+          },
+          "2012-08-04": {
+            "control": 0.007505773672055427,
+            "gain": 0.0,
+            "matched_gain": 0.14705882352941177
+          },
+          "2012-08-20": {
+            "control": 0.0064516129032258064,
+            "gain": 0.0,
+            "matched_gain": 0.15151515151515152
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "B": {
+        "anomaly_days": 9,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 54,
+            "local_hits": 2,
+            "over100": 4,
+            "pair_hits": 10,
+            "paired": 27,
+            "total": 59
+          },
+          "intermediate_anomaly": {
+            "local_available": 5,
+            "local_hits": 4,
+            "over100": 0,
+            "pair_hits": 3,
+            "paired": 5,
+            "total": 5
+          },
+          "intermediate_consistent": {
+            "local_available": 157,
+            "local_hits": 2,
+            "over100": 4,
+            "pair_hits": 14,
+            "paired": 135,
+            "total": 166
+          },
+          "moving_ambiguous": {
+            "local_available": 177,
+            "local_hits": 31,
+            "over100": 6,
+            "pair_hits": 21,
+            "paired": 143,
+            "total": 189
+          },
+          "moving_anomaly": {
+            "local_available": 210,
+            "local_hits": 36,
+            "over100": 37,
+            "pair_hits": 91,
+            "paired": 130,
+            "total": 236
+          },
+          "moving_consistent": {
+            "local_available": 1663,
+            "local_hits": 26,
+            "over100": 2,
+            "pair_hits": 32,
+            "paired": 1646,
+            "total": 1677
+          },
+          "no_fix_endpoints": {
+            "local_available": 85,
+            "local_hits": 6,
+            "over100": 8,
+            "pair_hits": 12,
+            "paired": 56,
+            "total": 133
+          },
+          "short_ambiguous": {
+            "local_available": 5,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 5,
+            "total": 5
+          },
+          "short_anomaly": {
+            "local_available": 1,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 1,
+            "total": 1
+          },
+          "short_consistent": {
+            "local_available": 155,
+            "local_hits": 1,
+            "over100": 1,
+            "pair_hits": 14,
+            "paired": 132,
+            "total": 163
+          }
+        },
+        "criteria": {
+          "control": false,
+          "coverage": false,
+          "frozen_gain": true,
+          "matched_gain": true,
+          "sample": true
+        },
+        "daily": {
+          "2012-09-28": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 2
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 18,
+              "local_hits": 0,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 16,
+              "total": 20
+            },
+            "moving_ambiguous": {
+              "local_available": 28,
+              "local_hits": 2,
+              "over100": 2,
+              "pair_hits": 2,
+              "paired": 25,
+              "total": 28
+            },
+            "moving_anomaly": {
+              "local_available": 25,
+              "local_hits": 4,
+              "over100": 3,
+              "pair_hits": 11,
+              "paired": 15,
+              "total": 30
+            },
+            "moving_consistent": {
+              "local_available": 212,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 212,
+              "total": 215
+            },
+            "no_fix_endpoints": {
+              "local_available": 9,
+              "local_hits": 1,
+              "over100": 2,
+              "pair_hits": 2,
+              "paired": 6,
+              "total": 9
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 7
+            }
+          },
+          "2012-10-28": {
+            "intermediate_ambiguous": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 2,
+              "pair_hits": 4,
+              "paired": 5,
+              "total": 14
+            },
+            "intermediate_consistent": {
+              "local_available": 17,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 16,
+              "total": 17
+            },
+            "moving_ambiguous": {
+              "local_available": 23,
+              "local_hits": 6,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 14,
+              "total": 25
+            },
+            "moving_anomaly": {
+              "local_available": 24,
+              "local_hits": 5,
+              "over100": 3,
+              "pair_hits": 10,
+              "paired": 16,
+              "total": 27
+            },
+            "moving_consistent": {
+              "local_available": 233,
+              "local_hits": 3,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 233,
+              "total": 234
+            },
+            "no_fix_endpoints": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 6,
+              "total": 15
+            },
+            "short_consistent": {
+              "local_available": 12,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 11,
+              "total": 12
+            }
+          },
+          "2012-11-04": {
+            "intermediate_ambiguous": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 4,
+              "total": 10
+            },
+            "intermediate_consistent": {
+              "local_available": 23,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 19,
+              "total": 25
+            },
+            "moving_ambiguous": {
+              "local_available": 11,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 5,
+              "total": 14
+            },
+            "moving_anomaly": {
+              "local_available": 24,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 6,
+              "paired": 10,
+              "total": 28
+            },
+            "moving_consistent": {
+              "local_available": 201,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 17,
+              "paired": 195,
+              "total": 201
+            },
+            "no_fix_endpoints": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 19
+            },
+            "short_consistent": {
+              "local_available": 21,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 6,
+              "paired": 19,
+              "total": 24
+            }
+          },
+          "2012-11-16": {
+            "intermediate_ambiguous": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 35,
+              "local_hits": 0,
+              "over100": 1,
+              "pair_hits": 4,
+              "paired": 28,
+              "total": 36
+            },
+            "moving_ambiguous": {
+              "local_available": 13,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 9,
+              "total": 16
+            },
+            "moving_anomaly": {
+              "local_available": 25,
+              "local_hits": 3,
+              "over100": 6,
+              "pair_hits": 15,
+              "paired": 17,
+              "total": 26
+            },
+            "moving_consistent": {
+              "local_available": 197,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 195,
+              "total": 200
+            },
+            "no_fix_endpoints": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 8,
+              "total": 14
+            },
+            "short_consistent": {
+              "local_available": 29,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 23,
+              "total": 30
+            }
+          },
+          "2012-11-17": {
+            "intermediate_ambiguous": {
+              "local_available": 7,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 4,
+              "total": 7
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 17,
+              "local_hits": 0,
+              "over100": 2,
+              "pair_hits": 2,
+              "paired": 13,
+              "total": 18
+            },
+            "moving_ambiguous": {
+              "local_available": 27,
+              "local_hits": 3,
+              "over100": 3,
+              "pair_hits": 6,
+              "paired": 26,
+              "total": 28
+            },
+            "moving_anomaly": {
+              "local_available": 23,
+              "local_hits": 6,
+              "over100": 5,
+              "pair_hits": 11,
+              "paired": 14,
+              "total": 24
+            },
+            "moving_consistent": {
+              "local_available": 227,
+              "local_hits": 4,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 227,
+              "total": 228
+            },
+            "no_fix_endpoints": {
+              "local_available": 11,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 8,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 29,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 25,
+              "total": 30
+            }
+          },
+          "2012-12-01": {
+            "intermediate_ambiguous": {
+              "local_available": 8,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 3,
+              "total": 8
+            },
+            "intermediate_consistent": {
+              "local_available": 13,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 11,
+              "total": 13
+            },
+            "moving_ambiguous": {
+              "local_available": 20,
+              "local_hits": 6,
+              "over100": 1,
+              "pair_hits": 4,
+              "paired": 19,
+              "total": 20
+            },
+            "moving_anomaly": {
+              "local_available": 33,
+              "local_hits": 7,
+              "over100": 10,
+              "pair_hits": 16,
+              "paired": 21,
+              "total": 34
+            },
+            "moving_consistent": {
+              "local_available": 182,
+              "local_hits": 5,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 182,
+              "total": 184
+            },
+            "no_fix_endpoints": {
+              "local_available": 14,
+              "local_hits": 1,
+              "over100": 4,
+              "pair_hits": 6,
+              "paired": 12,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 25,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 21,
+              "total": 25
+            }
+          },
+          "2013-01-10": {
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 4
+            },
+            "moving_ambiguous": {
+              "local_available": 2,
+              "total": 2
+            },
+            "moving_anomaly": {
+              "local_available": 3,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 3
+            },
+            "moving_consistent": {
+              "local_available": 52,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 52,
+              "total": 52
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 3
+            }
+          },
+          "2013-02-23": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 4
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 19,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 18,
+              "total": 21
+            },
+            "moving_ambiguous": {
+              "local_available": 36,
+              "local_hits": 6,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 32,
+              "total": 38
+            },
+            "moving_anomaly": {
+              "local_available": 30,
+              "local_hits": 7,
+              "over100": 3,
+              "pair_hits": 9,
+              "paired": 22,
+              "total": 37
+            },
+            "moving_consistent": {
+              "local_available": 185,
+              "local_hits": 6,
+              "over100": 0,
+              "pair_hits": 3,
+              "paired": 181,
+              "total": 186
+            },
+            "no_fix_endpoints": {
+              "local_available": 8,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 3,
+              "paired": 10,
+              "total": 12
+            }
+          },
+          "2013-04-05": {
+            "intermediate_ambiguous": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 5,
+              "total": 9
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 10,
+              "total": 12
+            },
+            "moving_ambiguous": {
+              "local_available": 17,
+              "local_hits": 5,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 13,
+              "total": 18
+            },
+            "moving_anomaly": {
+              "local_available": 23,
+              "local_hits": 0,
+              "over100": 7,
+              "pair_hits": 12,
+              "paired": 13,
+              "total": 27
+            },
+            "moving_consistent": {
+              "local_available": 174,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 169,
+              "total": 177
+            },
+            "no_fix_endpoints": {
+              "local_available": 8,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 5,
+              "total": 14
+            },
+            "short_consistent": {
+              "local_available": 19,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 15,
+              "total": 20
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 15.7208,
+            "expected": 32.0,
+            "weight": 0.46000000000000085
+          },
+          "pair": {
+            "cut": 45.9293,
+            "expected": 68.0,
+            "weight": 0.46000000000000085
+          }
+        },
+        "omit_one": {
+          "2012-09-28": {
+            "control": 0.022315202231520222,
+            "gain": 0.41739130434782606,
+            "matched_gain": 0.23478260869565218
+          },
+          "2012-10-28": {
+            "control": 0.020523708421797595,
+            "gain": 0.43859649122807015,
+            "matched_gain": 0.2894736842105263
+          },
+          "2012-11-04": {
+            "control": 0.010337698139214336,
+            "gain": 0.43333333333333335,
+            "matched_gain": 0.4583333333333333
+          },
+          "2012-11-16": {
+            "control": 0.021364576154376293,
+            "gain": 0.3805309734513274,
+            "matched_gain": 0.17699115044247787
+          },
+          "2012-11-17": {
+            "control": 0.021846370683579985,
+            "gain": 0.43103448275862066,
+            "matched_gain": 0.2413793103448276
+          },
+          "2012-12-01": {
+            "control": 0.01912568306010929,
+            "gain": 0.42201834862385323,
+            "matched_gain": 0.22935779816513763
+          },
+          "2013-01-10": {
+            "control": 0.01944792973651192,
+            "gain": 0.4296875,
+            "matched_gain": 0.265625
+          },
+          "2013-02-23": {
+            "control": 0.019795221843003412,
+            "gain": 0.49074074074074076,
+            "matched_gain": 0.32407407407407407
+          },
+          "2013-04-05": {
+            "control": 0.020311442112389978,
+            "gain": 0.36752136752136755,
+            "matched_gain": 0.17094017094017094
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "cuts": {
+        "local": 11.16,
+        "pair": 26.9642
+      },
+      "training": {
+        "intermediate_ambiguous": {
+          "local_available": 22,
+          "local_hits": 5,
+          "over100": 0,
+          "pair_hits": 1,
+          "paired": 18,
+          "total": 89
+        },
+        "intermediate_anomaly": {
+          "local_available": 6,
+          "local_hits": 2,
+          "over100": 0,
+          "pair_hits": 2,
+          "paired": 5,
+          "total": 6
+        },
+        "intermediate_consistent": {
+          "local_available": 113,
+          "local_hits": 1,
+          "over100": 1,
+          "pair_hits": 2,
+          "paired": 100,
+          "total": 182
+        },
+        "moving_ambiguous": {
+          "local_available": 204,
+          "local_hits": 36,
+          "over100": 7,
+          "pair_hits": 13,
+          "paired": 184,
+          "total": 294
+        },
+        "moving_anomaly": {
+          "local_available": 100,
+          "local_hits": 28,
+          "over100": 11,
+          "pair_hits": 40,
+          "paired": 75,
+          "total": 291
+        },
+        "moving_consistent": {
+          "local_available": 2235,
+          "local_hits": 22,
+          "over100": 3,
+          "pair_hits": 22,
+          "paired": 2210,
+          "total": 2263
+        },
+        "no_fix_endpoints": {
+          "local_available": 10,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 9,
+          "total": 23
+        },
+        "no_reference": {
+          "local_available": 1,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 1,
+          "total": 1
+        },
+        "short_ambiguous": {
+          "local_available": 7,
+          "local_hits": 2,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 6,
+          "total": 7
+        },
+        "short_consistent": {
+          "local_available": 120,
+          "local_hits": 0,
+          "over100": 1,
+          "pair_hits": 1,
+          "paired": 103,
+          "total": 156
+        }
+      }
+    },
+    "stress": {
+      "A": {
+        "anomaly_days": 7,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 54,
+            "local_hits": 1,
+            "over100": 1,
+            "pair_hits": 6,
+            "paired": 47,
+            "total": 124
+          },
+          "intermediate_anomaly": {
+            "local_available": 5,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 4,
+            "total": 5
+          },
+          "intermediate_consistent": {
+            "local_available": 79,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 72,
+            "total": 115
+          },
+          "moving_ambiguous": {
+            "local_available": 1831,
+            "local_hits": 22,
+            "over100": 3,
+            "pair_hits": 24,
+            "paired": 1768,
+            "total": 1938
+          },
+          "moving_anomaly": {
+            "local_available": 40,
+            "local_hits": 11,
+            "over100": 6,
+            "pair_hits": 16,
+            "paired": 29,
+            "total": 160
+          },
+          "moving_consistent": {
+            "local_available": 285,
+            "local_hits": 2,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 284,
+            "total": 287
+          },
+          "no_fix_endpoints": {
+            "local_available": 12,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 12,
+            "total": 33
+          },
+          "no_reference": {
+            "local_available": 2,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 2,
+            "total": 2
+          },
+          "short_ambiguous": {
+            "local_available": 8,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 8,
+            "total": 8
+          },
+          "short_anomaly": {
+            "total": 2
+          },
+          "short_consistent": {
+            "local_available": 63,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 0,
+            "paired": 57,
+            "total": 72
+          }
+        },
+        "criteria": {
+          "control": true,
+          "coverage": false,
+          "frozen_gain": true,
+          "matched_gain": true,
+          "sample": false
+        },
+        "daily": {
+          "2012-03-17": {
+            "intermediate_ambiguous": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 8,
+              "total": 24
+            },
+            "intermediate_consistent": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 9
+            },
+            "moving_ambiguous": {
+              "local_available": 209,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 208,
+              "total": 228
+            },
+            "moving_anomaly": {
+              "local_available": 8,
+              "local_hits": 1,
+              "over100": 2,
+              "pair_hits": 3,
+              "paired": 6,
+              "total": 33
+            },
+            "moving_consistent": {
+              "local_available": 23,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 23,
+              "total": 23
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 9,
+              "total": 10
+            }
+          },
+          "2012-03-25": {
+            "intermediate_ambiguous": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 4,
+              "total": 14
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 11
+            },
+            "moving_ambiguous": {
+              "local_available": 227,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 218,
+              "total": 242
+            },
+            "moving_anomaly": {
+              "local_available": 9,
+              "local_hits": 4,
+              "over100": 0,
+              "pair_hits": 6,
+              "paired": 9,
+              "total": 21
+            },
+            "moving_consistent": {
+              "local_available": 23,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 23,
+              "total": 23
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "no_reference": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 4
+            }
+          },
+          "2012-03-31": {
+            "intermediate_ambiguous": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 7,
+              "total": 19
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 17,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 15,
+              "total": 20
+            },
+            "moving_ambiguous": {
+              "local_available": 225,
+              "local_hits": 8,
+              "over100": 2,
+              "pair_hits": 6,
+              "paired": 221,
+              "total": 246
+            },
+            "moving_anomaly": {
+              "local_available": 7,
+              "local_hits": 2,
+              "over100": 3,
+              "pair_hits": 4,
+              "paired": 5,
+              "total": 19
+            },
+            "moving_consistent": {
+              "local_available": 28,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 28,
+              "total": 29
+            },
+            "short_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 3,
+              "total": 3
+            },
+            "short_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 14
+            }
+          },
+          "2012-04-29": {
+            "intermediate_ambiguous": {
+              "local_available": 4,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 4
+            },
+            "intermediate_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 6
+            },
+            "moving_ambiguous": {
+              "local_available": 129,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 129,
+              "total": 129
+            },
+            "moving_anomaly": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 5
+            },
+            "moving_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 20,
+              "total": 20
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 7
+            }
+          },
+          "2012-05-11": {
+            "intermediate_ambiguous": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 15
+            },
+            "intermediate_consistent": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 9,
+              "total": 21
+            },
+            "moving_ambiguous": {
+              "local_available": 215,
+              "local_hits": 5,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 215,
+              "total": 233
+            },
+            "moving_anomaly": {
+              "local_available": 3,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 24
+            },
+            "moving_consistent": {
+              "local_available": 39,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 39,
+              "total": 39
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 5,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 7
+            }
+          },
+          "2012-05-26": {
+            "intermediate_ambiguous": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 10,
+              "total": 18
+            },
+            "intermediate_consistent": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 12,
+              "total": 16
+            },
+            "moving_ambiguous": {
+              "local_available": 253,
+              "local_hits": 4,
+              "over100": 1,
+              "pair_hits": 5,
+              "paired": 249,
+              "total": 259
+            },
+            "moving_anomaly": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 3,
+              "total": 11
+            },
+            "moving_consistent": {
+              "local_available": 38,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 38,
+              "total": 38
+            },
+            "no_fix_endpoints": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "no_reference": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 9
+            }
+          },
+          "2012-06-15": {
+            "intermediate_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 5
+            },
+            "intermediate_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 8
+            },
+            "moving_ambiguous": {
+              "local_available": 158,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 140,
+              "total": 165
+            },
+            "moving_anomaly": {
+              "local_available": 1,
+              "total": 9
+            },
+            "moving_consistent": {
+              "local_available": 26,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 26,
+              "total": 27
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 6
+            }
+          },
+          "2012-08-04": {
+            "intermediate_ambiguous": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 14
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 15
+            },
+            "moving_ambiguous": {
+              "local_available": 197,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 173,
+              "total": 207
+            },
+            "moving_anomaly": {
+              "local_available": 1,
+              "total": 20
+            },
+            "moving_consistent": {
+              "local_available": 50,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 50,
+              "total": 50
+            },
+            "no_fix_endpoints": {
+              "total": 3
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_anomaly": {
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 9
+            }
+          },
+          "2012-08-20": {
+            "intermediate_ambiguous": {
+              "local_available": 6,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 6,
+              "total": 11
+            },
+            "intermediate_anomaly": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "intermediate_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 7,
+              "total": 9
+            },
+            "moving_ambiguous": {
+              "local_available": 218,
+              "local_hits": 2,
+              "over100": 0,
+              "pair_hits": 5,
+              "paired": 215,
+              "total": 229
+            },
+            "moving_anomaly": {
+              "local_available": 4,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 2,
+              "total": 18
+            },
+            "moving_consistent": {
+              "local_available": 38,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 37,
+              "total": 38
+            },
+            "no_fix_endpoints": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 6,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 6
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 15.6012,
+            "expected": 11.0,
+            "weight": 0.8399999999999999
+          },
+          "pair": {
+            "cut": 17.3314,
+            "expected": 19.0,
+            "weight": 0.8399999999999999
+          }
+        },
+        "omit_one": {
+          "2012-03-17": {
+            "control": 0.0038314176245210726,
+            "gain": 0.13043478260869565,
+            "matched_gain": 0.2608695652173913
+          },
+          "2012-03-25": {
+            "control": 0.0038314176245210726,
+            "gain": 0.15,
+            "matched_gain": 0.25
+          },
+          "2012-03-31": {
+            "control": 0.00390625,
+            "gain": 0.125,
+            "matched_gain": 0.25
+          },
+          "2012-04-29": {
+            "control": 0.003787878787878788,
+            "gain": 0.17857142857142858,
+            "matched_gain": 0.32142857142857145
+          },
+          "2012-05-11": {
+            "control": 0.0,
+            "gain": 0.3076923076923077,
+            "matched_gain": 0.3076923076923077
+          },
+          "2012-05-26": {
+            "control": 0.0040650406504065045,
+            "gain": 0.11538461538461539,
+            "matched_gain": 0.23076923076923078
+          },
+          "2012-06-15": {
+            "control": 0.003875968992248062,
+            "gain": 0.1724137931034483,
+            "matched_gain": 0.27586206896551724
+          },
+          "2012-08-04": {
+            "control": 0.004273504273504274,
+            "gain": 0.1724137931034483,
+            "matched_gain": 0.27586206896551724
+          },
+          "2012-08-20": {
+            "control": 0.004048582995951417,
+            "gain": 0.18518518518518517,
+            "matched_gain": 0.2962962962962963
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "B": {
+        "anomaly_days": 9,
+        "counts": {
+          "intermediate_ambiguous": {
+            "local_available": 103,
+            "local_hits": 2,
+            "over100": 6,
+            "pair_hits": 19,
+            "paired": 53,
+            "total": 113
+          },
+          "intermediate_anomaly": {
+            "local_available": 7,
+            "local_hits": 6,
+            "over100": 0,
+            "pair_hits": 5,
+            "paired": 6,
+            "total": 7
+          },
+          "intermediate_consistent": {
+            "local_available": 198,
+            "local_hits": 2,
+            "over100": 3,
+            "pair_hits": 15,
+            "paired": 183,
+            "total": 208
+          },
+          "moving_ambiguous": {
+            "local_available": 1549,
+            "local_hits": 34,
+            "over100": 13,
+            "pair_hits": 83,
+            "paired": 1495,
+            "total": 1577
+          },
+          "moving_anomaly": {
+            "local_available": 164,
+            "local_hits": 28,
+            "over100": 29,
+            "pair_hits": 79,
+            "paired": 102,
+            "total": 182
+          },
+          "moving_consistent": {
+            "local_available": 260,
+            "local_hits": 2,
+            "over100": 2,
+            "pair_hits": 9,
+            "paired": 258,
+            "total": 262
+          },
+          "no_fix_endpoints": {
+            "local_available": 85,
+            "local_hits": 6,
+            "over100": 8,
+            "pair_hits": 12,
+            "paired": 56,
+            "total": 133
+          },
+          "short_ambiguous": {
+            "local_available": 5,
+            "local_hits": 0,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 5,
+            "total": 5
+          },
+          "short_anomaly": {
+            "local_available": 1,
+            "local_hits": 1,
+            "over100": 0,
+            "pair_hits": 1,
+            "paired": 1,
+            "total": 1
+          },
+          "short_consistent": {
+            "local_available": 140,
+            "local_hits": 0,
+            "over100": 1,
+            "pair_hits": 13,
+            "paired": 121,
+            "total": 146
+          }
+        },
+        "criteria": {
+          "control": false,
+          "coverage": false,
+          "frozen_gain": true,
+          "matched_gain": true,
+          "sample": false
+        },
+        "daily": {
+          "2012-09-28": {
+            "intermediate_ambiguous": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 6,
+              "total": 7
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 16,
+              "local_hits": 0,
+              "over100": 1,
+              "pair_hits": 2,
+              "paired": 14,
+              "total": 18
+            },
+            "moving_ambiguous": {
+              "local_available": 217,
+              "local_hits": 2,
+              "over100": 3,
+              "pair_hits": 6,
+              "paired": 210,
+              "total": 223
+            },
+            "moving_anomaly": {
+              "local_available": 18,
+              "local_hits": 3,
+              "over100": 2,
+              "pair_hits": 9,
+              "paired": 12,
+              "total": 20
+            },
+            "moving_consistent": {
+              "local_available": 27,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 27,
+              "total": 27
+            },
+            "no_fix_endpoints": {
+              "local_available": 9,
+              "local_hits": 1,
+              "over100": 2,
+              "pair_hits": 2,
+              "paired": 6,
+              "total": 9
+            },
+            "short_consistent": {
+              "local_available": 7,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 7
+            }
+          },
+          "2012-10-28": {
+            "intermediate_ambiguous": {
+              "local_available": 19,
+              "local_hits": 0,
+              "over100": 2,
+              "pair_hits": 4,
+              "paired": 7,
+              "total": 20
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 27,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 26,
+              "total": 27
+            },
+            "moving_ambiguous": {
+              "local_available": 199,
+              "local_hits": 6,
+              "over100": 0,
+              "pair_hits": 8,
+              "paired": 192,
+              "total": 203
+            },
+            "moving_anomaly": {
+              "local_available": 20,
+              "local_hits": 3,
+              "over100": 3,
+              "pair_hits": 9,
+              "paired": 14,
+              "total": 22
+            },
+            "moving_consistent": {
+              "local_available": 45,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 45,
+              "total": 45
+            },
+            "no_fix_endpoints": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 6,
+              "total": 15
+            },
+            "short_consistent": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 10,
+              "total": 11
+            }
+          },
+          "2012-11-04": {
+            "intermediate_ambiguous": {
+              "local_available": 14,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 8,
+              "total": 19
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 29,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 25,
+              "total": 32
+            },
+            "moving_ambiguous": {
+              "local_available": 159,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 14,
+              "paired": 148,
+              "total": 161
+            },
+            "moving_anomaly": {
+              "local_available": 19,
+              "local_hits": 3,
+              "over100": 0,
+              "pair_hits": 6,
+              "paired": 9,
+              "total": 22
+            },
+            "moving_consistent": {
+              "local_available": 45,
+              "local_hits": 0,
+              "over100": 1,
+              "pair_hits": 6,
+              "paired": 44,
+              "total": 45
+            },
+            "no_fix_endpoints": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 5,
+              "total": 19
+            },
+            "short_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 6,
+              "paired": 18,
+              "total": 22
+            }
+          },
+          "2012-11-16": {
+            "intermediate_ambiguous": {
+              "local_available": 13,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 6,
+              "total": 13
+            },
+            "intermediate_consistent": {
+              "local_available": 39,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 4,
+              "paired": 36,
+              "total": 41
+            },
+            "moving_ambiguous": {
+              "local_available": 173,
+              "local_hits": 1,
+              "over100": 3,
+              "pair_hits": 10,
+              "paired": 165,
+              "total": 177
+            },
+            "moving_anomaly": {
+              "local_available": 18,
+              "local_hits": 3,
+              "over100": 3,
+              "pair_hits": 10,
+              "paired": 12,
+              "total": 19
+            },
+            "moving_consistent": {
+              "local_available": 35,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 35,
+              "total": 37
+            },
+            "no_fix_endpoints": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 8,
+              "total": 14
+            },
+            "short_consistent": {
+              "local_available": 26,
+              "local_hits": 0,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 21,
+              "total": 26
+            }
+          },
+          "2012-11-17": {
+            "intermediate_ambiguous": {
+              "local_available": 15,
+              "local_hits": 1,
+              "over100": 3,
+              "pair_hits": 4,
+              "paired": 8,
+              "total": 15
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 24,
+              "local_hits": 0,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 22,
+              "total": 25
+            },
+            "moving_ambiguous": {
+              "local_available": 212,
+              "local_hits": 6,
+              "over100": 2,
+              "pair_hits": 9,
+              "paired": 211,
+              "total": 214
+            },
+            "moving_anomaly": {
+              "local_available": 21,
+              "local_hits": 6,
+              "over100": 5,
+              "pair_hits": 11,
+              "paired": 13,
+              "total": 22
+            },
+            "moving_consistent": {
+              "local_available": 32,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 32,
+              "total": 32
+            },
+            "no_fix_endpoints": {
+              "local_available": 11,
+              "local_hits": 2,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 8,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 26,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 23,
+              "total": 27
+            }
+          },
+          "2012-12-01": {
+            "intermediate_ambiguous": {
+              "local_available": 13,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 3,
+              "paired": 6,
+              "total": 13
+            },
+            "intermediate_consistent": {
+              "local_available": 18,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 3,
+              "paired": 17,
+              "total": 18
+            },
+            "moving_ambiguous": {
+              "local_available": 180,
+              "local_hits": 9,
+              "over100": 1,
+              "pair_hits": 16,
+              "paired": 176,
+              "total": 182
+            },
+            "moving_anomaly": {
+              "local_available": 27,
+              "local_hits": 5,
+              "over100": 10,
+              "pair_hits": 16,
+              "paired": 18,
+              "total": 28
+            },
+            "moving_consistent": {
+              "local_available": 22,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 22,
+              "total": 22
+            },
+            "no_fix_endpoints": {
+              "local_available": 14,
+              "local_hits": 1,
+              "over100": 4,
+              "pair_hits": 6,
+              "paired": 12,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 21,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 18,
+              "total": 21
+            }
+          },
+          "2013-01-10": {
+            "intermediate_ambiguous": {
+              "local_available": 2,
+              "total": 2
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 8,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 8,
+              "total": 8
+            },
+            "moving_ambiguous": {
+              "local_available": 48,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 47,
+              "total": 48
+            },
+            "moving_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "moving_consistent": {
+              "local_available": 3,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 3,
+              "total": 3
+            },
+            "no_fix_endpoints": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            },
+            "short_consistent": {
+              "local_available": 2,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 2,
+              "total": 2
+            }
+          },
+          "2013-02-23": {
+            "intermediate_ambiguous": {
+              "local_available": 9,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 6,
+              "total": 12
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 20,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 20,
+              "total": 20
+            },
+            "moving_ambiguous": {
+              "local_available": 197,
+              "local_hits": 4,
+              "over100": 1,
+              "pair_hits": 9,
+              "paired": 189,
+              "total": 203
+            },
+            "moving_anomaly": {
+              "local_available": 21,
+              "local_hits": 4,
+              "over100": 2,
+              "pair_hits": 8,
+              "paired": 14,
+              "total": 25
+            },
+            "moving_consistent": {
+              "local_available": 26,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 26,
+              "total": 26
+            },
+            "no_fix_endpoints": {
+              "local_available": 8,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 4,
+              "total": 20
+            },
+            "short_ambiguous": {
+              "local_available": 1,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "short_consistent": {
+              "local_available": 10,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 3,
+              "paired": 10,
+              "total": 12
+            }
+          },
+          "2013-04-05": {
+            "intermediate_ambiguous": {
+              "local_available": 11,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 4,
+              "paired": 6,
+              "total": 12
+            },
+            "intermediate_anomaly": {
+              "local_available": 1,
+              "local_hits": 1,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 1,
+              "total": 1
+            },
+            "intermediate_consistent": {
+              "local_available": 17,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 2,
+              "paired": 15,
+              "total": 19
+            },
+            "moving_ambiguous": {
+              "local_available": 164,
+              "local_hits": 4,
+              "over100": 3,
+              "pair_hits": 9,
+              "paired": 157,
+              "total": 166
+            },
+            "moving_anomaly": {
+              "local_available": 19,
+              "local_hits": 0,
+              "over100": 4,
+              "pair_hits": 9,
+              "paired": 9,
+              "total": 23
+            },
+            "moving_consistent": {
+              "local_available": 25,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 1,
+              "paired": 24,
+              "total": 25
+            },
+            "no_fix_endpoints": {
+              "local_available": 8,
+              "local_hits": 1,
+              "over100": 1,
+              "pair_hits": 1,
+              "paired": 5,
+              "total": 14
+            },
+            "short_consistent": {
+              "local_available": 17,
+              "local_hits": 0,
+              "over100": 0,
+              "pair_hits": 0,
+              "paired": 14,
+              "total": 18
+            }
+          }
+        },
+        "matched": {
+          "local": {
+            "cut": 9.2754,
+            "expected": 31.0,
+            "weight": 0.5800000000000001
+          },
+          "pair": {
+            "cut": 58.9331,
+            "expected": 48.0,
+            "weight": 0.5800000000000001
+          }
+        },
+        "omit_one": {
+          "2012-09-28": {
+            "control": 0.03896103896103896,
+            "gain": 0.5,
+            "matched_gain": 0.18888888888888888
+          },
+          "2012-10-28": {
+            "control": 0.03755868544600939,
+            "gain": 0.5113636363636364,
+            "matched_gain": 0.18181818181818182
+          },
+          "2012-11-04": {
+            "control": 0.014018691588785047,
+            "gain": 0.5161290322580645,
+            "matched_gain": 0.4731182795698925
+          },
+          "2012-11-16": {
+            "control": 0.04035874439461883,
+            "gain": 0.4888888888888889,
+            "matched_gain": 0.14444444444444443
+          },
+          "2012-11-17": {
+            "control": 0.03982300884955752,
+            "gain": 0.5168539325842697,
+            "matched_gain": 0.15730337078651685
+          },
+          "2012-12-01": {
+            "control": 0.038135593220338986,
+            "gain": 0.47619047619047616,
+            "matched_gain": 0.13095238095238096
+          },
+          "2013-01-10": {
+            "control": 0.03529411764705882,
+            "gain": 0.504950495049505,
+            "matched_gain": 0.1782178217821782
+          },
+          "2013-02-23": {
+            "control": 0.034482758620689655,
+            "gain": 0.5340909090909091,
+            "matched_gain": 0.22727272727272727
+          },
+          "2013-04-05": {
+            "control": 0.03418803418803419,
+            "gain": 0.45161290322580644,
+            "matched_gain": 0.11827956989247312
+          }
+        },
+        "status": "NOT_MET"
+      },
+      "cuts": {
+        "local": 15.9756,
+        "pair": 20.6474
+      },
+      "training": {
+        "intermediate_ambiguous": {
+          "local_available": 83,
+          "local_hits": 3,
+          "over100": 1,
+          "pair_hits": 5,
+          "paired": 65,
+          "total": 192
+        },
+        "intermediate_anomaly": {
+          "local_available": 8,
+          "local_hits": 2,
+          "over100": 0,
+          "pair_hits": 4,
+          "paired": 7,
+          "total": 9
+        },
+        "intermediate_consistent": {
+          "local_available": 109,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 1,
+          "paired": 103,
+          "total": 159
+        },
+        "moving_ambiguous": {
+          "local_available": 2070,
+          "local_hits": 23,
+          "over100": 12,
+          "pair_hits": 58,
+          "paired": 2029,
+          "total": 2224
+        },
+        "moving_anomaly": {
+          "local_available": 79,
+          "local_hits": 26,
+          "over100": 9,
+          "pair_hits": 42,
+          "paired": 58,
+          "total": 210
+        },
+        "moving_consistent": {
+          "local_available": 337,
+          "local_hits": 3,
+          "over100": 0,
+          "pair_hits": 3,
+          "paired": 336,
+          "total": 343
+        },
+        "no_fix_endpoints": {
+          "local_available": 10,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 9,
+          "total": 23
+        },
+        "no_reference": {
+          "local_available": 2,
+          "local_hits": 0,
+          "over100": 0,
+          "pair_hits": 0,
+          "paired": 2,
+          "total": 2
+        },
+        "short_ambiguous": {
+          "local_available": 7,
+          "local_hits": 1,
+          "over100": 0,
+          "pair_hits": 1,
+          "paired": 6,
+          "total": 7
+        },
+        "short_consistent": {
+          "local_available": 113,
+          "local_hits": 0,
+          "over100": 1,
+          "pair_hits": 1,
+          "paired": 96,
+          "total": 143
+        }
+      }
+    }
+  }
+}
