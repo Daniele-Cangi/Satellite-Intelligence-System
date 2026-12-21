@@ -29,6 +29,7 @@ MEMBERS = [
     ('UPT20880.crx.gz', 6757742597, 51775145, 3400487462),
 ]
 OUTPUT = Path(__file__).parent / 'results' / 'pnt_rubidium_v1.json.gz'
+FORWARD = OUTPUT.parent / 'pnt_rubidium_forward_v1.json.gz'
 
 
 def download(root):
@@ -61,8 +62,8 @@ def download(root):
     (root / 'receipts.json').write_text(json.dumps(records, indent=2), encoding='utf8')
 
 
-def parse(stream, name, codes=None):
-    """First GPS hour only. Retain L1C phase on GPS/Galileo, no gap filling."""
+def parse(stream, name, codes=None, *, forward=False):
+    """Selected GPS hours only. Retain L1C phase on GPS/Galileo, no gap filling."""
     expected = date(2026, 1, 1) + timedelta(days=int(name[4:7])-1)
     systems, xyz, station = set(), None, None
     clock_flag = None
@@ -86,10 +87,18 @@ def parse(stream, name, codes=None):
         tokens = line.split()
         if not tokens or tokens[0] != b'>' or date(*map(int, tokens[1:4])) != expected:
             raise ValueError('unexpected epoch')
-        if int(tokens[4]) > 0:
+        hour = int(tokens[4])
+        if hour >= (3 if forward else 1):
             break
+        if forward and hour == 0:
+            for _ in range(int(tokens[8])):
+                next(stream)
+            continue
         t = 60*int(tokens[5])+float(tokens[6])
-        if t != int(t) or not 0 <= t < 3600 or int(t) in epochs:
+        if t != int(t) or not 0 <= t < 3600:
+            raise ValueError('non-grid epoch')
+        t += 3600*hour
+        if int(t) in epochs:
             raise ValueError('duplicate or non-grid epoch')
         offsets += int(len(tokens) > 9)
         flag = int(tokens[7])
@@ -118,7 +127,7 @@ def parse(stream, name, codes=None):
                 offsets=offsets, excluded=skipped), epochs
 
 
-def decode(raw, name, codes=None):
+def decode(raw, name, codes=None, *, forward=False):
     import hatanaka
     import shutil
     import sys
@@ -131,7 +140,7 @@ def decode(raw, name, codes=None):
         source.seek(0)
         with subprocess.Popen([str(binary)], stdin=source, stdout=subprocess.PIPE) as proc:
             try:
-                result = parse(proc.stdout, name, codes)
+                result = parse(proc.stdout, name, codes, forward=forward)
                 while proc.stdout.read(1024**2):
                     pass
             finally:
@@ -141,10 +150,10 @@ def decode(raw, name, codes=None):
     return result
 
 
-def compare(first, second):
+def compare(first, second, *, forward=False):
     """Median common-view phase increment and second difference in ns."""
     rows = []
-    for t in range(1, 3599):
+    for t in (range(3601, 10799) if forward else range(1, 3599)):
         series = [r.get(j, {}) for r in (first, second) for j in (t-1, t, t+1)]
         shared = set.intersection(*(set(e) for e in series))
         row = []
@@ -173,9 +182,9 @@ def individual(phase, code, t, system):
             round(float(np.median(d-c)/.299792458), 3)]
 
 
-def events(rows, series, codes):
+def events(rows, series, codes, *, forward=False):
     result = []
-    for t, pair in enumerate(rows, 1):
+    for t, pair in enumerate(rows, 3601 if forward else 1):
         if any(value is not None and abs(value) > 500000 for _, value, _ in pair):
             result.append(dict(second=t, estimates=[
                 [individual(phase, code, t, system) for system in (b'G', b'E')]
@@ -183,7 +192,7 @@ def events(rows, series, codes):
     return result
 
 
-def build(root):
+def build(root, *, forward=False):
     records = json.loads((root / 'receipts.json').read_bytes())
     if [r['name'] for r in records] != [m[0] for m in MEMBERS]:
         raise ValueError('unexpected day roster')
@@ -200,15 +209,16 @@ def build(root):
             if sha256(raw).hexdigest() != receipt['sha256']:
                 raise ValueError('member changed')
             try:
-                meta, data = decode(raw, name, code)
+                meta, data = decode(raw, name, code, forward=forward)
                 receipt.update(meta, status='read')
             except (ValueError, EOFError, gzip.BadGzipFile, StopIteration) as exc:
                 receipt.update(status='rejected', reason=str(exc))
                 data = {}
             print(receipt, flush=True)
             series.append(data)
-        rows = compare(*series)
-        output.append(dict(sites=[first, second], rows=rows, events=events(rows, series, codes)))
+        rows = compare(*series, forward=forward)
+        output.append(dict(sites=[first, second], rows=rows,
+                           events=events(rows, series, codes, forward=forward)))
     return output
 
 
@@ -240,19 +250,69 @@ def study(records):
     return output
 
 
+def confirm(event, pair):
+    if not all(v is not None and v < -500000 for _, v, _ in pair):
+        return False
+    ext, internal = event['estimates']
+    return (len(ext) == len(internal) == 2
+            and all(n >= 4 and abs(p) < 500000 and abs(c) < 500000 for n, p, c in ext)
+            and all(n >= 4 and p < -500000 and c < -500000 for n, p, c in internal))
+
+
+def schedule(seed, later):
+    """Fixed cycle from hour one, then one-to-one matching without updates."""
+    if len(seed) != 2 or not 1 <= seed[0] < seed[1] < 3599:
+        raise ValueError('two ordered seed events required')
+    forecasts = {}
+    unmatched = sorted(later)
+    period = seed[1]-seed[0]
+    for target in range(seed[1]+period, 10799, period):
+        if target < 3601:
+            continue
+        near = [t for t in unmatched if abs(t-target) <= 30]
+        forecasts[str(target)] = None
+        if near:
+            match = min(near, key=lambda t: abs(t-target))
+            forecasts[str(target)] = match-target
+            unmatched.remove(match)
+    return dict(period_s=period, errors_s=forecasts, unmatched=unmatched)
+
+
+def forward_study():
+    first, later = [json.loads(gzip.decompress(p.read_bytes())) for p in (OUTPUT, FORWARD)]
+    output = {}
+    for previous, record in zip(first, later, strict=True):
+        if (len(record['rows']) != 7198 or
+                [s['sha256'] for s in previous['sites']] != [s['sha256'] for s in record['sites']]):
+            raise ValueError('incompatible forward data')
+        initial = [e['second'] for e in previous['events']]
+        candidates = [e['second'] for e in record['events']]
+        observed = [e['second'] for e in record['events']
+                    if confirm(e, record['rows'][e['second']-3601])]
+        supported = np.isfinite(np.array(record['rows'], float)).all(axis=(1, 2))
+        key = previous['sites'][0]['name'][4:7]
+        output[key] = dict(seed=initial, supported=int(supported.sum()), candidates=candidates,
+                           confirmed=observed, **schedule(initial, observed))
+    return output
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--download', type=Path)
     parser.add_argument('--rebuild', type=Path)
     parser.add_argument('--output', type=Path)
+    parser.add_argument('--forward', action='store_true', help='Use hours two and three')
     args = parser.parse_args()
     if args.download:
         download(args.download)
     elif args.rebuild:
         if not args.output:
             parser.error('specify --output for a rebuild')
-        encoded = json.dumps(build(args.rebuild), sort_keys=True, allow_nan=False).encode()
+        encoded = json.dumps(build(args.rebuild, forward=args.forward),
+                             sort_keys=True, allow_nan=False).encode()
         args.output.write_bytes(gzip.compress(encoded, mtime=0))
+    elif args.forward:
+        print(json.dumps(forward_study(), indent=2, allow_nan=False))
     else:
         print(json.dumps(study(json.loads(gzip.decompress(OUTPUT.read_bytes()))),
                          indent=2, allow_nan=False))
