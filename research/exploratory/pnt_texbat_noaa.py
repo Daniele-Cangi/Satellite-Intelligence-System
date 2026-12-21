@@ -95,8 +95,11 @@ def rinex2_c1(data, station):
     return rinex2_c1_text(content, station)
 
 
-def rinex2_c1_text(content, station):
-    """Parse a decoded RINEX 2 file, allowing only comment-only splice events."""
+def rinex2_c1_text(content, station, *, midnight=DAY, allow_default_clock=False):
+    """Return (GPS second of week, PRN) codes. TEXBAT requires explicit clock status."""
+    if midnight.time() != datetime.min.time() or midnight < GPS_EPOCH:
+        raise ValueError('expected GPST midnight')
+    week = (midnight - GPS_EPOCH).days // 7
     lines = iter(content.splitlines())
     header = defaultdict(list)
     for line in lines:
@@ -115,17 +118,22 @@ def rinex2_c1_text(content, station):
     if len(first) != 1 or first[0][48:51] != 'GPS':
         raise ValueError('NOAA time scale is not uniquely GPST')
     clock = header['RCV CLOCK OFFS APPL']
-    if len(clock) != 1 or int(clock[0]) != 0:
+    default_clock = not clock and allow_default_clock and float(version[0][:9]) == 2.11
+    if not default_clock and (len(clock) != 1 or int(clock[0]) != 0):
         raise ValueError('NOAA receiver clock correction requires interpretation')
     types_header = header['# / TYPES OF OBSERV']
     if not types_header:
         raise ValueError('missing RINEX 2 observation types')
     ntypes = int(types_header[0][:6])
     types = [line[start:start + 6].strip() for line in types_header for start in range(6, 60, 6)]
-    if ntypes != len([item for item in types if item]) or 'C1' not in types:
+    if (ntypes != len([item for item in types if item]) or types.count('C1') != 1
+            or not all(types[:ntypes])):
         raise ValueError('invalid RINEX 2 GPS C1 observation types')
     c1_index = types.index('C1')
     rows, counts = {}, Counter()
+    if default_clock:
+        counts['rinex211_default_clock'] = 1
+    seen = set()
     for line in lines:
         if not line.strip():
             continue
@@ -143,12 +151,17 @@ def rinex2_c1_text(content, station):
         year, month, day, hour, minute = (int(line[a:b]) for a, b in ((1, 3), (4, 6), (7, 9), (10, 12), (13, 15)))
         year += 2000 if year < 80 else 1900
         second = float(line[15:26])
-        if nsat < 0 or not math.isfinite(second):
+        if default_clock and line[68:80].strip():
+            raise ValueError('epoch clock offset without header declaration')
+        if nsat < 0 or not 0 <= second < 60 or second % 30:
             raise ValueError('invalid RINEX 2 epoch count or time')
         stamp = datetime(year, month, day, hour, minute) + timedelta(seconds=second)
-        if stamp.date() != DAY.date() or (stamp - DAY).total_seconds() % 30 > 1e-3:
+        if stamp.date() != midnight.date():
             raise ValueError('NOAA epoch outside selected 30-second GPST day')
-        seconds = round((stamp - GPS_EPOCH).total_seconds() - GPS_WEEK * 604800)
+        seconds = int((stamp - GPS_EPOCH).total_seconds() - week * 604800)
+        if seconds in seen:
+            raise ValueError('duplicate NOAA epoch')
+        seen.add(seconds)
         satellites = line[32:68]
         for _ in range(math.ceil(nsat / 12) - 1):
             continuation = next(lines, None)

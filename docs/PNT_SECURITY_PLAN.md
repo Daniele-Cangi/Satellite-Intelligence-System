@@ -9,6 +9,18 @@ Il ciclo software mobile e completo in forma sperimentale; il beneficio fisico
 di sicurezza resta da dimostrare. Esperimenti conclusi, risultati e criteri
 storici conservano il loro significato originale.
 
+## P2 e distribuzione spaziale delle anomalie
+
+Il [confronto su SVN63 e JammerTest](../research/exploratory/PNT_SVN63.md)
+misura la concordanza dei salti di codice su uno stesso satellite. Nei due
+episodi del 2023 tre stazioni mostrano lo stesso salto su G01. Nella
+registrazione FGI esposta i 102 superamenti locali con due riferimenti
+rimangono sotto soglia in entrambi i riferimenti. Il controllo locale vede
+gia gli episodi e la molteplicita dei satelliti li separa in questo campione.
+La rete documenta l'estensione osservata. Sottrarne direttamente la media
+nasconderebbe i salti condivisi. Beneficio incrementale di rilevamento,
+validazione fisica contro spoofing e conferma P3 restano aperti.
+
 ## Avanzamento del confronto sul tempo
 
 Il percorso telefono -> rapporto PC e implementato; la

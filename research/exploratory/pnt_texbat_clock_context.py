@@ -33,10 +33,11 @@ SOW_MIDNIGHT = ((DAY - GPS_EPOCH).days % 7) * 86400
 MAX_NAV_AGE_S = 7200
 
 
-def station_codes_and_position(data, station):
+def station_codes_and_position(data, station, *, midnight=DAY, allow_default_clock=False):
     """Decode one NOAA source once; retain C1 and its declared antenna point."""
     content = hatanaka.decompress(gzip.decompress(data), strict=True).decode('ascii')
-    codes, counts = rinex2_c1_text(content, station)
+    codes, counts = rinex2_c1_text(content, station, midnight=midnight,
+                                   allow_default_clock=allow_default_clock)
     header = defaultdict(list)
     for line in content.splitlines():
         label = line[60:80].strip()

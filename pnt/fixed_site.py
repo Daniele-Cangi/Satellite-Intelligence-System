@@ -151,7 +151,7 @@ def validate_window(start_s, stop_s):
 
 
 def load_inputs(local_path, references, navigation_path, day_gpst, *,
-                local_ecef=None, position_source=None):
+                local_ecef=None, position_source=None, nav_history=None):
     """Read/hash each original source once for analysis or a development comparison."""
     if (not isinstance(references, dict) or len(references) < 2 or
             any(not isinstance(name, str) or not name.strip() or name in ('local', 'navigation')
@@ -172,6 +172,11 @@ def load_inputs(local_path, references, navigation_path, day_gpst, *,
         raise ValueError('local and reference files must represent distinct receivers')
     nav_data = Path(navigation_path).read_bytes()
     nav, nav_counts = broadcast_navigation(nav_data)
+    if nav_history is not None:
+        from positioning.navigation import parse_gps_record
+        from .model import navigation_blocks
+
+        nav_history.extend(parse_gps_record(block) for block in navigation_blocks(nav_data))
     sources['navigation'] = {'file': Path(navigation_path).name,
                              'sha256': hashlib.sha256(nav_data).hexdigest(), 'record_status': nav_counts}
     return data, positions, nav, context, sources
@@ -189,17 +194,26 @@ def observation_epochs(data, start_s, stop_s):
 
 
 def analyze(local_path, references, navigation_path, day_gpst, *, start_s=0, stop_s=86400,
-            local_ecef=None, position_source=None):
+            local_ecef=None, position_source=None, step_screen=None):
     validate_window(start_s, stop_s)
+    history = [] if step_screen is not None else None
     data, positions, nav, context, sources = load_inputs(
         local_path, references, navigation_path, day_gpst,
-        local_ecef=local_ecef, position_source=position_source)
+        local_ecef=local_ecef, position_source=position_source, nav_history=history)
     epochs = [evaluate_epoch(time_s, values, positions, nav, context)
               for time_s, values in observation_epochs(data, start_s, stop_s)]
     matched_counts = dict(sorted(Counter(epoch['matched']['status'] for epoch in epochs).items()))
     standalone_counts = {name: dict(sorted(Counter(epoch['standalone_receiver_fits'][name]['status']
                                                  for epoch in epochs).items())) for name in data}
-    return {'schema': 'pnt-fixed-site-diagnostics-v1', 'day_gpst': context.day.date().isoformat(),
+    extra = {}
+    if step_screen is not None:
+        from .common_step import from_fixed_epochs, annotate_navigation
+
+        threshold, tolerance = step_screen
+        steps = from_fixed_epochs(epochs, threshold_m=threshold, tolerance_m=tolerance)
+        annotate_navigation(steps, history, nav, context)
+        extra['satellite_steps'] = steps
+    return {**extra, 'schema': 'pnt-fixed-site-diagnostics-v1', 'day_gpst': context.day.date().isoformat(),
             'window_gpst_s': [start_s, stop_s], 'sources': sources,
             'status': 'DIAGNOSTICS_AVAILABLE' if matched_counts.get('EVALUATED', 0) else 'INSUFFICIENT_EVIDENCE',
             'coverage': {'expected_epochs': len(epochs), 'matched_status_counts': matched_counts,

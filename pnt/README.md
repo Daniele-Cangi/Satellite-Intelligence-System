@@ -11,6 +11,32 @@ It does not implement a qualified spoofing detector. A separate read-only NTS
 command provides conditional Internet UTC intervals; no detector threshold,
 benign label or attack verdict is inferred from the GNSS diagnostics.
 
+### Optional spatial check for abrupt satellite changes
+
+Append `--step-screen THRESHOLD_M TOLERANCE_M` to an existing `analyze` command.
+Both limits are explicit exploratory assumptions. Require a positive threshold
+and a nonnegative tolerance smaller than the threshold. Neither is calibrated
+for the ionosphere-free code in this command. The default report is unchanged.
+
+`satellite_steps` keeps each local crossing, even if the network is missing.
+It compares consecutive 30 s satellite residuals relative to at least three
+other continuous satellites at that receiver. The first epoch has no history.
+Remote agreement counts two reference crossings close to each other even
+when the local receiver lacks a score. A shared step requires two remote
+crossings each close to the signed local change. Inspect individual values,
+including dissenting peers. An unshared crossing means the available peers
+were below threshold. Insufficient support and disagreement are separate.
+No status authorizes a clock correction or rules out a local disturbance.
+Each crossing includes the model issue and the latest NAV transmission
+recorded by each endpoint of the 30 s interval. Check `nav_warnings` for
+nonzero health, a later model transmission, missing history or differences
+between recorded and model issues. An empty list cannot verify what the
+receiver decoded or establish current signal health.
+
+See the [GPS clock events and JammerTest contrast](../research/exploratory/PNT_SVN63.md)
+for the **single-frequency** research run, its independent-of-NAV check and
+the evidence limits. That study uses its own C1 input adapter.
+
 ## Android phone GNSS clock and Internet time
 
 For the native app's ZIP, use `python -m pnt android-session session.zip --output
