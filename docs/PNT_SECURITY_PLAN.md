@@ -11,6 +11,15 @@ storici conservano il loro significato originale.
 
 ## P2 e stabilità del tasso di allarme
 
+Lo [studio della persistenza](../research/exploratory/PNT_PERSISTENCE.md)
+misura la variabilità della fase GPS in tre stazioni nordiche. La sospensione
+limitata dell'aggiornamento separa un gradino numerico da una deriva lenta
+alla terza ora nelle due verifiche temporali del 2023 e 2025. Nella sesta
+ora del gradino la quota di allarmi scende a 34/96 e 0/108. Nelle misure
+reali, durante l'ultima ora dei blocchi geomagnetici severi, segnala 0/48
+e 3/60 intervalli. Nessuna regola soddisfa tutti i criteri. Restano da
+misurare la deriva benigna e le anomalie locali con riferimenti indipendenti.
+
 Il [confronto temporale](../research/exploratory/PNT_ALARM_STABILITY.md)
 misura sei regole sui dati 2025 di Hel e di tre stazioni europee. La
 calibrazione a 28 giorni dà lo 0,994% sui campioni comuni di quiete della

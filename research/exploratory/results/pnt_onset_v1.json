@@ -1,0 +1,6060 @@
+{
+  "2023-04-01": {
+    "fit": {
+      "center": [
+        1.2111370511196733,
+        1.2784864084855854,
+        1.4073461886410947
+      ],
+      "n": 2808,
+      "scale": [
+        0.44596350679518093,
+        0.3147862510277731,
+        0.4616352968751899
+      ]
+    },
+    "local": {
+      "KEV200FIN_R": {
+        "fixed": {
+          "all_bins": {
+            "alarms": 304,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 2,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 1,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 88,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 12,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 7,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 2,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 21,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 2.6993627028215106,
+            "expected_late": 31.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.33000000000000185
+          },
+          "other": {
+            "alarms": 213,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 3,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 3.571342387408916,
+          "train_alarms": 27,
+          "train_n": 2790
+        },
+        "gated": {
+          "all_bins": {
+            "alarms": 352,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 2,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 5,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 41,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 3,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 7,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 10,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 2.0532243710762255,
+            "expected_late": 17.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.33000000000000185
+          },
+          "other": {
+            "alarms": 304,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 7,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 2.5051632048414576,
+          "train_alarms": 26,
+          "train_n": 2790
+        },
+        "moving": {
+          "all_bins": {
+            "alarms": 110,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 1,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 2,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 2,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 9,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 2,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 4,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 1.5130190527153202,
+            "expected_late": 0.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.33000000000000185
+          },
+          "other": {
+            "alarms": 90,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 16,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 1.8339625163193503,
+          "train_alarms": 27,
+          "train_n": 2790
+        },
+        "onset": {
+          "all_bins": {
+            "alarms": 149,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 1,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 3,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 3,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 3,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 7,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 6,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 1.3896248646413447,
+            "expected_late": 0.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.33000000000000185
+          },
+          "other": {
+            "alarms": 126,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 17,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 1.610672043767737,
+          "train_alarms": 27,
+          "train_n": 2790
+        }
+      },
+      "KIR000SWE_R": {
+        "fixed": {
+          "all_bins": {
+            "alarms": 336,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 103,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 12,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 8,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 6,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 26,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 2.618013168920868,
+            "expected_late": 40.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.6650000000000009
+          },
+          "other": {
+            "alarms": 233,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 0,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 3.7932268895516192,
+          "train_alarms": 26,
+          "train_n": 2790
+        },
+        "gated": {
+          "all_bins": {
+            "alarms": 343,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 4,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 5,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 5,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 65,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 2,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 12,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 4,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 18,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 2.218453632857619,
+            "expected_late": 23.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.6650000000000009
+          },
+          "other": {
+            "alarms": 264,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 14,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 2.6678681995307305,
+          "train_alarms": 27,
+          "train_n": 2790
+        },
+        "moving": {
+          "all_bins": {
+            "alarms": 96,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 5,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 5,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 2,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 6,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 1,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 1.6195731063836387,
+            "expected_late": 0.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.33000000000000185
+          },
+          "other": {
+            "alarms": 77,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 18,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 1.8500833394832434,
+          "train_alarms": 27,
+          "train_n": 2790
+        },
+        "onset": {
+          "all_bins": {
+            "alarms": 114,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 4,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 2,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 3,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 5,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 1,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 1.355542756219781,
+            "expected_late": 1.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.33000000000000185
+          },
+          "other": {
+            "alarms": 99,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 14,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 1.7820229564003724,
+          "train_alarms": 27,
+          "train_n": 2790
+        }
+      },
+      "SOD300FIN_R": {
+        "fixed": {
+          "all_bins": {
+            "alarms": 413,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 109,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 12,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 10,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 10,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 32,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 3.2298471192909237,
+            "expected_late": 39.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.6650000000000009
+          },
+          "other": {
+            "alarms": 304,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 0,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 4.719184714970209,
+          "train_alarms": 27,
+          "train_n": 2790
+        },
+        "gated": {
+          "all_bins": {
+            "alarms": 571,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 6,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 126,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 12,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 8,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 10,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 5,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 35,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 2.171920504155942,
+            "expected_late": 46.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.6650000000000009
+          },
+          "other": {
+            "alarms": 439,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 6,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 3.2364329330088997,
+          "train_alarms": 27,
+          "train_n": 2790
+        },
+        "moving": {
+          "all_bins": {
+            "alarms": 82,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 5,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 4,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 1.830298438708903,
+            "expected_late": 0.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.16500000000000092
+          },
+          "other": {
+            "alarms": 73,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 5,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 2.448967505665107,
+          "train_alarms": 27,
+          "train_n": 2790
+        },
+        "onset": {
+          "all_bins": {
+            "alarms": 178,
+            "n": 5700,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 177,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 141,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 144,
+              "requested": 144
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 249,
+              "requested": 252
+            },
+            {
+              "alarms": 4,
+              "n": 285,
+              "requested": 288
+            }
+          ],
+          "high": {
+            "alarms": 39,
+            "n": 144,
+            "requested": 144
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 18
+            },
+            {
+              "alarms": 0,
+              "day_index": 7,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 21
+            },
+            {
+              "alarms": 9,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 8,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            }
+          ],
+          "late": {
+            "alarms": 9,
+            "n": 48,
+            "requested": 48
+          },
+          "matched": {
+            "cutoff": 1.531145940936256,
+            "expected_late": 14.0,
+            "late_n": 48,
+            "quiet_n": 3033,
+            "tie_weight": 0.33000000000000185
+          },
+          "other": {
+            "alarms": 135,
+            "n": 2523,
+            "requested": 2556
+          },
+          "quiet": {
+            "alarms": 4,
+            "n": 3033,
+            "requested": 3060
+          },
+          "threshold": 2.561116194665919,
+          "train_alarms": 27,
+          "train_n": 2790
+        }
+      }
+    },
+    "network": {
+      "fixed": {
+        "all_bins": {
+          "alarms": 361,
+          "n": 5700,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 177,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          }
+        ],
+        "high": {
+          "alarms": 102,
+          "n": 144,
+          "requested": 144
+        },
+        "high_blocks": [
+          {
+            "alarms": 12,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 18
+          },
+          {
+            "alarms": 8,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 21
+          },
+          {
+            "alarms": 6,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 0,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          }
+        ],
+        "late": {
+          "alarms": 26,
+          "n": 48,
+          "requested": 48
+        },
+        "matched": {
+          "cutoff": 2.7436549135320316,
+          "expected_late": 41.0,
+          "late_n": 48,
+          "quiet_n": 3033,
+          "tie_weight": 0.33000000000000185
+        },
+        "other": {
+          "alarms": 259,
+          "n": 2523,
+          "requested": 2556
+        },
+        "quiet": {
+          "alarms": 0,
+          "n": 3033,
+          "requested": 3060
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 111,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 60,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 8,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 178,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "sixth_hour": {
+            "alarms": 96,
+            "n": 96,
+            "requested": 96
+          },
+          "step": {
+            "late": {
+              "alarms": 111,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 48,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 8,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 0,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "unmodified_late": {
+            "alarms": 0,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 96,
+            "requested": 96
+          }
+        },
+        "threshold": 3.815362593456779,
+        "train_alarms": 27,
+        "train_n": 2790
+      },
+      "gated": {
+        "all_bins": {
+          "alarms": 406,
+          "n": 5700,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 177,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 4,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 8,
+            "n": 285,
+            "requested": 288
+          }
+        ],
+        "high": {
+          "alarms": 59,
+          "n": 144,
+          "requested": 144
+        },
+        "high_blocks": [
+          {
+            "alarms": 0,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 18
+          },
+          {
+            "alarms": 0,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 21
+          },
+          {
+            "alarms": 10,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 8,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          }
+        ],
+        "late": {
+          "alarms": 18,
+          "n": 48,
+          "requested": 48
+        },
+        "matched": {
+          "cutoff": 2.0629915502691145,
+          "expected_late": 20.0,
+          "late_n": 48,
+          "quiet_n": 3033,
+          "tie_weight": 0.33000000000000185
+        },
+        "other": {
+          "alarms": 335,
+          "n": 2523,
+          "requested": 2556
+        },
+        "quiet": {
+          "alarms": 12,
+          "n": 3033,
+          "requested": 3060
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 72,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 36,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 6,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 400,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "sixth_hour": {
+            "alarms": 96,
+            "n": 96,
+            "requested": 96
+          },
+          "step": {
+            "late": {
+              "alarms": 132,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 55,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 8,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 12,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "unmodified_late": {
+            "alarms": 0,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 96,
+            "requested": 96
+          }
+        },
+        "threshold": 2.5876982059891103,
+        "train_alarms": 26,
+        "train_n": 2790
+      },
+      "moving": {
+        "all_bins": {
+          "alarms": 97,
+          "n": 5700,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 177,
+            "requested": 180
+          },
+          {
+            "alarms": 1,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 7,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          }
+        ],
+        "high": {
+          "alarms": 2,
+          "n": 144,
+          "requested": 144
+        },
+        "high_blocks": [
+          {
+            "alarms": 0,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 18
+          },
+          {
+            "alarms": 0,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 21
+          },
+          {
+            "alarms": 0,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 0,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          }
+        ],
+        "late": {
+          "alarms": 0,
+          "n": 48,
+          "requested": 48
+        },
+        "matched": {
+          "cutoff": 1.3944376267871357,
+          "expected_late": 0.0,
+          "late_n": 48,
+          "quiet_n": 3033,
+          "tie_weight": 0.33000000000000185
+        },
+        "other": {
+          "alarms": 87,
+          "n": 2523,
+          "requested": 2556
+        },
+        "quiet": {
+          "alarms": 8,
+          "n": 3033,
+          "requested": 3060
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 0,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 0,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 0,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 0,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "sixth_hour": {
+            "alarms": 0,
+            "n": 96,
+            "requested": 96
+          },
+          "step": {
+            "late": {
+              "alarms": 0,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 55,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 0,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 0,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "unmodified_late": {
+            "alarms": 0,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 96,
+            "requested": 96
+          }
+        },
+        "threshold": 1.831951315373787,
+        "train_alarms": 27,
+        "train_n": 2790
+      },
+      "onset": {
+        "all_bins": {
+          "alarms": 137,
+          "n": 5700,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 2,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 177,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 141,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 144,
+            "requested": 144
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 3,
+            "n": 249,
+            "requested": 252
+          },
+          {
+            "alarms": 7,
+            "n": 285,
+            "requested": 288
+          }
+        ],
+        "high": {
+          "alarms": 2,
+          "n": 144,
+          "requested": 144
+        },
+        "high_blocks": [
+          {
+            "alarms": 0,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 18
+          },
+          {
+            "alarms": 0,
+            "day_index": 7,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 21
+          },
+          {
+            "alarms": 0,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 0,
+            "day_index": 8,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          }
+        ],
+        "late": {
+          "alarms": 0,
+          "n": 48,
+          "requested": 48
+        },
+        "matched": {
+          "cutoff": 1.0487365612374746,
+          "expected_late": 3.0,
+          "late_n": 48,
+          "quiet_n": 3033,
+          "tie_weight": 0.33000000000000185
+        },
+        "other": {
+          "alarms": 123,
+          "n": 2523,
+          "requested": 2556
+        },
+        "quiet": {
+          "alarms": 12,
+          "n": 3033,
+          "requested": 3060
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 0,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 0,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 0,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 17,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "sixth_hour": {
+            "alarms": 34,
+            "n": 96,
+            "requested": 96
+          },
+          "step": {
+            "late": {
+              "alarms": 132,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 55,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 8,
+              "n": 96,
+              "requested": 96
+            },
+            "rise": {
+              "alarms": 12,
+              "n": 1701,
+              "requested": 1728
+            }
+          },
+          "unmodified_late": {
+            "alarms": 0,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 96,
+            "requested": 96
+          }
+        },
+        "threshold": 1.6532133458289904,
+        "train_alarms": 27,
+        "train_n": 2790
+      }
+    }
+  },
+  "2025-10-17": {
+    "fit": {
+      "center": [
+        1.1782241343031583,
+        1.269620085561791,
+        1.381193163423008
+      ],
+      "n": 1908,
+      "scale": [
+        0.33904619063731894,
+        0.2557189421304809,
+        0.3996584592005185
+      ]
+    },
+    "local": {
+      "KEV200FIN_R": {
+        "fixed": {
+          "all_bins": {
+            "alarms": 481,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 4,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 2,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 77,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 5,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 2,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 11,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 2,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 20,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 4.509527981022838,
+            "expected_late": 34.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.28500000000000014
+          },
+          "other": {
+            "alarms": 398,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 6,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 5.030332798439744,
+          "train_alarms": 18,
+          "train_n": 1893
+        },
+        "gated": {
+          "all_bins": {
+            "alarms": 531,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 2,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 6,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 128,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 7,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 5,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 10,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 12,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 5,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 39,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 3.719179056981468,
+            "expected_late": 57.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 395,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 8,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 4.248954369027875,
+          "train_alarms": 18,
+          "train_n": 1893
+        },
+        "moving": {
+          "all_bins": {
+            "alarms": 43,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 3,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 1,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 4,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 2,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 7,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 0,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 0,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 3.0654642399996397,
+            "expected_late": 0.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 26,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 17,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 3.218383829098359,
+          "train_alarms": 18,
+          "train_n": 1893
+        },
+        "onset": {
+          "all_bins": {
+            "alarms": 44,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 18,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 0,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 2.2900833772790716,
+            "expected_late": 3.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 26,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 0,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 4.1932917198188875,
+          "train_alarms": 18,
+          "train_n": 1893
+        }
+      },
+      "KIR000SWE_R": {
+        "fixed": {
+          "all_bins": {
+            "alarms": 600,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 2,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 113,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 7,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 6,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 5,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 11,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 6,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 35,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 4.71851216283513,
+            "expected_late": 59.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.28500000000000014
+          },
+          "other": {
+            "alarms": 485,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 2,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 5.765681444287793,
+          "train_alarms": 18,
+          "train_n": 1893
+        },
+        "gated": {
+          "all_bins": {
+            "alarms": 467,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 129,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 9,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 10,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 5,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 11,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 8,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 43,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 4.269048363582849,
+            "expected_late": 60.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 338,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 0,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 5.408036854631825,
+          "train_alarms": 17,
+          "train_n": 1893
+        },
+        "moving": {
+          "all_bins": {
+            "alarms": 73,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 8,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 1,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 9,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 7,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 5,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 2,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 0,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 2,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 3.2477145739648057,
+            "expected_late": 2.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 43,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 25,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 3.2434755094158634,
+          "train_alarms": 18,
+          "train_n": 1893
+        },
+        "onset": {
+          "all_bins": {
+            "alarms": 332,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 8,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 11,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 5,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 13,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 45,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 5,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 2,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 0,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 7,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 3.55324737666115,
+            "expected_late": 5.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 250,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 37,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 3.0965804713086187,
+          "train_alarms": 18,
+          "train_n": 1893
+        }
+      },
+      "SOD300FIN_R": {
+        "fixed": {
+          "all_bins": {
+            "alarms": 764,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 133,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 11,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 9,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 4,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 11,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 7,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 42,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 5.621548294273638,
+            "expected_late": 57.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.7850000000000001
+          },
+          "other": {
+            "alarms": 631,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 0,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 6.721246929483711,
+          "train_alarms": 18,
+          "train_n": 1893
+        },
+        "gated": {
+          "all_bins": {
+            "alarms": 769,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 7,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 3,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 160,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 12,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 12,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 12,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 12,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 9,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 57,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 4.735513700182966,
+            "expected_late": 60.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 599,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 10,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 5.698484969986385,
+          "train_alarms": 17,
+          "train_n": 1893
+        },
+        "moving": {
+          "all_bins": {
+            "alarms": 51,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 2,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 3,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 2,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 3,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 0,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 0,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 3.0685566633629193,
+            "expected_late": 2.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.5700000000000003
+          },
+          "other": {
+            "alarms": 41,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 7,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 4.221532057602818,
+          "train_alarms": 18,
+          "train_n": 1893
+        },
+        "onset": {
+          "all_bins": {
+            "alarms": 306,
+            "n": 5538,
+            "requested": 5760
+          },
+          "daily_quiet": [
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 72,
+              "requested": 72
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 189,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 9,
+              "requested": 72
+            },
+            {
+              "alarms": 2,
+              "n": 171,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 0,
+              "n": 36,
+              "requested": 36
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            },
+            {
+              "alarms": 0,
+              "n": 0,
+              "requested": 0
+            },
+            {
+              "alarms": 3,
+              "n": 180,
+              "requested": 180
+            },
+            {
+              "alarms": 0,
+              "n": 252,
+              "requested": 252
+            },
+            {
+              "alarms": 0,
+              "n": 285,
+              "requested": 288
+            },
+            {
+              "alarms": 0,
+              "n": 213,
+              "requested": 216
+            }
+          ],
+          "high": {
+            "alarms": 32,
+            "n": 177,
+            "requested": 180
+          },
+          "high_blocks": [
+            {
+              "alarms": 3,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 0
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 6
+            },
+            {
+              "alarms": 0,
+              "day_index": 11,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 9
+            },
+            {
+              "alarms": 0,
+              "day_index": 12,
+              "n": 12,
+              "requested": 12,
+              "utc_hour": 3
+            }
+          ],
+          "late": {
+            "alarms": 3,
+            "n": 60,
+            "requested": 60
+          },
+          "matched": {
+            "cutoff": 3.878937562970143,
+            "expected_late": 11.0,
+            "late_n": 60,
+            "quiet_n": 2157,
+            "tie_weight": 0.28500000000000014
+          },
+          "other": {
+            "alarms": 269,
+            "n": 3204,
+            "requested": 3312
+          },
+          "quiet": {
+            "alarms": 5,
+            "n": 2157,
+            "requested": 2268
+          },
+          "threshold": 5.378484969986383,
+          "train_alarms": 17,
+          "train_n": 1893
+        }
+      }
+    },
+    "network": {
+      "fixed": {
+        "all_bins": {
+          "alarms": 668,
+          "n": 5538,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 2,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 189,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 9,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 171,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 252,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          }
+        ],
+        "high": {
+          "alarms": 111,
+          "n": 177,
+          "requested": 180
+        },
+        "high_blocks": [
+          {
+            "alarms": 7,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 0
+          },
+          {
+            "alarms": 6,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 4,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          },
+          {
+            "alarms": 11,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 9
+          },
+          {
+            "alarms": 6,
+            "day_index": 12,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          }
+        ],
+        "late": {
+          "alarms": 34,
+          "n": 60,
+          "requested": 60
+        },
+        "matched": {
+          "cutoff": 4.71851216283513,
+          "expected_late": 58.0,
+          "late_n": 60,
+          "quiet_n": 2157,
+          "tie_weight": 0.5700000000000003
+        },
+        "other": {
+          "alarms": 555,
+          "n": 3204,
+          "requested": 3312
+        },
+        "quiet": {
+          "alarms": 2,
+          "n": 2157,
+          "requested": 2268
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 44,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 16,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 1,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 43,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "sixth_hour": {
+            "alarms": 18,
+            "n": 108,
+            "requested": 108
+          },
+          "step": {
+            "late": {
+              "alarms": 44,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 13,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 1,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 0,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "unmodified_late": {
+            "alarms": 2,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 108,
+            "requested": 108
+          }
+        },
+        "threshold": 5.650531465586434,
+        "train_alarms": 18,
+        "train_n": 1893
+      },
+      "gated": {
+        "all_bins": {
+          "alarms": 799,
+          "n": 5538,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 189,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 9,
+            "requested": 72
+          },
+          {
+            "alarms": 9,
+            "n": 171,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 4,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 252,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          }
+        ],
+        "high": {
+          "alarms": 169,
+          "n": 177,
+          "requested": 180
+        },
+        "high_blocks": [
+          {
+            "alarms": 12,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 0
+          },
+          {
+            "alarms": 12,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 12,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          },
+          {
+            "alarms": 12,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 9
+          },
+          {
+            "alarms": 11,
+            "day_index": 12,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          }
+        ],
+        "late": {
+          "alarms": 59,
+          "n": 60,
+          "requested": 60
+        },
+        "matched": {
+          "cutoff": 4.014307139760717,
+          "expected_late": 60.0,
+          "late_n": 60,
+          "quiet_n": 2157,
+          "tie_weight": 0.28500000000000014
+        },
+        "other": {
+          "alarms": 617,
+          "n": 3204,
+          "requested": 3312
+        },
+        "quiet": {
+          "alarms": 13,
+          "n": 2157,
+          "requested": 2268
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 68,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 36,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 3,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 115,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "sixth_hour": {
+            "alarms": 50,
+            "n": 108,
+            "requested": 108
+          },
+          "step": {
+            "late": {
+              "alarms": 80,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 45,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 1,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 9,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "unmodified_late": {
+            "alarms": 0,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 108,
+            "requested": 108
+          }
+        },
+        "threshold": 4.506167420884086,
+        "train_alarms": 18,
+        "train_n": 1893
+      },
+      "moving": {
+        "all_bins": {
+          "alarms": 37,
+          "n": 5538,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 1,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 189,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 9,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 171,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 5,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 252,
+            "requested": 252
+          },
+          {
+            "alarms": 3,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          }
+        ],
+        "high": {
+          "alarms": 2,
+          "n": 177,
+          "requested": 180
+        },
+        "high_blocks": [
+          {
+            "alarms": 0,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 0
+          },
+          {
+            "alarms": 0,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 0,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          },
+          {
+            "alarms": 0,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 9
+          },
+          {
+            "alarms": 0,
+            "day_index": 12,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          }
+        ],
+        "late": {
+          "alarms": 0,
+          "n": 60,
+          "requested": 60
+        },
+        "matched": {
+          "cutoff": 2.7333291855862694,
+          "expected_late": 2.0,
+          "late_n": 60,
+          "quiet_n": 2157,
+          "tie_weight": 0.5700000000000003
+        },
+        "other": {
+          "alarms": 26,
+          "n": 3204,
+          "requested": 3312
+        },
+        "quiet": {
+          "alarms": 9,
+          "n": 2157,
+          "requested": 2268
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 0,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 0,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 0,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 0,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "sixth_hour": {
+            "alarms": 0,
+            "n": 108,
+            "requested": 108
+          },
+          "step": {
+            "late": {
+              "alarms": 0,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 55,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 0,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 0,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "unmodified_late": {
+            "alarms": 0,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 108,
+            "requested": 108
+          }
+        },
+        "threshold": 3.6058994588156166,
+        "train_alarms": 18,
+        "train_n": 1893
+      },
+      "onset": {
+        "all_bins": {
+          "alarms": 201,
+          "n": 5538,
+          "requested": 5760
+        },
+        "daily_quiet": [
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 72,
+            "requested": 72
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 189,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 9,
+            "requested": 72
+          },
+          {
+            "alarms": 3,
+            "n": 171,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 36,
+            "requested": 36
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          },
+          {
+            "alarms": 0,
+            "n": 0,
+            "requested": 0
+          },
+          {
+            "alarms": 0,
+            "n": 180,
+            "requested": 180
+          },
+          {
+            "alarms": 0,
+            "n": 252,
+            "requested": 252
+          },
+          {
+            "alarms": 0,
+            "n": 285,
+            "requested": 288
+          },
+          {
+            "alarms": 0,
+            "n": 213,
+            "requested": 216
+          }
+        ],
+        "high": {
+          "alarms": 25,
+          "n": 177,
+          "requested": 180
+        },
+        "high_blocks": [
+          {
+            "alarms": 3,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 0
+          },
+          {
+            "alarms": 0,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          },
+          {
+            "alarms": 0,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 6
+          },
+          {
+            "alarms": 0,
+            "day_index": 11,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 9
+          },
+          {
+            "alarms": 0,
+            "day_index": 12,
+            "n": 12,
+            "requested": 12,
+            "utc_hour": 3
+          }
+        ],
+        "late": {
+          "alarms": 3,
+          "n": 60,
+          "requested": 60
+        },
+        "matched": {
+          "cutoff": 2.7704836280557084,
+          "expected_late": 7.0,
+          "late_n": 60,
+          "quiet_n": 2157,
+          "tie_weight": 0.5700000000000003
+        },
+        "other": {
+          "alarms": 173,
+          "n": 3204,
+          "requested": 3312
+        },
+        "quiet": {
+          "alarms": 3,
+          "n": 2157,
+          "requested": 2268
+        },
+        "stress": {
+          "ramp": {
+            "late": {
+              "alarms": 0,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 0,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 0,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 4,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "sixth_hour": {
+            "alarms": 0,
+            "n": 108,
+            "requested": 108
+          },
+          "step": {
+            "late": {
+              "alarms": 107,
+              "n": 132,
+              "requested": 132
+            },
+            "onset": {
+              "alarms": 53,
+              "n": 66,
+              "requested": 66
+            },
+            "recovery": {
+              "alarms": 3,
+              "n": 108,
+              "requested": 108
+            },
+            "rise": {
+              "alarms": 3,
+              "n": 957,
+              "requested": 1044
+            }
+          },
+          "unmodified_late": {
+            "alarms": 0,
+            "n": 132,
+            "requested": 132
+          },
+          "unmodified_sixth": {
+            "alarms": 0,
+            "n": 108,
+            "requested": 108
+          }
+        },
+        "threshold": 4.071017442182726,
+        "train_alarms": 18,
+        "train_n": 1893
+      }
+    }
+  }
+}

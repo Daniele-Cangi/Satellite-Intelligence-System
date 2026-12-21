@@ -12,6 +12,7 @@ import hashlib
 import io
 import json
 import math
+import re
 from pathlib import Path
 import tarfile
 
@@ -95,16 +96,57 @@ def reference_codes(content, day, *, signals=('C1C', 'C2W'), native_epochs=False
     return _reference_fields(content, day, signals, code_kind, native_epochs)
 
 
-def reference_s1c(content, day, marker):
-    """Read GPS L1 C/A strength on exact grid tags, never as pseudorange."""
+def _check_marker(content, marker):
     header = content.split('END OF HEADER', 1)[0].splitlines()
     names = [s[:60].strip() for s in header if s[60:].strip() == 'MARKER NAME']
     if len(marker) != 9 or len(names) != 1 or names[0] not in (marker, marker[:4]):
         raise ValueError('unexpected RINEX marker')
+
+
+def reference_phase(content, day, marker):
+    """Signed GPS L1C/L2W cycles for differencing, excluding flagged rows."""
+    _check_marker(content, marker)
+    rows, counts = _reference_fields(content, day, ('L1C', 'L2W'), 'phase', True,
+                                     allow_glo_update=True)
+    if any(t % 30 for t, _ in rows):
+        raise ValueError('non-grid phase observations')
+    return rows, counts
+
+
+def reference_s1c(content, day, marker):
+    """Read GPS L1 C/A strength on exact grid tags, never as pseudorange."""
+    _check_marker(content, marker)
     rows, counts = _reference_fields(content, day, ('S1C',), 's1c', True, allow_glo_update=True)
     if any(t % 30 for t, _ in rows):
         raise ValueError('non-grid S1C observations')
     return {(int(t), sv): value for (t, sv), (value,) in rows.items()}, counts
+
+
+def _non_gps_phase_update(lines, count):
+    """Only explicit BeiDou shifts (including continuations) and GLONASS metadata."""
+    remaining = 0
+    for _ in range(count):
+        record = next(lines, '')
+        label = record[60:].strip()
+        if not remaining and label in ('GLONASS SLOT / FRQ #', 'GLONASS COD/PHS/BIS'):
+            continue
+        if label != 'SYS / PHASE SHIFT':
+            raise ValueError('unexpected phase header update')
+        if remaining:
+            if record[:18].strip():
+                raise ValueError('invalid phase shift continuation')
+        else:
+            if not re.fullmatch(r'C L[0-9][A-Z]', record[:5]):
+                raise ValueError('unexpected phase shift system')
+            remaining = int(record[16:18].strip() or 0)
+        satellites = record[18:60].split()
+        if any(not re.fullmatch(r'C[0-9]{2}', sv) for sv in satellites):
+            raise ValueError('unexpected phase shift satellite')
+        remaining -= len(satellites)
+        if remaining < 0:
+            raise ValueError('phase shift count mismatch')
+    if remaining:
+        raise ValueError('incomplete phase shift update')
 
 
 def _reference_fields(content, day, signals, code_kind, native_epochs, *, allow_glo_update=False):
@@ -168,6 +210,10 @@ def _reference_fields(content, day, signals, code_kind, native_epochs, *, allow_
         flag, record_count = int(fields[6]), int(fields[7])
         if record_count < 0:
             raise ValueError('negative RINEX epoch record count')
+        if code_kind == 'phase' and flag == 4 and record_count > 0:
+            _non_gps_phase_update(lines, record_count)
+            counts['non_gps_updates'] += 1
+            continue
         # A GLONASS-only event can share a timestamp with ordinary GPS observations.
         if allow_glo_update and flag == 4 and record_count == 1:
             change = next(lines, '')
@@ -203,7 +249,12 @@ def _reference_fields(content, day, signals, code_kind, native_epochs, *, allow_
                 counts['missing_' + code_kind] += 1
                 continue
             values = tuple(map(float, code))
-            if not all(math.isfinite(v) and v > 0 for v in values):
+            if code_kind == 'phase' and any(record[17 + 16*i:18 + 16*i] not in ('', ' ', '0')
+                                            for i in indices):
+                counts['flagged_phase'] += 1
+                continue
+            if not all(math.isfinite(v) and (v != 0 if code_kind == 'phase' else v > 0)
+                       for v in values):
                 counts['invalid_' + code_kind] += 1
                 continue
             key = (seconds if native_epochs else round(seconds)), satellite

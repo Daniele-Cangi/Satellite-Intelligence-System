@@ -432,6 +432,13 @@ Nessuna nuova prova scientifica e avviata da questo aggiornamento.
 
 ## PNT P2 e riferimento fisico esterno
 
+La [verifica della persistenza](../research/exploratory/PNT_PERSISTENCE.md)
+su fase GPS e indice geomagnetico Kp del GFZ copre quattro periodi
+tra il 2023 e il 2025. La separazione fra deriva e gradino numerici
+alla terza ora non si estende alle perturbazioni naturali prolungate.
+Il vantaggio della rete a pari quota di allarmi in quiete cambia tra
+le finestre. Nessuna promozione operativa.
+
 Il [confronto radio solare](../research/exploratory/PNT_SOLAR_RADIO.md)
 aggiunge cinque eventi con etichette da radiotelescopi e confronti a pari
 falsi positivi attesi su campioni di quiete. Il guadagno medio dipende da
