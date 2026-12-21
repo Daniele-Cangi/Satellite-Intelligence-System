@@ -18,8 +18,11 @@ di quiete abbinati, la sensibilita S1 passa dal 24,77% al 29,51%. La variante
 esplorativa a due bande passa dal 43,68% al 50,76% sui 656 campioni coperti
 su 1.200 richiesti. Sono confronti retrospettivi aggregati per sito ed epoca.
 Il risultato cambia con frequenza, visibilita del Sole e disponibilita.
-La sola rete raggiunge il 49,85% nella variante a due bande. Le soglie
-trasferite dal giorno precedente non garantiscono lo stesso tasso di falsi
+I soli altri siti raggiungono il 49,85% nella variante a due bande.
+Con una decisione per regione e per epoca, il controllo scelto in base
+all'altezza prevista del Sole raggiunge il 57,14% contro il 56,25% della
+mediana regionale. Il vantaggio dipende dunque anche dal confronto locale.
+Le soglie trasferite dal giorno precedente non garantiscono lo stesso tasso di falsi
 allarmi. L'etichetta esterna riguarda la sorgente solare. Impatto locale,
 spoofing, indipendenza temporale e conferma P3 restano da verificare.
 

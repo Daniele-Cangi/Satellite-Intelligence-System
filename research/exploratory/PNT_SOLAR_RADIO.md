@@ -6,7 +6,9 @@ radiotelescope supplies the environmental labels. On GPS S1, at an expected
 identifies 24.77% of high-flux site-tags and the combined score 29.51%.
 An exploratory two-band comparison gives 43.68% and 50.76%. Both are
 conditional on measurement availability. Results vary greatly by event,
-frequency and geography. Only five solar events were studied.
+frequency and geography. Only five solar events were studied. With one
+decision per region, a single receiver selected using solar geometry
+matches or slightly exceeds the regional median in this sample.
 
 This is evidence about recognizing a common external radio disturbance.
 It does not validate spoofing detection, an absolute UTC bound, actual
@@ -192,6 +194,54 @@ generalization. The next physical claim needs independently labelled
 availability and an out-of-sample false-alarm budget. This analysis does
 not convert a common-mode detector into a local attack alarm.
 
+## Does the gain survive a single decision per region?
+
+We added two post-hoc checks after inspecting the preceding results.
+[Regional analysis and event omissions](pnt_solar_regional.py) read the
+same archived scores. Neither check adds independent events.
+
+First, remove both regions of one event at a time from the original pooled
+site-tag comparison without refitting. The 1% dual gain stays positive,
+between +5.10 and +12.47 percentage points. The ranges for S1 and S2
+are +3.28 to +11.12 and +2.71 to +7.83 points. These are influence ranges,
+not confidence intervals.
+
+Second, change the unit to one decision per region per 30 s. Use only D−1
+for scaling, selection and fixed calibration. Evaluate **D alone**, without
+the shifted control or D−2. Require station coordinates on D−1 and at least
+60 simultaneous dual quiet scores per candidate. Choose one receiver by
+highest D−1 dual quiet count and a second by highest estimated solar
+elevation at the event window midpoint, breaking ties alphabetically.
+The choices can coincide. The second control uses knowledge of the source
+and nominal window. It does not read D measurements or peak times.
+The network takes the median of at least three eligible receivers present
+at that epoch. Require both selected receivers and network for pairing,
+without fallback. This tests one regional alarm against deliberately
+chosen sites. It changes several design features together.
+
+Nine region-days contribute 112 of 160 requested high region-tags and
+1,273 of 1,372 quiet region-tags. EPN 2006 is unsupported (32 high and
+99 quiet). CORS 2006 loses 16 more high tags on intersection. Each matched
+column uses equal expected quiet fractions per region-day. The last two
+columns instead apply the strict D−1 threshold to the paired D tags.
+
+| Dual method | At 0% | At 0.1% | At 1% | D−1 hits / 112 | D−1 quiet alarms / 1,273 |
+|---|---:|---:|---:|---:|---:|
+| Local by coverage | 45.54% | 46.15% | 52.67% | 54 | 17 |
+| Local by elevation | 56.25% | 56.34% | 57.14% | 56 | 17 |
+| Regional median | 55.36% | 55.36% | 56.25% | 62 | 6 |
+
+The gain **disappears against the geometry-based local control**. At 1%
+the difference amounts to less than one expected hit overall (63 versus
+63.992). March 2012 CORS contributes 1 versus 6.73. These small differences
+cannot rank the methods reliably. The favourable transferred counts at
+different false-positive fractions answer a different question. Allowing
+each method its own available tags at those same fixed thresholds gives
+57/122, 59/115 and 65/118 high detections respectively, with the same quiet
+counts. Missing decisions remain unclassified. D is later than D−1, but
+all dates were exposed, labels still use future flux, and two regions
+can experience the same solar event. There is no prospective test here.
+
 ## Other source checks
 
 * [Consumer-device Android study](https://github.com/S7AM1NA/GNSS-Spoofing-Dataset/tree/569eb15af19f34bb18fab07733e219b028ac0e25)
@@ -235,6 +285,7 @@ for case in report["cases"]:
 
 ```console
 python -m research.exploratory.pnt_solar_radio SOLAR repeated.json.gz
+python -m research.exploratory.pnt_solar_regional
 python -m pytest research/exploratory/tests/test_pnt_solar_radio.py -q
 ```
 

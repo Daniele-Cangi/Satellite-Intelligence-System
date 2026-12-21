@@ -435,7 +435,9 @@ Nessuna nuova prova scientifica e avviata da questo aggiornamento.
 Il [confronto radio solare](../research/exploratory/PNT_SOLAR_RADIO.md)
 aggiunge cinque eventi con etichette da radiotelescopi e confronti a pari
 falsi positivi attesi su campioni di quiete. Il guadagno medio dipende da
-banda, rete e geometria. Sono conservati i casi peggiorati e senza copertura.
+banda, rete e geometria. Nel confronto a due bande per regione, la mediana
+della rete non supera il sito scelto per altezza prevista del Sole.
+Sono conservati i casi peggiorati e senza copertura.
 Il risultato riguarda l'emissione solare, senza validazione di un attacco
 locale. P2 fisica per lo spoofing e P3 restano aperte.
 

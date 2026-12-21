@@ -133,3 +133,41 @@ def test_recompute_every_comparison_from_retained_scores():
                         assert fixed['hits'] == len(fixed['alarm_tags']['high'])
                         assert fixed['false_alarms'] == len(fixed['alarm_tags']['quiet'])
     assert (count, missing) == (240, 11)
+
+
+def test_regional_comparison_is_sensitive_to_local_choice():
+    from research.exploratory import pnt_solar_regional as regional
+
+    report = json.loads(gzip.decompress(regional.REPORT.read_bytes()))
+    result = regional.analyze(report)
+    rows = [r for pair in result['regions'].values() for r in pair.values()]
+    assert len(rows) == 10
+    assert sum(r['labels']['high'] for r in rows) == 160
+    assert result['regions']['2006-12-06']['EPN']['status'] == 'INSUFFICIENT_SUPPORT'
+    observed = [r for r in rows if r['status'] == 'EVALUATED']
+    assert len(observed) == 9
+    assert sum(r['paired']['quiet'] for r in observed) == 1273
+    assert sum(r['paired']['high'] for r in observed) == 112
+    for m, expected, hits, false in [('coverage', 58.992, 54, 17), ('elevation', 63.992, 56, 17),
+                                     ('network', 63, 62, 6)]:
+        results = [r['methods'][m] for r in observed]
+        roc = [x['matched']['0.01'] for x in results]
+        assert sum(x['expected_false_alarms'] for x in roc) == pytest.approx(12.73)
+        assert sum(x['expected_hits'] for x in roc) == pytest.approx(expected)
+        assert sum(x['fixed']['hits'] for x in results) == hits
+        assert sum(x['fixed']['false_alarms'] for x in results) == false
+    assert all(0.05 < x['dual']['gain'] < 0.125 for x in result['omit'].values())
+
+
+def test_no_event_data_for_regional_selection_and_no_fallback():
+    from research.exploratory import pnt_solar_regional as regional
+
+    report = json.loads(gzip.decompress(regional.REPORT.read_bytes()))
+    case = next(c for c in report['cases'] if c['event'] == '2012-03-04')
+    before = regional.regional(case, 'EPN')
+    assert before['choices'] == {'coverage': 'EBRE', 'elevation': 'NICO'}
+    del case['days']['event']['scores']['S1']['NICO']
+    after = regional.regional(case, 'EPN')
+    assert after['choices'] == before['choices']
+    assert after['paired']['high'] == 0
+    assert after['status'] == 'INSUFFICIENT_SUPPORT'
